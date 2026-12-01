@@ -35,6 +35,9 @@ jobs:
           test -s '1000_Goles_PlayStore_Revision19.zip'
           mkdir -p temporal
           unzip -q '1000_Goles_PlayStore_Revision19.zip' -d temporal
+          # AndroidX WebKit 1.17.1 exige API minima 24; el ZIP trae 23.
+          sed -i 's/minSdk 23/minSdk 24/' temporal/android/app/build.gradle
+          grep -F 'minSdk 24' temporal/android/app/build.gradle
           test -s temporal/android/app/build.gradle
           grep -F 'targetSdk 36' temporal/android/app/build.gradle
           grep -F 'versionCode 20' temporal/android/app/build.gradle
