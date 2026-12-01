@@ -1,0 +1,82 @@
+name: Publicar AAB firmado - 1000 Goles Revision 19
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  crear-aab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Preparar Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Instalar Android SDK 36
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
+      - name: Instalar plataforma Android 36
+        run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Preparar Gradle 8.13
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+      - name: Extraer paquete de publicacion (nombre exacto)
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s '1000_Goles_PlayStore_Revision19.zip'
+          mkdir -p temporal
+          unzip -q '1000_Goles_PlayStore_Revision19.zip' -d temporal
+          test -s temporal/android/app/build.gradle
+          grep -F 'targetSdk 36' temporal/android/app/build.gradle
+          grep -F 'versionCode 20' temporal/android/app/build.gradle
+          grep -F "applicationId 'com.erjuandy.goles1000.global'" temporal/android/app/build.gradle
+          grep -F 'const CATALOG_LENGTH=5364;' temporal/android/app/src/main/assets/index.html
+          python3 temporal/android/docs/verificar_proyecto.py
+      - name: Recuperar clave privada con GitHub Secrets
+        shell: bash
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          for secret in ANDROID_KEYSTORE_BASE64 ANDROID_KEYSTORE_PASSWORD ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD; do
+            if [ -z "${!secret:-}" ]; then
+              echo "::error::Falta configurar en GitHub Secrets: $secret"
+              exit 1
+            fi
+          done
+          KEYSTORE_PATH="$RUNNER_TEMP/goles-upload.jks"
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_PATH"
+          test -s "$KEYSTORE_PATH"
+          chmod 600 "$KEYSTORE_PATH"
+          echo "ANDROID_KEYSTORE_FILE=$KEYSTORE_PATH" >> "$GITHUB_ENV"
+      - name: Crear Android App Bundle release firmado
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          gradle -p temporal/android --no-daemon --stacktrace :app:bundleRelease
+          AAB='temporal/android/app/build/outputs/bundle/release/app-release.aab'
+          test -s "$AAB"
+          jarsigner -verify "$AAB"
+          echo 'AAB firmado y comprobado'
+      - name: Entregar AAB para Google Play
+        uses: actions/upload-artifact@v4
+        with:
+          name: '1000-Goles-Revision19-GOOGLE-PLAY-AAB'
+          path: temporal/android/app/build/outputs/bundle/release/app-release.aab
+          if-no-files-found: error
+          retention-days: 30
