@@ -39,12 +39,10 @@ jobs:
           test -s 1000_Goles_PlayStore_Revision19.zip
           mkdir -p temporal
           unzip -q 1000_Goles_PlayStore_Revision19.zip -d temporal
-          # AndroidX WebKit 1.17.1 exige API 24; el ZIP original contiene minSdk 23.
-          sed -i 's/minSdk 23/minSdk 24/' temporal/android/app/build.gradle
           grep -F 'minSdk 24' temporal/android/app/build.gradle
           test -s temporal/android/app/src/main/assets/index.html
           python3 temporal/android/docs/verificar_proyecto.py
-          grep -F 'versionCode 20' temporal/android/app/build.gradle
+          grep -F 'versionCode 21' temporal/android/app/build.gradle
           grep -F 'const CATALOG_LENGTH=5364;' temporal/android/app/src/main/assets/index.html
       - name: Generar APK de prueba (no para Play Store)
         run: gradle -p temporal/android --no-daemon --stacktrace :app:assembleDebug
