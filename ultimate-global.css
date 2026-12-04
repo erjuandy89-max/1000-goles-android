@@ -287,14 +287,6 @@ input::placeholder { color:#799dbd !important; }
   background:linear-gradient(135deg,#053d67,#08223d) !important;
   border-color:#21e8ff !important;
 }
-#home .club-level-choices [data-clublevel="experto"]:not(:has(.ut-maldini))::after {
-  content:"¿Sabes más que Maldini?";
-  display:block;
-  color:#56e8ff;
-  font-size:11px;
-  font-weight:900;
-  margin-top:6px;
-}
 #home .hero-simple:not(.ultimate-hero) {
   background:linear-gradient(135deg,#0d3557,#051327) !important;
   border-color:#177dc8 !important;

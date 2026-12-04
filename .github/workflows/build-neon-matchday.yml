@@ -75,7 +75,7 @@ jobs:
       - name: Verificar archivos y contenido Neon
         run: |
           python3 temporal/android/docs/verificar_proyecto.py
-          grep -F '¿Sabes más que Maldini?' temporal/android/app/src/main/assets/index.html
+          grep -F "experto:{label:'Experto',description:'Todo el catálogo. Aquí no hay excusas.'" temporal/android/app/src/main/assets/index.html
           if grep -q 'Configurar enlace online' temporal/android/app/src/main/assets/index.html; then
             echo 'ERROR: todavia hay configuracion tecnica de enlace online'
             exit 1
