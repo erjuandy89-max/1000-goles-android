@@ -38,9 +38,9 @@ jobs:
           grep -F 'minSdk 24' temporal/android/app/build.gradle
           test -s temporal/android/app/build.gradle
           grep -F 'targetSdk 36' temporal/android/app/build.gradle
-          grep -F 'versionCode 21' temporal/android/app/build.gradle
+          grep -F 'versionCode 22' temporal/android/app/build.gradle
           grep -F "applicationId 'com.erjuandy.goles1000.global'" temporal/android/app/build.gradle
-          grep -F 'const CATALOG_LENGTH=5364;' temporal/android/app/src/main/assets/index.html
+          grep -F 'const CATALOG_LENGTH=5402;' temporal/android/app/src/main/assets/index.html
           python3 temporal/android/docs/verificar_proyecto.py
       - name: Recuperar clave privada con GitHub Secrets
         shell: bash
@@ -77,7 +77,7 @@ jobs:
       - name: Entregar AAB para Google Play
         uses: actions/upload-artifact@v4
         with:
-          name: '1000-Goles-1.0.1-GOOGLE-PLAY-AAB'
+          name: '1000-Goles-1.0.2-GOOGLE-PLAY-AAB'
           path: temporal/android/app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
           retention-days: 30

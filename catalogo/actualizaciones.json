@@ -1,7 +1,628 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
-  "updatedAt": "2026-11-19",
-  "description": "Catálogo remoto habilitado. Todavía no cambia jugadores, goles ni clubes existentes.",
-  "clubs": []
+  "revision": 2,
+  "updatedAt": "2026-12-06",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club.",
+  "clubs": [
+    {
+      "id": "liverpool_fc",
+      "players": [
+        {
+          "name": "Berry Nieuwenhuys",
+          "clubGoals": 79,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Jimmy Melia",
+          "clubGoals": 79,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "David Johnson",
+          "clubGoals": 78,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Arthur Goddard",
+          "clubGoals": 77,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Steve Heighway",
+          "clubGoals": 76,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Joe Hewitt",
+          "clubGoals": 74,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Ronnie Whelan",
+          "clubGoals": 73,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Ray Kennedy",
+          "clubGoals": 72,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Ian Callaghan",
+          "clubGoals": 68,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Bobby Robinson",
+          "clubGoals": 65,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Alan A'Court",
+          "clubGoals": 63,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Chris Lawler",
+          "clubGoals": 61,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Peter Beardsley",
+          "clubGoals": 59,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Willie Fagan",
+          "clubGoals": 57,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "George Allan",
+          "clubGoals": 56,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Tom Miller",
+          "clubGoals": 56,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Peter Thompson",
+          "clubGoals": 54,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers?page=2",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Steve McMahon",
+          "clubGoals": 50,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers?page=2",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Emlyn Hughes",
+          "clubGoals": 49,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers?page=2",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Jimmy Case",
+          "clubGoals": 46,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers?page=2",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Darwin Núñez",
+          "clubGoals": 40,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers?page=2",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Craig Johnston",
+          "clubGoals": 40,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers?page=2",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Ray Houghton",
+          "clubGoals": 38,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goalscorers?page=2",
+            "sourceTitle": "LFChistory · All time top goalscorers – All Competitions",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "manchester_united",
+      "players": [
+        {
+          "name": "George Wall",
+          "clubGoals": 100,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1906–1915",
+          "pos": "DEL"
+        },
+        {
+          "name": "Sandy Turnbull",
+          "clubGoals": 101,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1907–1915",
+          "pos": "DEL"
+        },
+        {
+          "name": "Enoch West",
+          "clubGoals": 80,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1910–1915",
+          "pos": "DEL"
+        },
+        {
+          "name": "Joe Spence",
+          "clubGoals": 168,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1919–1933",
+          "pos": "DEL"
+        },
+        {
+          "name": "Jack Rowley",
+          "clubGoals": 211,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1937–1955",
+          "pos": "DEL"
+        },
+        {
+          "name": "Tommy Taylor",
+          "clubGoals": 131,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1953–1958",
+          "pos": "DEL"
+        },
+        {
+          "name": "David Herd",
+          "clubGoals": 145,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1961–1968",
+          "pos": "DEL"
+        },
+        {
+          "name": "Brian Kidd",
+          "clubGoals": 70,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1967–1974",
+          "pos": "DEL"
+        },
+        {
+          "name": "Sammy McIlroy",
+          "clubGoals": 71,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1971–1982",
+          "pos": "MED"
+        },
+        {
+          "name": "Lou Macari",
+          "clubGoals": 97,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1973–1984",
+          "pos": "DEL"
+        },
+        {
+          "name": "Stuart Pearson",
+          "clubGoals": 66,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1974–1979",
+          "pos": "DEL"
+        },
+        {
+          "name": "Steve Coppell",
+          "clubGoals": 70,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1975–1983",
+          "pos": "MED"
+        },
+        {
+          "name": "Gordon Hill",
+          "clubGoals": 51,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1975–1978",
+          "pos": "MED"
+        },
+        {
+          "name": "Frank Stapleton",
+          "clubGoals": 78,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1981–1987",
+          "pos": "DEL"
+        },
+        {
+          "name": "Norman Whiteside",
+          "clubGoals": 67,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1982–1989",
+          "pos": "DEL"
+        },
+        {
+          "name": "Steve Bruce",
+          "clubGoals": 51,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "1987–1996",
+          "pos": "DEF"
+        },
+        {
+          "name": "Nemanja Matić",
+          "clubGoals": 4,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "2017–2022",
+          "pos": "MED"
+        },
+        {
+          "name": "Scott McTominay",
+          "clubGoals": 29,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-06",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._players",
+            "sourceTitle": "Manchester United · competitive first-team appearances and goals (referencias por jugador)",
+            "method": "historical_competitive_total"
+          },
+          "catalogStatus": "Goles de club contrastados · 2026-12-06",
+          "era": "2017–2024",
+          "pos": "MED"
+        }
+      ]
+    }
+  ]
 }
