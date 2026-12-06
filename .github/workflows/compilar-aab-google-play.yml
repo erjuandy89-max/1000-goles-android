@@ -1,4 +1,4 @@
-name: Publicar AAB firmado - 1000 Goles Revision 19
+name: Publicar AAB firmado - 1000 Goles 1.0.3
 
 on:
   workflow_dispatch:
@@ -35,10 +35,11 @@ jobs:
           test -s '1000_Goles_PlayStore_Revision19.zip'
           mkdir -p temporal
           unzip -q '1000_Goles_PlayStore_Revision19.zip' -d temporal
+          python3 scripts/patch_whatsapp_invite.py temporal/android
           grep -F 'minSdk 24' temporal/android/app/build.gradle
           test -s temporal/android/app/build.gradle
           grep -F 'targetSdk 36' temporal/android/app/build.gradle
-          grep -F 'versionCode 22' temporal/android/app/build.gradle
+          grep -F 'versionCode 23' temporal/android/app/build.gradle
           grep -F "applicationId 'com.erjuandy.goles1000.global'" temporal/android/app/build.gradle
           grep -F 'const CATALOG_LENGTH=5402;' temporal/android/app/src/main/assets/index.html
           python3 temporal/android/docs/verificar_proyecto.py
@@ -77,7 +78,7 @@ jobs:
       - name: Entregar AAB para Google Play
         uses: actions/upload-artifact@v4
         with:
-          name: '1000-Goles-1.0.2-GOOGLE-PLAY-AAB'
+          name: '1000-Goles-1.0.3-GOOGLE-PLAY-AAB'
           path: temporal/android/app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
           retention-days: 30
