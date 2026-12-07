@@ -1,4 +1,4 @@
-name: Publicar AAB firmado - 1000 Goles 1.0.20
+name: Publicar AAB firmado - 1000 Goles 1.0.21
 
 on:
   workflow_dispatch:
@@ -51,10 +51,11 @@ jobs:
           python3 scripts/patch_osasuna_catalog.py temporal/android
           python3 scripts/patch_deportivo_catalog.py temporal/android
           python3 scripts/patch_celta_catalog.py temporal/android
+          python3 scripts/patch_alaves_catalog.py temporal/android
           grep -F 'minSdk 24' temporal/android/app/build.gradle
           test -s temporal/android/app/build.gradle
           grep -F 'targetSdk 36' temporal/android/app/build.gradle
-          grep -F 'versionCode 40' temporal/android/app/build.gradle
+          grep -F 'versionCode 41' temporal/android/app/build.gradle
           grep -F "applicationId 'com.erjuandy.goles1000.global'" temporal/android/app/build.gradle
           python3 -c 'import json,re,pathlib; s=pathlib.Path("temporal/android/app/src/main/assets/index.html").read_text(); clubs=json.JSONDecoder().raw_decode(s.split("const CLUBS_DB=",1)[1])[0]; assert int(re.search(r"const CATALOG_LENGTH=(\d+);",s).group(1))==sum(len(c["players"]) for c in clubs)'
           python3 temporal/android/docs/verificar_proyecto.py
@@ -93,7 +94,7 @@ jobs:
       - name: Entregar AAB para Google Play
         uses: actions/upload-artifact@v4
         with:
-          name: '1000-Goles-1.0.20-GOOGLE-PLAY-AAB'
+          name: '1000-Goles-1.0.21-GOOGLE-PLAY-AAB'
           path: temporal/android/app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
           retention-days: 30
