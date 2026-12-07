@@ -79,8 +79,8 @@ source = replace_once(source,
             } catch (ActivityNotFoundException ignored) {
                 Toast.makeText(this, "No hay aplicación para compartir", Toast.LENGTH_SHORT).show();
             }''')
-build = replace_once(build, 'versionCode 22', 'versionCode 27')
-build = replace_once(build, "versionName '1.0.2'", "versionName '1.0.7'")
+build = replace_once(build, 'versionCode 22', 'versionCode 28')
+build = replace_once(build, "versionName '1.0.2'", "versionName '1.0.8'")
 java.write_text(source, encoding="utf-8")
 gradle.write_text(build, encoding="utf-8")
-print("OK: WhatsApp directo, selector alternativo, versión 1.0.7 (27)")
+print("OK: WhatsApp directo, selector alternativo, versión 1.0.8 (28)")
