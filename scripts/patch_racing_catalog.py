@@ -94,8 +94,8 @@ Cuca|12
 David Villabona|12
 Jesús Merino|15|Jesús Merino Landaluce
 Toni Grande|11
-Revuelta|11
-Cidón|11
+Revuelta|11|Apolinar Revuelta Salcines
+Cidón|11|Valentín Cidón Manso
 Claudio Arzeno|11
 Víctor Diego|10
 Patrick Soko|10
@@ -110,20 +110,20 @@ Paco Machín|9
 Antoñito|9
 Markus Rosenberg|9
 Jeremy Arévalo|9
-Odriozola|9
+Odriozola|9|Edu Odriozola;Eduardo Odriozola Rucoba
 Jon Karrikaburu|9
 Sergio Canales|9
 Bolaño|9
 Borja Lázaro|8
 Dani Segovia|8
-Cristian Álvarez|8
+Cristian Álvarez|8|Cristian Osvaldo Álvarez Reyes
 Baragaño|8
 César Díaz|8
 Álvaro Peña|8
 Álvaro Cervera|8
 Dioni Villalba|13
 Vivar Dorado|25
-Miguel Muñoz|19
+Miguel Muñoz|19|Miguel Muñoz Mozún
 Miguel Bernal|18
 Carlos Santillana|16|Santillana
 Julio Gento|15
@@ -148,7 +148,7 @@ Washington Tais|4
 Iñaki Sáenz|4
 Diego Mateo|4
 Marcelo Espina|4
-Christian Fernández|8
+Christian Fernández|8|Bolaño;Christian Fernández Salas
 Luis Fernández|3
 Mehdi Nafti|3
 Ayoze Díaz|3
@@ -164,8 +164,8 @@ Mikel Santamaría|2
 Fede Castaños|2
 Julen Castañeda|2
 Aitor Buñuel|2
-Óscar Gil|2
-Rubén González Alves|2
+Óscar Gil|2|Óscar Gil Osés
+Rubén González Alves|2|Rubén Alves
 Andreu Guerao|2
 Pablo Alfaro|2
 Manolo Preciado|2
@@ -228,9 +228,22 @@ PARTIAL = {"Andrés Martín":49,"Javi Guerrero":45,"Dani Aquino":40,"Pedro Munit
 "Mamadou Koné":33,"Mohammed Tchité":33,"Juan Carlos Arana":31,"Rodolfo Bodipo":28,
 "Cedric Omoigui":27,"Nikola Žigić":24,"Íñigo Vicente":24,"Mario Regueiro":23,
 "Dmitri Radchenko":22,"Gerard Fernández":20,"Yossi Benayoun":20,"Rafael Zuviría":22}
-# Keep uncertain identity/affiliation candidates in a separate review file, not active player entries.
-REVIEW_ONLY = {"Odriozola", "Bolaño", "Cuca", "Revuelta", "Cidón", "Milucho", "Cristian Álvarez",
-"Óscar Gil", "Pablo Rodríguez", "Miguel Muñoz", "Rubén González Alves"}
+# A second row is an alias of Christian Fernández, not a second player.
+REVIEW_ONLY = {"Bolaño"}
+IDENTITY_SOURCES = {
+    "Odriozola": ("https://www.bdfutbol.com/es/e/e2a29.html", 11, "Segunda División"),
+    "Cidón": ("https://www.bdfutbol.com/e/e1a29.html", 11, "Primera División"),
+    "Revuelta": ("https://www.bdfutbol.com/es/e/ecop29.html", 0, "Copa"),
+    "Cuca": ("https://www.bdfutbol.com/es/t/t1935-3629.html", 8, "Primera 1935/36"),
+    "Milucho": ("https://www.bdfutbol.com/es/t/t1935-3629.html", 13, "Primera 1935/36"),
+    "Cristian Álvarez": ("https://www.bdfutbol.com/j/j462.html", None, "Identidad confirmada"),
+    "Óscar Gil": ("https://webdelracing.com/jugador.php?id=420", 2, "Temporada 2018/19, Liga/Copa/promoción"),
+    "Miguel Muñoz": ("https://www.bdfutbol.com/es/j/j7442.html?p=stats", 19, "Segunda División"),
+    "Rubén González Alves": ("https://www.bdfutbol.com/es/e/e2a29.html", 2, "Segunda División"),
+    "Pablo Rodríguez": ("https://www.realracingclub.es/noticias/cinco-futbolistas-finalizan-su-periodo-de-cesion-en-el-real-racing-club", 7, "Liga 2024/25, fuente oficial"),
+    "Christian Fernández": ("https://webdelracing.com/jugador.php?id=62", 13, "2006/07–2011/12, Liga/Copa; otras etapas pendientes"),
+    "Jon Karrikaburu": ("https://www.realracingclub.es/noticias/cinco-futbolistas-finalizan-su-periodo-de-cesion-en-el-real-racing-club", 8, "Liga 2024/25, fuente oficial"),
+}
 
 def key(s):
     return "".join(c for c in unicodedata.normalize("NFKD", s).casefold() if c.isalnum())
@@ -272,7 +285,7 @@ def patch(root):
         assert len(matches)<=1,(name,[p["name"] for p in matches.values()])
         p = next(iter(matches.values()),None)
         if name in REVIEW_ONLY and p is None:
-            review.append({"rank":rank,"name":name,"reportedGoals":original,"status":"pending_identity_or_affiliation"})
+            review.append({"rank":rank,"name":name,"reportedGoals":original,"status":"duplicate_alias","canonicalName":"Christian Fernández","sourceUrl":"https://es.wikipedia.org/wiki/Christian_Fern%C3%A1ndez_Salas"})
             continue
         accepted = name in CONFIRMED
         if accepted:
@@ -282,6 +295,14 @@ def patch(root):
         elif name in DISPUTED:
             goals,url,note,status = DISPUTED[name],TOP,"Totales históricos discrepantes; no activar sin resolución.","pending"
             scope,title = "conflicting_historical_totals","Racinguismo / centenario"
+        elif name in IDENTITY_SOURCES:
+            url, partial, covered = IDENTITY_SOURCES[name]
+            goals = original if partial is None else partial
+            note, status = "Identidad confirmada. Cobertura: "+covered+"; no equivale al total oficial.", "pending"
+            scope,title = "partial_competitions","Ficha estadística o fuente del club"
+        elif name == "Rafael Zuviría":
+            goals,url,note,status = [22,23],WORLD,"Discrepancia entre registro parcial y recopilación histórica; cotejo pendiente.","pending"
+            scope,title = "conflicting_historical_totals","Worldfootball / recopilación histórica"
         elif rank<=50:
             goals,url,note,status = original,HISTORY,"Recopilación histórica de 2010; cifra pendiente de cotejo.","pending"
             scope,title = "editorial_provisional","Recopilación histórica Racing"
@@ -327,7 +348,7 @@ def patch(root):
             existing.setdefault(key(alias),p)
     assert added+matched+len(review)==200
     total=sum(len(c["players"]) for c in clubs)
-    assert total==before-1+added
+    assert (added,matched,len(review),total)==(179,20,1,6994),(added,matched,len(review),total)
     assert len({p["id"] for p in players})==len(players)
     new=html[:start]+json.dumps(clubs,ensure_ascii=False,separators=(",",":")).replace("</","<\\/")+html[end:]
     new,n=re.subn(r"const CATALOG_LENGTH=6816;",f"const CATALOG_LENGTH={total};",new)
