@@ -7,7 +7,7 @@ import sys
 import unicodedata
 
 ROWS = """Julián Vergara|240-260|Vergara
-José Manuel Echeverría|107-140
+José Manuel Echeverría|107-140|José Manuel Echeverría Salaverría;Echeverría
 Sabino Andonegui|127-133|Andonegui
 Juan Jesús Ostívar|116|Ostívar
 Patxi Iriguíbel|103-105|Iriguíbel
@@ -109,7 +109,7 @@ Francisco Silva|1
 Paco Bienzobas|10
 Julio Iturralde|8
 Catachú|6
-José Glaría|11
+José Glaría|11|José Glaría Jordán;Glaría I
 Pablo Recalde|18
 Adolfo Marañón|25
 José Luis Areta|21
@@ -159,7 +159,7 @@ Alfonso Navarro|3
 Aquilino Blanco|2
 Sebastián Fustero|2
 José Ignacio Zubeldia|2
-Francisco Glaría|3
+Francisco Glaría|3|Francisco Glaría Jordán
 Pedro Onaíndia|2
 Félix Tere|1
 Manuel González|2
@@ -207,7 +207,7 @@ José Javier Pascual|2
 Pepín Salcedo|2
 Roberto Elvira|2"""
 CONFIRMED = json.loads(r'''{"Sabino Andonegui":[127,"https://www.osasuna.es/anos-50","verified"],"Ante Budimir":[100,"https://www.osasuna.es/camiseta-budimir-100goles-osasuna","verified"],"José Ángel Ziganda":[63,"https://as.com/futbol/primera/ziganda-el-madrid-no-le-ha-cogido-el-pulso-a-la-temporada-n/","manual"],"Jan Urban":[58,"https://www.noticiasdenavarra.com/osasuna/2022/10/22/budimir-empieza-6145623.html","manual"],"Roberto Torres":[60,"https://www.noticiasdenavarra.com/osasuna/2023/01/01/roberto-torres-despide-osasuna-arropado-6326199.amp.html","manual"],"Juan Jesús Ostívar":[116,"https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/06/leyenda-budimir-llega-100-goles-osasuna-844962-32.html","manual"],"Pierre Webó":[27,"https://www.noticiasdenavarra.com/osasuna/2022/10/22/budimir-empieza-6145623.html","manual"],"Javad Nekounam":[31,"https://www.noticiasdenavarra.com/osasuna/2022/10/22/budimir-empieza-6145623.html","manual"]}''')
-REVIEW_ONLY = set(["Serafín","Hormaeche","Maxi Rodríguez (años 60)","Carlos García","Eloy","Dioni (años 80)","Benito","José Mari","Pauet","Chechu","Cholo","Manuel González","Antonio Sánchez","Álex Fernández","Gerardo García","Javi García","Jhon Mondragón","Miguel Ángel Sola","José Glaría","Francisco Glaría","José Manuel Echeverría","Jesús María Echeverría"])
+REVIEW_ONLY = set(["Serafín","Hormaeche","Maxi Rodríguez (años 60)","Carlos García","Eloy","Dioni (años 80)","Benito","José Mari","Pauet","Chechu","Cholo","Manuel González","Antonio Sánchez","Álex Fernández","Gerardo García","Javi García","Jhon Mondragón","Miguel Ángel Sola","Jesús María Echeverría"])
 HISTORY = "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/06/leyenda-budimir-llega-100-goles-osasuna-844962-32.html"
 LEAGUE = "https://telestats.net/teams/osasuna/"
 ARCHIVE = "https://www.bdfutbol.com/e/e2a27.html"
