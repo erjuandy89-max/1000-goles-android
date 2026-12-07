@@ -15,6 +15,7 @@ on:
       - 'scripts/patch_celta_catalog.py'
       - 'scripts/patch_alaves_catalog.py'
       - 'scripts/patch_real_madrid_catalog.py'
+      - 'scripts/patch_barcelona_catalog.py'
       - 'scripts/patch_elche_catalog.py'
       - 'scripts/patch_real_sociedad_catalog.py'
       - 'scripts/patch_athletic_catalog.py'
@@ -74,9 +75,10 @@ jobs:
           python3 scripts/patch_celta_catalog.py temporal/android
           python3 scripts/patch_alaves_catalog.py temporal/android
           python3 scripts/patch_real_madrid_catalog.py temporal/android
+          python3 scripts/patch_barcelona_catalog.py temporal/android
           test -s temporal/android/app/src/main/assets/index.html
           python3 temporal/android/docs/verificar_proyecto.py
-          grep -F 'versionCode 42' temporal/android/app/build.gradle
+          grep -F 'versionCode 43' temporal/android/app/build.gradle
           python3 -c 'import json,re,pathlib; s=pathlib.Path("temporal/android/app/src/main/assets/index.html").read_text(); clubs=json.JSONDecoder().raw_decode(s.split("const CLUBS_DB=",1)[1])[0]; assert int(re.search(r"const CATALOG_LENGTH=(\d+);",s).group(1))==sum(len(c["players"]) for c in clubs)'
       - name: Generar APK de prueba (no para Play Store)
         run: gradle -p temporal/android --no-daemon --stacktrace :app:assembleDebug
@@ -85,7 +87,7 @@ jobs:
       - name: Entregar APK descargable
         uses: actions/upload-artifact@v4
         with:
-          name: '1000-Goles-1.0.22-APK-PRUEBA'
+          name: '1000-Goles-1.0.23-APK-PRUEBA'
           path: temporal/android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 30
