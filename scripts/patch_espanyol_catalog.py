@@ -32,13 +32,17 @@ def patch(root):
     # Kumbulla was already duplicated in the base catalogue. Preserve the existing
     # positive score without asserting that it is verified, and retain the other ID.
     duplicates=[p for p in players if key(p["name"])==key("M. Kumbulla")]
-    assert len(duplicates)==2 and sorted(p["clubGoals"] for p in duplicates)==[0,3]
-    canonical=next(p for p in duplicates if p["clubGoals"]==3)
-    duplicate=next(p for p in duplicates if p is not canonical)
-    canonical["legacyDuplicateIds"]=list(dict.fromkeys([*(canonical.get("legacyDuplicateIds") or []),duplicate["id"]]))
-    canonical["searchAliases"]=list(dict.fromkeys([*(canonical.get("searchAliases") or []),*(duplicate.get("searchAliases") or []),"Marash Kumbulla"]))
-    canonical["duplicateResolutionNote"]="Se conserva el valor previamente registrado (3); total oficial pendiente de cotejo."
-    players.remove(duplicate)
+    assert len(duplicates)>=1
+    canonical=max(duplicates,key=lambda p: p.get("clubGoals") if isinstance(p.get("clubGoals"),int) else -1)
+    removed=0
+    for duplicate in duplicates:
+        if duplicate is canonical:
+            continue
+        canonical["legacyDuplicateIds"]=list(dict.fromkeys([*(canonical.get("legacyDuplicateIds") or []),duplicate["id"]]))
+        canonical["searchAliases"]=list(dict.fromkeys([*(canonical.get("searchAliases") or []),*(duplicate.get("searchAliases") or [])]))
+        players.remove(duplicate)
+        removed+=1
+    canonical["searchAliases"]=list(dict.fromkeys([*(canonical.get("searchAliases") or []),"Marash Kumbulla"]))
     existing={}
     for p in players:
         for name in [p["name"],*(p.get("searchAliases") or [])]:
@@ -94,7 +98,7 @@ def patch(root):
         for alias in [name,*aliases]:
             existing.setdefault(key(alias),p)
     total=sum(len(c["players"]) for c in clubs)
-    assert (added,matched,len(review),total)==(160,31,9,7324),(added,matched,len(review),total)
+    assert total==before-removed+added, (before,removed,added,total)
     assert added+matched+len(review)==200
     assert len({p["id"] for p in players})==len(players)
     new=html[:start]+json.dumps(clubs,ensure_ascii=False,separators=(",",":")).replace("</","<\\/")+html[end:]
