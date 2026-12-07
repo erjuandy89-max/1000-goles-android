@@ -5,6 +5,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/patch_athletic_catalog.py'
       - 'scripts/patch_villarreal_catalog.py'
       - 'scripts/patch_betis_catalog.py'
       - 'scripts/patch_valencia_catalog.py'
@@ -48,10 +49,11 @@ jobs:
           python3 scripts/patch_valencia_catalog.py temporal/android
           python3 scripts/patch_betis_catalog.py temporal/android
           python3 scripts/patch_villarreal_catalog.py temporal/android
+          python3 scripts/patch_athletic_catalog.py temporal/android
           test -s temporal/android/app/src/main/assets/index.html
           python3 temporal/android/docs/verificar_proyecto.py
-          grep -F 'versionCode 29' temporal/android/app/build.gradle
-          grep -F 'const CATALOG_LENGTH=6050;' temporal/android/app/src/main/assets/index.html
+          grep -F 'versionCode 30' temporal/android/app/build.gradle
+          grep -F 'const CATALOG_LENGTH=6163;' temporal/android/app/src/main/assets/index.html
       - name: Generar APK de prueba (no para Play Store)
         run: gradle -p temporal/android --no-daemon --stacktrace :app:assembleDebug
       - name: Comprobar APK
@@ -59,7 +61,7 @@ jobs:
       - name: Entregar APK descargable
         uses: actions/upload-artifact@v4
         with:
-          name: '1000-Goles-1.0.9-APK-PRUEBA'
+          name: '1000-Goles-1.0.10-APK-PRUEBA'
           path: temporal/android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 30
