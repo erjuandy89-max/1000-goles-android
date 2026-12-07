@@ -206,7 +206,7 @@ Marc Roca|1
 Assane Diao|1
 Rodrigo Riquelme|1
 Natan|1"""
-EXISTING = ""
+EXISTING = {"Hipólito «Poli» Rincón": "Poli Rincón", "Jesús Capitán «Capi»": "Capi", "Denílson": "Denílson de Oliveira", "Cucho Hernández": "Cucho"}
 ALIASES = {
     "Francisco González «Paquirri»": ["Paquirri", "Francisco González"],
     "Ángel Martín «Saro»": ["Saro"],
