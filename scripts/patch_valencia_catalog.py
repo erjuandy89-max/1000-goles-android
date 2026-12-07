@@ -241,7 +241,6 @@ ALIASES = {
     "Mista": ["Miguel Ángel Ferrer"],
     "Voro": ["Salvador González"],
     "Gabi Moya": ["Gabriel Moya"],
-    "Javi Guerra (1982)": ["Javi Guerra"],
     "José Sánchez Lage": ["Sánchez Lage"],
     "Eloy Olaya": ["Eloy"],
     "Munir El Haddadi": ["Munir"],
@@ -270,7 +269,7 @@ def patch(root):
     existing = {key(p["name"]): p for p in players}
     rows = [(n,v,False) for n,v in (line.split("|") for line in ROWS.splitlines())]
     rows += [(n,v,True) for n,v in (line.split("|") for line in LEAGUE_MINIMA.splitlines())]
-    assert len({key(n) for n,_,_ in rows}) == len(rows)
+    assert len(rows) == 200 and len({key(n) for n,_,_ in rows}) == 200
     added = matched = held = pending = 0
     review = []
     for rank,(name,value,league) in enumerate(rows,1):
@@ -317,7 +316,7 @@ def patch(root):
     club["editorialUnresolvedGoals"] = review
     total = sum(len(c["players"]) for c in clubs)
     assert added + matched + held == len(rows)
-    assert total == before + added
+    assert (added, matched, held, total) == (152, 38, 10, 5730), (added, matched, held, total)
     assert len({p["id"] for p in players}) == len(players)
     new = html[:start] + json.dumps(clubs, ensure_ascii=False, separators=(",",":")).replace("</","<\\/") + html[end:]
     new, n = re.subn(r"const CATALOG_LENGTH=5578;", f"const CATALOG_LENGTH={total};", new)
