@@ -1,4 +1,4 @@
-name: Publicar AAB firmado - 1000 Goles 1.0.14
+name: Publicar AAB firmado - 1000 Goles 1.0.15
 
 on:
   workflow_dispatch:
@@ -45,12 +45,13 @@ jobs:
           python3 scripts/patch_elche_catalog.py temporal/android
           python3 scripts/patch_getafe_catalog.py temporal/android
           python3 scripts/patch_sevilla_catalog.py temporal/android
+          python3 scripts/patch_racing_catalog.py temporal/android
           grep -F 'minSdk 24' temporal/android/app/build.gradle
           test -s temporal/android/app/build.gradle
           grep -F 'targetSdk 36' temporal/android/app/build.gradle
-          grep -F 'versionCode 34' temporal/android/app/build.gradle
+          grep -F 'versionCode 35' temporal/android/app/build.gradle
           grep -F "applicationId 'com.erjuandy.goles1000.global'" temporal/android/app/build.gradle
-          grep -F 'const CATALOG_LENGTH=6816;' temporal/android/app/src/main/assets/index.html
+          grep -F 'const CATALOG_LENGTH=6984;' temporal/android/app/src/main/assets/index.html
           python3 temporal/android/docs/verificar_proyecto.py
       - name: Recuperar clave privada con GitHub Secrets
         shell: bash
@@ -87,7 +88,7 @@ jobs:
       - name: Entregar AAB para Google Play
         uses: actions/upload-artifact@v4
         with:
-          name: '1000-Goles-1.0.14-GOOGLE-PLAY-AAB'
+          name: '1000-Goles-1.0.15-GOOGLE-PLAY-AAB'
           path: temporal/android/app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
           retention-days: 30
