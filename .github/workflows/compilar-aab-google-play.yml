@@ -51,7 +51,7 @@ jobs:
           grep -F 'targetSdk 36' temporal/android/app/build.gradle
           grep -F 'versionCode 35' temporal/android/app/build.gradle
           grep -F "applicationId 'com.erjuandy.goles1000.global'" temporal/android/app/build.gradle
-          grep -F 'const CATALOG_LENGTH=6984;' temporal/android/app/src/main/assets/index.html
+          grep -F 'const CATALOG_LENGTH=6994;' temporal/android/app/src/main/assets/index.html
           python3 temporal/android/docs/verificar_proyecto.py
       - name: Recuperar clave privada con GitHub Secrets
         shell: bash
