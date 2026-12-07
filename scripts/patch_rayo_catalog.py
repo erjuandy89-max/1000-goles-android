@@ -42,8 +42,8 @@ Roberto Peragón|22|Peragón
 Onésimo Sánchez|22|Onésimo
 Fernando Morena|21
 Lorenzo Benito|21
-Emiliano J.|21
-Salamanca|21
+Emiliano Jiménez Santos|21|Emiliano
+Eliseo Salamanca Franco|21|Salamanca
 Alvarito|32
 Coke Andújar|20|Coke;Jorge Andújar Moreno
 Diego Klimowicz|18
@@ -54,8 +54,8 @@ Hugo Sánchez|17
 Michu|17|Miguel Pérez Cuesta
 Daniel Aquino|16
 Rafael García Cortés|16
-Francisco E.|16
-Moya|16
+Enrique Fernández Francisco|16|Francisco
+Francisco Moya Gómez|16|Moya
 Carlos Llorens|16
 Andrija Delibašić|15|Andrija Delibasic
 Manucho|15
@@ -139,9 +139,9 @@ José María Movilla|5|Movilla
 Jesús Diego Cota|5|Cota
 José Luis Salcedo Nieto|5
 Ximo Enguix|5
-Díez|5
+Francisco Javier Díez Valentín|5|Díez
 Ángel Luis Morón Romero|13
-Favret|5
+Rubén Omar Favret|5|Favret
 Tito|5|Roberto Román Triguero
 Rubén Rochina|4
 Juan Ramón López Muñiz|4|Muñiz
@@ -157,10 +157,10 @@ Luis Advíncula|3
 Eduardo Estíbariz|3
 Ricardo Perdomo|3
 Juan Ramón Comas|3
-Mauri|3
+Mauricio Rey Moreno|3|Mauri
 Pepe Mejías|3
 Manuel Peñalva|3
-Nino (1926)|3
+Antonino Domínguez Barco|3|Nino
 Moisés Arteaga|3
 Josemi López|3
 Borja García|3
@@ -171,7 +171,7 @@ Dmitri Radchenko|3|Dmitri Radchenko
 David Cubillo|3
 Juan Gabriel Martín Arranz|3
 Joaquín Enrique González Robles|3
-Mate|3
+Francisco Ramón Mate Rodríguez|3|Mate;Maté
 Diego Torres|3
 Saúl Ñíguez|2
 José Carlos Fernández|2|José Carlos
@@ -184,10 +184,10 @@ Hélder Baptista|2
 Diego Mainz|2
 Salvador Funet Sardina|2
 Alejandro Arribas|2
-Flaco|2
+José María Avizanda Glaría|2|Flaco
 Emiliano Velázquez|2
-Rial|2
-Roberto (1980/81)|2
+Santiago Bartolomé Rial|2|Rial
+Roberto Barbero Sánchez|2|Roberto
 Miguel Hernández|2
 Máximo Hernández|1
 Iván Balliu|1
@@ -223,9 +223,23 @@ CONFIRMED = {
     "Félix Bardera": (43,HISTORY,ANNEX), "Guilherme de Cássio": (43,HISTORY,EFE),
     "Radamel Falcao": (12,AS,TRANSFER), "Diego Costa": (10,AS,EFE),
     "David Cobeño": (1,COBENO,BDF),
+    "Emiliano Jiménez Santos": (31,"https://www.rprengel.de/e/egols5.html?col=gols&sort=desc",ANNEX),
+    "Enrique Fernández Francisco": (31,BDF,ANNEX),
 }
 # Incomplete identities stay in review rather than creating potentially duplicate players.
-REVIEW_ONLY = set(["Emiliano J.","Francisco E.","Moya","Salamanca","Díez","Favret","Nino (1926)","Mate","Flaco","Rial","Roberto (1980/81)","Mauri","Juanito"])
+REVIEW_ONLY = {"Juanito"}
+IDENTIFIED = {
+    "Francisco Moya Gómez": (17,"https://www.rprengel.de/e/egols5.html?col=hd&sort=desc"),
+    "Eliseo Salamanca Franco": (21,BDF),
+    "Francisco Javier Díez Valentín": (6,"https://www.rprengel.de/e/egols5.html?col=pgols&sort=desc"),
+    "Rubén Omar Favret": (9,BDF),
+    "Antonino Domínguez Barco": (None,"https://www.bdfutbol.com/t/t1958-595.html?t=plantilla"),
+    "Francisco Ramón Mate Rodríguez": (8,BDF),
+    "José María Avizanda Glaría": (2,"https://quickersports.com/football/encyclopaedia/played-for/rayo-vallecano?hl=es"),
+    "Santiago Bartolomé Rial": (None,"https://www.bdfutbol.com/es/j/j5113.html"),
+    "Roberto Barbero Sánchez": (2,"https://www.soccerdbdata.com/?ts=9039&view=xteam"),
+    "Mauricio Rey Moreno": (8,"https://www.bdfutbol.com/e/elig5.html"),
+}
 CONFLICTS = {
     "Dmitri Radchenko": ([1,3],EFE,"https://es.besoccer.com/jugador/trayectoria/radchenko-258475"),
     "Toni Polster": ([14,15],EFE,BDF),
@@ -274,6 +288,10 @@ def patch(root):
         elif name in CONFLICTS:
             goals,url,alt=CONFLICTS[name]
             scope,status,note="conflicting_totals","pending","Cifras discrepantes o de fechas distintas; no activar un nuevo total."
+        elif name in IDENTIFIED:
+            partial,url=IDENTIFIED[name]
+            goals,alt=original if partial is None else partial,None
+            scope,status,note="partial_competitions","pending","Identidad contrastada; cifra de cobertura parcial o pendiente de cotejo."
         else:
             goals,url,alt=original,None,None
             scope,status,note="editorial_provisional","pending","Recopilación anterior; falta cotejo individual de identidad, etapa y goles oficiales."
@@ -308,7 +326,7 @@ def patch(root):
         for alias in [name,*aliases]:
             existing.setdefault(key(alias),p)
     total=sum(len(c["players"]) for c in clubs)
-    assert (added,matched,len(review),total)==(159,28,13,7153),(added,matched,len(review),total)
+    assert (added,matched,len(review),total)==(171,28,1,7165),(added,matched,len(review),total)
     assert added+matched+len(review)==200
     assert len({p["id"] for p in players})==len(players)
     new=html[:start]+json.dumps(clubs,ensure_ascii=False,separators=(",",":")).replace("</","<\\/")+html[end:]
