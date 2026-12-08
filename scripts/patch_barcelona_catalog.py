@@ -85,6 +85,96 @@ AUDIT_20261208 = [
     "Danny Rose",
     10,
     "https://www.tottenhamhotspur.com/news/991731/player-update"
+  ],
+  [
+    "arsenal_fc",
+    "John Radford",
+    149,
+    "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._records_and_statistics"
+  ],
+  [
+    "arsenal_fc",
+    "David O'Leary",
+    14,
+    "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._records_and_statistics"
+  ],
+  [
+    "arsenal_fc",
+    "Emmanuel Adebayor",
+    62,
+    "https://www.arsenal.com/men/emmanuel-adebayor-apaj47r6sI6Z"
+  ],
+  [
+    "chelsea_fc",
+    "Roberto Di Matteo",
+    26,
+    "https://store.chelseafc.com/en/chelsea-di-matteo-2000-signed-framed-shirt/p-354411293471075064%2Bz-94-3252300358"
+  ],
+  [
+    "chelsea_fc",
+    "David Luiz",
+    18,
+    "https://www.chelseafc.com/en/news/article/the-17-brazilian-players-to-have-represented-chelsea"
+  ],
+  [
+    "manchester_city",
+    "James Milner",
+    18,
+    "https://www.mancity.com/news/first-team/first-team-news/2015/july/milner-joins-liverpool"
+  ],
+  [
+    "manchester_city",
+    "Pablo Zabaleta",
+    12,
+    "https://www.mancity.com/news/mens/pablo-zabaleta-reveals-what-he-misses-most-about-football-63781214"
+  ],
+  [
+    "manchester_city",
+    "Samir Nasri",
+    27,
+    "https://www.mancity.com/news/first-team/first-team-news/2017/august/samir-nasri-leaves-man-city"
+  ],
+  [
+    "manchester_city",
+    "Aleksandar Kolarov",
+    21,
+    "https://www.mancity.com/features/citymag-jan-2024/"
+  ],
+  [
+    "manchester_united",
+    "Nemanja Matić",
+    4,
+    "https://www.mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/matic_nemanja.html"
+  ],
+  [
+    "tottenham_hotspur",
+    "Timo Werner",
+    3,
+    "https://www.tottenhamhotspur.com/news/983318/player-update"
+  ],
+  [
+    "fc_barcelona",
+    "Quini",
+    73,
+    "https://www.mundodeportivo.com/futbol/fc-barcelona/barca-goles/20250827/1002518804/quini-73-tantos-poker-osasuna.html"
+  ],
+  [
+    "fc_barcelona",
+    "João Félix",
+    10,
+    "https://footbase.org/es/players/joao-felix"
+  ],
+  [
+    "athletic_club",
+    "Ander Herrera",
+    11,
+    "https://www.athletic-club.eus/jugadores/ander-herrera-aguera/"
+  ],
+  [
+    "athletic_club",
+    "Fernando Amorebieta",
+    4,
+    "https://www.athletic-club.eus/jugadores/fernando-amorebieta-mardaras/"
   ]
 ]
 
@@ -101,8 +191,8 @@ def apply_cross_club_audit(clubs):
             "checkedAt": "2026-12-08",
             "timeBasis": "completed_club_spell",
             "sourceUrl": url,
-            "sourceTitle": club["name"] + " · archivo oficial",
-            "note": "Total oficial del primer equipo; etapa finalizada.",
+            "sourceTitle": "Registro de competiciones · " + club["name"],
+            "note": "Total oficial del primer equipo; etapa finalizada. Quini: 73 en competición, no los 101 de la cifra global con amistosos." if name == "Quini" else "Total oficial del primer equipo; etapa finalizada.",
         }
         p["catalogStatus"] = "Goles oficiales del club contrastados con fuente"
         p.pop("editorialGoalCandidate", None)
