@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 7,
+  "revision": 8,
   "updatedAt": "2026-12-08",
-  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton.",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla.",
   "clubs": [
     {
       "id": "liverpool_fc",
@@ -1808,6 +1808,283 @@
             "checkedAt": "2026-12-08",
             "timeBasis": "completed_club_spell",
             "sourceUrl": "https://www.goodisonnews.com/match/everton-icon-steven-pienaar-reveals-what-he-tells-players-about-the-club",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "sl_benfica",
+      "players": [
+        {
+          "name": "Nemanja Matić",
+          "clubGoals": 9,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.slbenfica.pt/pt-pt/agora/noticias/2017_2018/10/16/benfica-futebol-matic-manchester-united-champions",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Éverton Cebolinha",
+          "clubGoals": 15,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/benfica-encaixa-mais-15-milhoes-de-euros-com-everton-cebolinha",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "António Silva",
+          "clubGoals": 10,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/08/01/futebol-benfica-antonio-silva-obrigado-transferencia-bournemouth",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Florentino Luís",
+          "clubGoals": 4,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.zerozero.pt/jogador/florentino-luis/166229/equipas",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Arthur Cabral",
+          "clubGoals": 18,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.slbenfica.pt/pt-pt/agora/noticias/2025/06/09/futebol-benfica-arthur-cabral-saida-transferencia-botafogo",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "fc_oporto",
+      "players": [
+        {
+          "name": "Danilo Pereira",
+          "clubGoals": 19,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.zerozero.pt/estatisticas/danilo-pereira-fc-porto/p74722-t9?ano=0&epoca_id=0&filter_escalao=all&filter_match=in_with&grp=1&id_comp=0&key=player_in_team&page=3",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Alex Sandro",
+          "clubGoals": 3,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.zerozero.pt/jogador/alex-sandro/76601/equipas",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Otávio Monteiro",
+          "clubGoals": 31,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.abola.pt/noticias/o-pormaior-do-ultimo-fc-porto-farense-gigante-espanhol-na-homenagem-ao-baixinho-2024091414295309800",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Sérgio Oliveira",
+          "clubGoals": 39,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.zerozero.pt/jogador/sergio-oliveira/74743/equipas",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "ssc_napoli",
+      "players": [
+        {
+          "name": "Gianfranco Zola",
+          "clubGoals": 36,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://calcio.napoli.it/calciatori/gianfranco-zola.html",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Manolo Gabbiadini",
+          "clubGoals": 25,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://fbref.com/en/players/8f866fe8/all_comps/Manolo-Gabbiadini-Stats---All-Competitions",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Giovanni Simeone",
+          "clubGoals": 14,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://sscnapoli.it/news/ufficiale-simeone-al-torino",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_rb_leipzig",
+      "players": [
+        {
+          "name": "Timo Werner",
+          "clubGoals": 113,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.com/rb-leipzig/toptorschuetzen/verein/23826/wettbewerb_id/alle/position/alle/detailposition/alle/plus/1",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Emil Forsberg",
+          "clubGoals": 71,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://rbleipzig.com/de/news/transfer-wechsel-emil-forsberg-rb-leipzig-new-york-red-bulls",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Yussuf Poulsen",
+          "clubGoals": 95,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.com/rb-leipzig/toptorschuetzen/verein/23826/wettbewerb_id/alle/position/alle/detailposition/alle/plus/1",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Mohamed Simakan",
+          "clubGoals": 7,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://datencenter.dfb.de/en/data-center/people/393171/player",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Kevin Kampl",
+          "clubGoals": 10,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://rbleipzig.com/en/news/kevin-kampl-rb-leipzig-vs-fc-bayern-munchen-send-off",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "sevilla_fc",
+      "players": [
+        {
+          "name": "Grzegorz Krychowiak",
+          "clubGoals": 5,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.bdfutbol.com/es/e/egols33.html",
             "sourceTitle": "Registro de competiciones del primer equipo",
             "note": "Total oficial del primer equipo; etapa finalizada."
           },
