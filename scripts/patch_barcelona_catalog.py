@@ -12,6 +12,102 @@ SEASON="https://en.wikipedia.org/wiki/2026%E2%80%9327_FC_Barcelona_season#Goalsc
 def key(s):
     return "".join(c for c in unicodedata.normalize("NFKD",s).casefold() if c.isalnum())
 
+# Separate audit of existing players: official club first-team totals.
+AUDIT_20261208 = [
+  [
+    "liverpool_fc",
+    "John Aldridge",
+    63,
+    "https://www.liverpoolfc.com/past-players/john-aldridge"
+  ],
+  [
+    "liverpool_fc",
+    "Graeme Souness",
+    55,
+    "https://www.liverpoolfc.com/graeme-souness"
+  ],
+  [
+    "liverpool_fc",
+    "Jamie Redknapp",
+    41,
+    "https://www.liverpoolfc.com/info/jamie-redknapp"
+  ],
+  [
+    "manchester_united",
+    "Bryan Robson",
+    99,
+    "https://www.manutd.com/en/news/seven-reasons-bryan-robson-is-a-manchester-united-icon"
+  ],
+  [
+    "manchester_united",
+    "Antonio Valencia",
+    25,
+    "https://www.manutd.com/en/news/who-have-been-man-utd-most-unsung-under-rated-players"
+  ],
+  [
+    "manchester_united",
+    "Marouane Fellaini",
+    22,
+    "https://www.manutd.com/en/news/utd-podcast-how-marouane-fellaini-overcame-most-difficult-season-of-career"
+  ],
+  [
+    "manchester_united",
+    "Ander Herrera",
+    20,
+    "https://www.manutd.com/en/news/top-10-countries-for-scoring-man-utd-goals-in-history"
+  ],
+  [
+    "tottenham_hotspur",
+    "Eriksen",
+    69,
+    "https://www.tottenhamhotspur.com/news/983892/ill-always-be-very-thankful-to-him-eriksen-on-thomas"
+  ],
+  [
+    "tottenham_hotspur",
+    "Paul Gascoigne",
+    33,
+    "https://www.tottenhamhotspur.com/news/1079626/copy-paul-gascoigne"
+  ],
+  [
+    "tottenham_hotspur",
+    "Aaron Lennon",
+    30,
+    "https://www.tottenhamhotspur.com/news/1041107/lennon-joins-everton"
+  ],
+  [
+    "tottenham_hotspur",
+    "David Ginola",
+    22,
+    "https://www.tottenhamhotspur.com/the-club/history/hall-of-fame/david-ginola"
+  ],
+  [
+    "tottenham_hotspur",
+    "Danny Rose",
+    10,
+    "https://www.tottenhamhotspur.com/news/991731/player-update"
+  ]
+]
+
+def apply_cross_club_audit(clubs):
+    for club_id, name, goals, url in AUDIT_20261208:
+        club = next(c for c in clubs if c["id"] == club_id)
+        matches = [p for p in club["players"] if key(p["name"]) == key(name)]
+        assert len(matches) == 1, (club_id, name, len(matches))
+        p = matches[0]
+        p["clubGoals"] = goals
+        p["clubGoalVerification"] = {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": url,
+            "sourceTitle": club["name"] + " · archivo oficial",
+            "note": "Total oficial del primer equipo; etapa finalizada.",
+        }
+        p["catalogStatus"] = "Goles oficiales del club contrastados con fuente"
+        p.pop("editorialGoalCandidate", None)
+    print(f"OK auditoría multiclub: {len(AUDIT_20261208)} fichas actualizadas")
+
 def patch(root):
     path=root/"app/src/main/assets/index.html"
     html=path.read_text(encoding="utf-8")
@@ -85,6 +181,7 @@ def patch(root):
     assert total==before+added and len(players)==initial+added
     assert added+matched+len(review)==len(ROWS)
     assert len({p["id"] for p in players})==len(players)
+    apply_cross_club_audit(clubs)
     new=html[:start]+json.dumps(clubs,ensure_ascii=False,separators=(",",":")).replace("</","<\\/")+html[end:]
     new,n=re.subn(r"const CATALOG_LENGTH="+str(before)+r";",f"const CATALOG_LENGTH={total};",new)
     assert n==1
