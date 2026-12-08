@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 12,
+  "revision": 13,
   "updatedAt": "2026-12-08",
-  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla. Nueva tanda: 14 fichas pendientes de Atalanta, Valencia, Sevilla, Leipzig y Real Madrid. Nueva tanda: 30 fichas pendientes de Deportivo, Málaga, Espanyol y Celtic. Nueva tanda: 34 fichas pendientes de Shakhtar, Galatasaray, Fenerbahce y Besiktas. Revisión 12: 18 fichas nuevas contrastadas y 23 cifras sincronizadas desde la auditoría de compilación.",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla. Nueva tanda: 14 fichas pendientes de Atalanta, Valencia, Sevilla, Leipzig y Real Madrid. Nueva tanda: 30 fichas pendientes de Deportivo, Málaga, Espanyol y Celtic. Nueva tanda: 34 fichas pendientes de Shakhtar, Galatasaray, Fenerbahce y Besiktas. Revisión 12: 18 fichas nuevas contrastadas y 23 cifras sincronizadas desde la auditoría de compilación. Revisión 13: 31 fichas pendientes de Feyenoord, Sporting, Rangers, Fiorentina y Nottingham Forest.",
   "clubs": [
     {
       "id": "liverpool_fc",
@@ -3833,6 +3833,465 @@
             "sourceUrl": "https://www.premierleague.com/es/news/4631535/history-of-aston-villas-100-club",
             "sourceTitle": "Registro de competiciones · Aston Villa",
             "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_feyenoord",
+      "players": [
+        {
+          "name": "Robin van Persie",
+          "clubGoals": 46,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://feyenoordhistorie.nl/spelers/59-robin-van-persie",
+            "sourceTitle": "Archivo histórico de competiciones · Feyenoord",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Giovanni van Bronckhorst",
+          "clubGoals": 37,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://feyenoordhistorie.nl/spelers/123-giovanni-van-bronckhorst",
+            "sourceTitle": "Archivo histórico de competiciones · Feyenoord",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Pierre van Hooijdonk",
+          "clubGoals": 72,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://feyenoordhistorie.nl/spelers/65-pierre-van-hooijdonk",
+            "sourceTitle": "Archivo histórico de competiciones · Feyenoord",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Graziano Pellè",
+          "clubGoals": 55,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://feyenoordhistorie.nl/spelers/760-graziano-pelle",
+            "sourceTitle": "Archivo histórico de competiciones · Feyenoord",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Salomon Kalou",
+          "clubGoals": 42,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://feyenoordhistorie.nl/spelers/61-salomon-kalou",
+            "sourceTitle": "Archivo histórico de competiciones · Feyenoord",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_sporting_cp",
+      "players": [
+        {
+          "name": "Cristiano Ronaldo",
+          "clubGoals": 5,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.wikisporting.com/index.php?title=Cristiano_Ronaldo",
+            "sourceTitle": "Archivo histórico de competiciones · Sporting CP",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Nani",
+          "clubGoals": 33,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.wikisporting.com/index.php?title=Estat%C3%ADsticas_dos_Futebolistas_do_Sporting",
+            "sourceTitle": "Archivo histórico de competiciones · Sporting CP",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Luís Figo",
+          "clubGoals": 23,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.wikisporting.com/index.php?title=Estat%C3%ADsticas_dos_Futebolistas_do_Sporting",
+            "sourceTitle": "Archivo histórico de competiciones · Sporting CP",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "William Carvalho",
+          "clubGoals": 11,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.wikisporting.com/index.php?title=Estat%C3%ADsticas_dos_Futebolistas_do_Sporting",
+            "sourceTitle": "Archivo histórico de competiciones · Sporting CP",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Adrien Silva",
+          "clubGoals": 39,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.wikisporting.com/index.php?title=Estat%C3%ADsticas_dos_Futebolistas_do_Sporting",
+            "sourceTitle": "Archivo histórico de competiciones · Sporting CP",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Sebastián Coates",
+          "clubGoals": 37,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.wikisporting.com/index.php?title=Estat%C3%ADsticas_dos_Futebolistas_do_Sporting",
+            "sourceTitle": "Archivo histórico de competiciones · Sporting CP",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Bas Dost",
+          "clubGoals": 93,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.wikisporting.com/index.php?title=Estat%C3%ADsticas_dos_Futebolistas_do_Sporting",
+            "sourceTitle": "Archivo histórico de competiciones · Sporting CP",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Bryan Ruiz",
+          "clubGoals": 18,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.wikisporting.com/index.php?title=Estat%C3%ADsticas_dos_Futebolistas_do_Sporting",
+            "sourceTitle": "Archivo histórico de competiciones · Sporting CP",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Rui Patrício",
+          "clubGoals": 0,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.wikisporting.com/index.php?title=Estat%C3%ADsticas_dos_Futebolistas_do_Sporting",
+            "sourceTitle": "Archivo histórico de competiciones · Sporting CP",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "ampl_rangers_fc",
+      "players": [
+        {
+          "name": "Ally McCoist",
+          "clubGoals": 355,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://therangersarchives.co.uk/glasgow-rangers-player-records-2/",
+            "sourceTitle": "Archivo histórico de competiciones · Rangers FC",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Paul Gascoigne",
+          "clubGoals": 39,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://therangersarchives.co.uk/gascoigne-paul/",
+            "sourceTitle": "Archivo histórico de competiciones · Rangers FC",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Brian Laudrup",
+          "clubGoals": 45,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://therangersarchives.co.uk/laudrup-brian/",
+            "sourceTitle": "Archivo histórico de competiciones · Rangers FC",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Barry Ferguson",
+          "clubGoals": 60,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://therangersarchives.co.uk/ferguson-barry/",
+            "sourceTitle": "Archivo histórico de competiciones · Rangers FC",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Steven Davis",
+          "clubGoals": 27,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://therangersarchives.co.uk/davis-steven/",
+            "sourceTitle": "Archivo histórico de competiciones · Rangers FC",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Ryan Kent",
+          "clubGoals": 32,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://therangersarchives.co.uk/kent-ryan/",
+            "sourceTitle": "Archivo histórico de competiciones · Rangers FC",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Scott Arfield",
+          "clubGoals": 42,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://therangersarchives.co.uk/arfield-scott/",
+            "sourceTitle": "Archivo histórico de competiciones · Rangers FC",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Alfredo Morelos",
+          "clubGoals": 124,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://therangersarchives.co.uk/players/",
+            "sourceTitle": "Archivo histórico de competiciones · Rangers FC",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Connor Goldson",
+          "clubGoals": 21,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://therangersarchives.co.uk/players/",
+            "sourceTitle": "Archivo histórico de competiciones · Rangers FC",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_acf_fiorentina",
+      "players": [
+        {
+          "name": "Gabriel Batistuta",
+          "clubGoals": 207,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_ACF_Fiorentina_players",
+            "sourceTitle": "Archivo histórico de competiciones · ACF Fiorentina",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Roberto Baggio",
+          "clubGoals": 55,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_ACF_Fiorentina_players",
+            "sourceTitle": "Archivo histórico de competiciones · ACF Fiorentina",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Adrian Mutu",
+          "clubGoals": 70,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_ACF_Fiorentina_players",
+            "sourceTitle": "Archivo histórico de competiciones · ACF Fiorentina",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Stevan Jovetić",
+          "clubGoals": 40,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_ACF_Fiorentina_players",
+            "sourceTitle": "Archivo histórico de competiciones · ACF Fiorentina",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Giacomo Bonaventura",
+          "clubGoals": 22,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_ACF_Fiorentina_players",
+            "sourceTitle": "Archivo histórico de competiciones · ACF Fiorentina",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_nottingham_forest",
+      "players": [
+        {
+          "name": "John Robertson",
+          "clubGoals": 95,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://footballfacts.co.uk/clubs/england/nottingham-forest/nottingham-forest.php",
+            "sourceTitle": "Archivo histórico de competiciones · Nottingham Forest",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Stuart Pearce",
+          "clubGoals": 88,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://footballfacts.co.uk/clubs/england/nottingham-forest/nottingham-forest.php",
+            "sourceTitle": "Archivo histórico de competiciones · Nottingham Forest",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Garry Birtles",
+          "clubGoals": 96,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://footballfacts.co.uk/clubs/england/nottingham-forest/nottingham-forest.php",
+            "sourceTitle": "Archivo histórico de competiciones · Nottingham Forest",
+            "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
