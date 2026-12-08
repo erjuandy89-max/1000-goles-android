@@ -175,7 +175,25 @@ AUDIT_20261208 = [
     "Fernando Amorebieta",
     4,
     "https://www.athletic-club.eus/jugadores/fernando-amorebieta-mardaras/"
-  ]
+  ],
+  ["liverpool_fc","Lucas Leiva",7,"https://www.lfchistory.net/stats/player-goal-per-game-ratio"],
+  ["arsenal_fc","Emmanuel Petit",11,"https://thearsenalreview.com/players/"],
+  ["arsenal_fc","Liam Brady",59,"https://thearsenalreview.com/players/"],
+  ["arsenal_fc","Gilberto Silva",24,"https://thearsenalreview.com/players/"],
+  ["arsenal_fc","Jack Wilshere",14,"https://thearsenalreview.com/players/"],
+  ["arsenal_fc","Oleksandr Zinchenko",3,"https://thearsenalreview.com/players/"],
+  ["chelsea_fc","Raheem Sterling",19,"https://www.chelseafc.com/en/news/article/pre-season-briefing-2025-26-part-two"],
+  ["chelsea_fc","Jadon Sancho",5,"https://www.chelseafc.com/en/news/article/chelsea-goals-in-2024-25-who-how-and-when-they-were-scored"],
+  ["manchester_city","Micah Richards",10,"https://www.mancity.com/mancitylegends/richards-micah"],
+  ["manchester_city","Oscar Bobb",3,"https://live.mancity.com/news/mens/oscar-bobb-man-city-63905299"],
+  ["borussia_dortmund","Matthias Sammer",23,"https://datencenter.dfb.de/en/data-center/people/matthias-sammer/player"],
+  ["borussia_dortmund","Sebastian Kehl",22,"https://www--worldfootball--net.c.hs-data.com/teams/te258/borussia-dortmund/records-all-time-goals/"],
+  ["borussia_dortmund","Roman Bürki",0,"https://datencenter.dfb.de/personen/roman-buerki/spieler"],
+  ["borussia_dortmund","Jamie Bynoe-Gittens",17,"https://www--worldfootball--net.c.hs-data.com/teams/te258/borussia-dortmund/records-all-time-goals/"],
+  ["ac_milan","Massimo Ambrosini",36,"https://www.acmilan.com/en/club/legends/players/ambrosini"],
+  ["ac_milan","Filippo Galli",4,"https://www.acmilan.com/en/club/legends/players/filippo-galli"],
+  ["ac_milan","Giacomo Bonaventura",35,"https://www.acmilan.com/en/news/articles/history/2023-12-07/time-machine-bonaventura-in-atalanta-v-ac-milan"],
+  ["bayern_munich","Franz Roth",95,"https://www--worldfootball--net.c.hs-data.com/teams/te209/bayern-munich/records-all-time-goals/"]
 ]
 
 def apply_cross_club_audit(clubs):

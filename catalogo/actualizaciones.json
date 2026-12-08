@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
-  "updatedAt": "2026-12-06",
-  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club.",
+  "revision": 3,
+  "updatedAt": "2026-12-08",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados.",
   "clubs": [
     {
       "id": "liverpool_fc",
@@ -328,6 +328,20 @@
             "method": "historical_competitive_total"
           },
           "catalogStatus": "Goles de club contrastados · 2026-12-06"
+        },
+        {
+          "name": "Lucas Leiva",
+          "clubGoals": 7,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lfchistory.net/stats/player-goal-per-game-ratio",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
       ]
     },
@@ -621,6 +635,274 @@
           "catalogStatus": "Goles de club contrastados · 2026-12-06",
           "era": "2017–2024",
           "pos": "MED"
+        }
+      ]
+    },
+    {
+      "id": "arsenal_fc",
+      "players": [
+        {
+          "name": "Emmanuel Petit",
+          "clubGoals": 11,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://thearsenalreview.com/players/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Liam Brady",
+          "clubGoals": 59,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://thearsenalreview.com/players/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Gilberto Silva",
+          "clubGoals": 24,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://thearsenalreview.com/players/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Jack Wilshere",
+          "clubGoals": 14,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://thearsenalreview.com/players/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Oleksandr Zinchenko",
+          "clubGoals": 3,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://thearsenalreview.com/players/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "chelsea_fc",
+      "players": [
+        {
+          "name": "Raheem Sterling",
+          "clubGoals": 19,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.chelseafc.com/en/news/article/pre-season-briefing-2025-26-part-two",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Jadon Sancho",
+          "clubGoals": 5,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.chelseafc.com/en/news/article/chelsea-goals-in-2024-25-who-how-and-when-they-were-scored",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "manchester_city",
+      "players": [
+        {
+          "name": "Micah Richards",
+          "clubGoals": 10,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.mancity.com/mancitylegends/richards-micah",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Oscar Bobb",
+          "clubGoals": 3,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://live.mancity.com/news/mens/oscar-bobb-man-city-63905299",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "borussia_dortmund",
+      "players": [
+        {
+          "name": "Matthias Sammer",
+          "clubGoals": 23,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://datencenter.dfb.de/en/data-center/people/matthias-sammer/player",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Sebastian Kehl",
+          "clubGoals": 22,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te258/borussia-dortmund/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Roman Bürki",
+          "clubGoals": 0,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://datencenter.dfb.de/personen/roman-buerki/spieler",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Jamie Bynoe-Gittens",
+          "clubGoals": 17,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te258/borussia-dortmund/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "ac_milan",
+      "players": [
+        {
+          "name": "Massimo Ambrosini",
+          "clubGoals": 36,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.acmilan.com/en/club/legends/players/ambrosini",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Filippo Galli",
+          "clubGoals": 4,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.acmilan.com/en/club/legends/players/filippo-galli",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Giacomo Bonaventura",
+          "clubGoals": 35,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.acmilan.com/en/news/articles/history/2023-12-07/time-machine-bonaventura-in-atalanta-v-ac-milan",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "bayern_munich",
+      "players": [
+        {
+          "name": "Franz Roth",
+          "clubGoals": 95,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te209/bayern-munich/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
       ]
     }
