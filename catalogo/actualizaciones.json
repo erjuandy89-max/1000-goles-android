@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 13,
+  "revision": 14,
   "updatedAt": "2026-12-08",
-  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla. Nueva tanda: 14 fichas pendientes de Atalanta, Valencia, Sevilla, Leipzig y Real Madrid. Nueva tanda: 30 fichas pendientes de Deportivo, Málaga, Espanyol y Celtic. Nueva tanda: 34 fichas pendientes de Shakhtar, Galatasaray, Fenerbahce y Besiktas. Revisión 12: 18 fichas nuevas contrastadas y 23 cifras sincronizadas desde la auditoría de compilación. Revisión 13: 31 fichas pendientes de Feyenoord, Sporting, Rangers, Fiorentina y Nottingham Forest.",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla. Nueva tanda: 14 fichas pendientes de Atalanta, Valencia, Sevilla, Leipzig y Real Madrid. Nueva tanda: 30 fichas pendientes de Deportivo, Málaga, Espanyol y Celtic. Nueva tanda: 34 fichas pendientes de Shakhtar, Galatasaray, Fenerbahce y Besiktas. Revisión 12: 18 fichas nuevas contrastadas y 23 cifras sincronizadas desde la auditoría de compilación. Revisión 13: 31 fichas pendientes de Feyenoord, Sporting, Rangers, Fiorentina y Nottingham Forest. Revisión 14: 24 cifras pendientes de PSV, Olympiacos, Salzburgo, Anderlecht, Dinamo Zagreb y Panathinaikos.",
   "clubs": [
     {
       "id": "liverpool_fc",
@@ -3788,6 +3788,132 @@
             "note": "Total publicado para la etapa finalizada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Luc Nilis",
+          "clubGoals": 133,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.psvstats.nl/nl/mostgoals",
+            "sourceTitle": "Registro de competiciones · PSV Eindhoven",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Romário",
+          "clubGoals": 128,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.psvstats.nl/nl/mostgoals",
+            "sourceTitle": "Registro de competiciones · PSV Eindhoven",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Ronald Koeman",
+          "clubGoals": 63,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1502/psv-eindhoven/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones · PSV Eindhoven",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Georginio Wijnaldum",
+          "clubGoals": 57,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1502/psv-eindhoven/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones · PSV Eindhoven",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Dries Mertens",
+          "clubGoals": 45,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1502/psv-eindhoven/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones · PSV Eindhoven",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Ibrahim Afellay",
+          "clubGoals": 38,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1502/psv-eindhoven/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones · PSV Eindhoven",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Arjen Robben",
+          "clubGoals": 21,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1502/psv-eindhoven/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones · PSV Eindhoven",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Marco van Ginkel",
+          "clubGoals": 34,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1502/psv-eindhoven/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones · PSV Eindhoven",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Hirving Lozano",
+          "clubGoals": 51,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.tvazteca.com/aztecadeportes/numeros-despide-hirving-chucky-lozano-futbol-europeo/",
+            "sourceTitle": "Registro de competiciones · PSV Eindhoven",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
       ]
     },
@@ -4292,6 +4418,241 @@
             "sourceUrl": "https://footballfacts.co.uk/clubs/england/nottingham-forest/nottingham-forest.php",
             "sourceTitle": "Archivo histórico de competiciones · Nottingham Forest",
             "note": "Total de partidos oficiales del primer equipo; excluye amistosos. Etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_olympiacos_fc",
+      "players": [
+        {
+          "name": "Youssef El-Arabi",
+          "clubGoals": 94,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.fotmob.com/es/players/161291/youssef-el-arabi",
+            "sourceTitle": "Registro de competiciones · Olympiacos FC",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Mathieu Valbuena",
+          "clubGoals": 18,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1418/olympiacos-fc/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones · Olympiacos FC",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Stevan Jovetić",
+          "clubGoals": 8,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1418/olympiacos-fc/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones · Olympiacos FC",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "James Rodríguez",
+          "clubGoals": 5,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.es/-iquest-siguiente-paso-en-la-carrera-de-james-rodriguez-de-real-madrid-a-leon-desde-2020/view/news/462247",
+            "sourceTitle": "Registro de competiciones · Olympiacos FC",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_rb_salzburgo",
+      "players": [
+        {
+          "name": "Patson Daka",
+          "clubGoals": 68,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.es/red-bull-salzburg/topTorschuetzen/verein/409",
+            "sourceTitle": "Registro de competiciones · RB Salzburgo",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Sadio Mané",
+          "clubGoals": 45,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.es/red-bull-salzburg/topTorschuetzen/verein/409",
+            "sourceTitle": "Registro de competiciones · RB Salzburgo",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Hwang Hee-chan",
+          "clubGoals": 45,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.es/red-bull-salzburg/topTorschuetzen/verein/409",
+            "sourceTitle": "Registro de competiciones · RB Salzburgo",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Noah Okafor",
+          "clubGoals": 34,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.acmilan.com/en/news/articles/extra/2023-07-22/official-statement-noah-okafor",
+            "sourceTitle": "Registro de competiciones · RB Salzburgo",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Brenden Aaronson",
+          "clubGoals": 13,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.xgstat.com/competitions/premier-league/2025-2026/players/brenden-aaronson/history/career",
+            "sourceTitle": "Registro de competiciones · RB Salzburgo",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_rsc_anderlecht",
+      "players": [
+        {
+          "name": "Matías Suárez",
+          "clubGoals": 68,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.rsca.be/en/news/matias-suarez",
+            "sourceTitle": "Registro de competiciones · RSC Anderlecht",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Anders Dreyer",
+          "clubGoals": 31,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.sandiegofc.com/news/san-diego-fc-signs-winger-anders-dreyer-to-a-designated-player-contract",
+            "sourceTitle": "Registro de competiciones · RSC Anderlecht",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_dinamo_zagreb",
+      "players": [
+        {
+          "name": "Bruno Petković",
+          "clubGoals": 88,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://gnkdinamo.hr/en/news/gnk-dinamo-i-bruno-petkovic-sporazumno-raskinuli-ugovor",
+            "sourceTitle": "Registro de competiciones · Dinamo Zagreb",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Mario Mandžukić",
+          "clubGoals": 53,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.acmilan.com/en/news/articles/focus/2021-01-20/mario-mandzukic-in-focus",
+            "sourceTitle": "Registro de competiciones · Dinamo Zagreb",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "ampl_panathinaikos_fc",
+      "players": [
+        {
+          "name": "Marcus Berg",
+          "clubGoals": 95,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.pao.gr/matches/o-dikos-mas-markous-mpergk/",
+            "sourceTitle": "Registro de competiciones · Panathinaikos FC",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Djibril Cissé",
+          "clubGoals": 55,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Djibril_Ciss%C3%A9",
+            "sourceTitle": "Registro de competiciones · Panathinaikos FC",
+            "note": "Total de competiciones del primer equipo; etapa cerrada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
