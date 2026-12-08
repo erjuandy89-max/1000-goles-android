@@ -350,7 +350,25 @@ AUDIT_20261208 = [
   ["hist_fenerbahce_sk","Miroslav Stoch",20,"https://en.wikipedia.org/wiki/List_of_Fenerbah%C3%A7e_S.K._footballers"],
   ["hist_besiktas_jk","Mario Gómez",28,"https://besiktask.info/en-cok-gol-atanlar/"],
   ["hist_besiktas_jk","Ryan Babel",29,"https://besiktask.info/en-cok-gol-atanlar/"],
-  ["hist_besiktas_jk","Atiba Hutchinson",27,"https://besiktask.info/en-cok-gol-atanlar/"]
+  ["hist_besiktas_jk","Atiba Hutchinson",27,"https://besiktask.info/en-cok-gol-atanlar/"],
+  ["fc_barcelona","Vitor Roque",2,"https://www.mundodeportivo.com/futbol/fc-barcelona/20260207/1002615346/2-unicos-goles-vitor-roque.html"],
+  ["atletico_de_madrid","Paulo Futre",60,"https://www.atleticodemadrid.com/noticias/se-cumplen-35-anos-del-debut-de-paulo-futre"],
+  ["atletico_de_madrid","João Félix",34,"https://en.atleticodemadrid.com/noticias/agreement-with-chelsea-for-the-sale-of-jo-o-felix"],
+  ["hist_as_monaco","Radamel Falcao",83,"https://www.asmonaco.com/fr/news/onnis-cossou-falcao-quels-sont-les-meilleurs-buteurs-de-l-histoire-de-l-as-monaco"],
+  ["hist_as_monaco","Wissam Ben Yedder",118,"https://www.asmonaco.com/fr/news/onnis-cossou-falcao-quels-sont-les-meilleurs-buteurs-de-l-histoire-de-l-as-monaco"],
+  ["hist_as_monaco","Thierry Henry",28,"https://www.asmonaco.com/fr/news/onnis-cossou-falcao-quels-sont-les-meilleurs-buteurs-de-l-histoire-de-l-as-monaco"],
+  ["hist_as_monaco","Fabinho",31,"https://www.asmonaco.com/en/news/happy-birthday-fabinho-2"],
+  ["hist_olympique_de_marsella","Didier Drogba",32,"https://www.om.fr/en/1997-2016-the-louis-dreyfus-era"],
+  ["hist_olympique_de_marsella","Jean-Pierre Papin",182,"https://www.transfermarkt.fr/olympique-marseille/toptorschuetzen/verein/244"],
+  ["hist_olympique_de_marsella","André-Pierre Gignac",77,"https://www.transfermarkt.fr/olympique-marseille/toptorschuetzen/verein/244"],
+  ["hist_olympique_de_marsella","Dimitri Payet",78,"https://www.transfermarkt.fr/olympique-marseille/rekordspieler/verein/244/plus/1/sort/eigentore"],
+  ["hist_olympique_de_marsella","Mathieu Valbuena",38,"https://www.transfermarkt.fr/olympique-marseille/rekordspieler/verein/244/plus/1/sort/eigentore"],
+  ["hist_psv_eindhoven","Memphis Depay",50,"https://www.psv.nl/en/media/article/transfer-memphis-is-completed"],
+  ["hist_psv_eindhoven","Ronaldo Nazário",54,"https://www.psv.nl/en/media/article/our-heroes-ronaldo"],
+  ["hist_psv_eindhoven","Luuk de Jong",186,"https://www.psv.nl/en/media/article/transfer-all-psv-transfers-in-a-row"],
+  ["hist_aston_villa","Christian Benteke",49,"https://www.avfc.co.uk/news/2023/july/29/benteke--villa-spell--best-time-of-my-career-/"],
+  ["hist_aston_villa","Peter Withe",90,"https://www.avfc.co.uk/news/2026/april/29/prematch-nottingham-forest-connections/"],
+  ["hist_aston_villa","Dwight Yorke",98,"https://www.premierleague.com/es/news/4631535/history-of-aston-villas-100-club"]
 ]
 
 def apply_cross_club_audit(clubs):
