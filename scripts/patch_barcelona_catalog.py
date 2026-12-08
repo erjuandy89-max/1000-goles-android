@@ -500,7 +500,8 @@ AUDIT_20261208 = [
   ["hist_aston_villa","James Milner",22,"https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._players"],
   ["hist_aston_villa","Ashley Young",39,"https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._players"],
   ["hist_aston_villa","John Carew",47,"https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._players"],
-  ["hist_aston_villa","Fabian Delph",8,"https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._players"]
+  ["hist_aston_villa","Fabian Delph",8,"https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._players"],
+  ["hist_nottingham_forest","Ian Bowyer",98,"https://thecityground.com/player.php?player_name=Ian+Bowyer"]
 ]
 
 def apply_cross_club_audit(clubs):
@@ -517,7 +518,7 @@ def apply_cross_club_audit(clubs):
             "timeBasis": "as_of_date" if name == "Kristjan Asllani" else "completed_club_spell",
             "sourceUrl": url,
             "sourceTitle": "Registro de competiciones · " + club["name"],
-            "note": "Total oficial del primer equipo; etapa finalizada. Quini: 73 en competición, no los 101 de la cifra global con amistosos." if name == "Quini" else ("Total oficial del primer equipo a 2026-12-08; cedido a Al-Jazira." if name == "Kristjan Asllani" else "Total oficial del primer equipo; etapa finalizada."),
+            "note": "Cifra elegida por el usuario: 98 según The City Ground; otros registros indican 96." if name == "Ian Bowyer" else "Total oficial del primer equipo; etapa finalizada. Quini: 73 en competición, no los 101 de la cifra global con amistosos." if name == "Quini" else ("Total oficial del primer equipo a 2026-12-08; cedido a Al-Jazira." if name == "Kristjan Asllani" else "Total oficial del primer equipo; etapa finalizada."),
         }
         p["catalogStatus"] = "Goles oficiales del club contrastados con fuente"
         p.pop("editorialGoalCandidate", None)
