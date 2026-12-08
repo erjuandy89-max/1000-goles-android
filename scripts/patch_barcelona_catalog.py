@@ -230,7 +230,13 @@ AUDIT_20261208 = [
   ["afc_ajax","Donny van de Beek",41,"https://english.ajax.nl/archive/ajax-and-manchester-united-reach-agreement-for-donny-van-de-beek"],
   ["hist_celtic_fc","Henrik Larsson",242,"https://www.celticfc.com/players/legends/stevie-chalmers/"],
   ["hist_celtic_fc","Scott Brown",46,"https://www.celticfc.com/news/2022/may/09/scott-brown-s-truly-incredible-celtic-story/"],
-  ["hist_celtic_fc","Leigh Griffiths",123,"https://www.celticfc.com/news/2021/july/Celtic-sign-Leigh-Griffiths-on-one-year-extension/"]
+  ["hist_celtic_fc","Leigh Griffiths",123,"https://www.celticfc.com/news/2021/july/Celtic-sign-Leigh-Griffiths-on-one-year-extension/"],
+  ["atletico_de_madrid","Diego Ribas",8,"https://www.infoatleti.es/jugador/diego-ribas/estadisticas"],
+  ["atletico_de_madrid","José María Movilla",3,"https://www.infoatleti.es/jugador/movilla"],
+  ["atletico_de_madrid","José Antonio Reyes",14,"https://www.infoatleti.es/jugador/reyes"],
+  ["hist_villarreal_cf","Jaume Costa",6,"https://en.wikipedia.org/wiki/Jaume_Costa#Career_statistics"],
+  ["hist_villarreal_cf","Víctor Ruiz",3,"https://en.wikipedia.org/wiki/V%C3%ADctor_Ruiz_(footballer,_born_1989)#Career_statistics"],
+  ["chelsea_fc","John Obi Mikel",6,"https://www.sportsmole.co.uk/football/chelsea/news/chelsea-legend-john-obi-mikel-announces-retirement_495534.html"]
 ]
 
 def apply_cross_club_audit(clubs):
