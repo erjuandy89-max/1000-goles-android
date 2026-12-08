@@ -230,6 +230,48 @@ STATS = "https://www--worldfootball--net.c.hs-data.com/teams/te2102/villarreal-c
 def key(name):
     return "".join(c for c in unicodedata.normalize("NFKD", name).casefold() if c.isalnum())
 
+# Independently checked completed first-team spells. Do not promote editorial candidates.
+OFFICIAL = {
+    "Diego Forlán": (59, "2004–2007", "es/forlan-un-goleador-de-oro/"),
+    "Giuseppe Rossi": (82, "2007–2013", "es/los-10-futbolistas-extranjeros-con-mas-partidos-en-la-historia-del-villarreal-cf/"),
+    "Santi Cazorla": (57, "2003–2011; 2018–2020", "eternos/"),
+    "Bruno Soriano": (31, "2006–2020", "eternos/"),
+    "Marcos Senna": (33, "2002–2013", "es/marcos-senna-ya-tiene-su-azulejo-en-el-passeig-groc/"),
+    "Juan Román Riquelme": (45, "2003–2007", "es/los-10-futbolistas-extranjeros-con-mas-partidos-en-la-historia-del-villarreal-cf/"),
+    "Mario Gaspar": (11, "2009–2022", "es/mario-se-desvincula-del-villarreal/"),
+    "Manu Trigueros": (38, "2012–2024", "es/manu-trigueros-adios-a-una-leyenda/"),
+    "Samuel Chukwueze": (37, "2018–2023", "es/los-10-futbolistas-extranjeros-con-mas-partidos-en-la-historia-del-villarreal-cf/"),
+    "Yeremy Pino": (22, "2020–2025", "es/comunicado-oficial-yeremy-pino/"),
+    "Carlos Bacca": (43, "2017–2021", "es/los-10-futbolistas-extranjeros-con-mas-partidos-en-la-historia-del-villarreal-cf/"),
+    "Rodolfo Arruabarrena": (14, "2000–2007", "es/los-10-futbolistas-extranjeros-con-mas-partidos-en-la-historia-del-villarreal-cf/"),
+    "Gonzalo Rodríguez": (9, "2004–2012", "es/los-10-futbolistas-extranjeros-con-mas-partidos-en-la-historia-del-villarreal-cf/"),
+    "Mateo Musacchio": (7, "2009–2017", "es/los-10-futbolistas-extranjeros-con-mas-partidos-en-la-historia-del-villarreal-cf/"),
+    "Étienne Capoue": (12, "2021–2024", "es/los-10-futbolistas-extranjeros-con-mas-partidos-en-la-historia-del-villarreal-cf/"),
+    "Robert Pirés": (18, "2006–2010", "es/los-10-futbolistas-extranjeros-con-mas-partidos-en-la-historia-del-villarreal-cf/"),
+    "Víctor Fernández": (39, "2000–2004", "es/que-fue-de-victor-fernandez/"),
+}
+
+def apply_official(players):
+    for name, (goals, era, source) in OFFICIAL.items():
+        matches = [p for p in players if key(name) in {key(p["name"]), *(key(a) for a in p.get("searchAliases", []))}]
+        assert len(matches) == 1, (name, len(matches))
+        p = matches[0]
+        p["clubGoals"] = goals
+        p["era"] = era
+        p["clubGoalVerification"] = {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://villarrealcf.es/" + source,
+            "sourceTitle": "Villarreal CF · " + name,
+            "note": "Total oficial del primer equipo publicado por el club; etapa finalizada.",
+        }
+        p["catalogStatus"] = "Goles oficiales del club contrastados con fuente"
+        p.pop("editorialGoalCandidate", None)
+        assert p["clubGoals"] == goals and p["clubGoalVerification"]["status"] == "source_checked"
+    print(f"OK Villarreal: {len(OFFICIAL)} totales contrastados con el club; fichas existentes actualizadas")
+
 def patch(root):
     path = root / "app/src/main/assets/index.html"
     html = path.read_text(encoding="utf-8")
@@ -285,6 +327,7 @@ def patch(root):
     assert (added, skipped, total) == (156, 44, 6050), (added, skipped, total)
     assert json.dumps(players[:old_len], ensure_ascii=False, sort_keys=True) == original
     assert len({p["id"] for p in players}) == len(players)
+    apply_official(players)
     new = html[:start] + json.dumps(clubs, ensure_ascii=False, separators=(",",":")).replace("</","<\\/") + html[end:]
     new, n = re.subn(r"const CATALOG_LENGTH=5894;", f"const CATALOG_LENGTH={total};", new)
     assert n == 1
