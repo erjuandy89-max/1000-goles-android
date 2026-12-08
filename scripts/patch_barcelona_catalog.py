@@ -214,7 +214,23 @@ AUDIT_20261208 = [
   ["inter_de_milan","Joaquín Correa",12,"https://www.inter.it/en/archivio_giocatore/G1102"],
   ["inter_de_milan","Mehdi Taremi",3,"https://www.inter.it/en/archivio_giocatore/G1140"],
   ["inter_de_milan","Kristjan Asllani",4,"https://www.inter.it/en/archivio_giocatore/G1112"],
-  ["paris_saintgermain","Blaise Matuidi",33,"https://www.psg.fr/en/archive/en/2024/12/blaise-matuidi-this-is-a-tough-group-fifa-club-world-cup-2025-group-stage-draw-reactions-paris-saint-germain"]
+  ["paris_saintgermain","Blaise Matuidi",33,"https://www.psg.fr/en/archive/en/2024/12/blaise-matuidi-this-is-a-tough-group-fifa-club-world-cup-2025-group-stage-draw-reactions-paris-saint-germain"],
+  ["paris_saintgermain","David Ginola",44,"https://histoiredupsg.fr/classement-historique-buteurs-psg/"],
+  ["paris_saintgermain","Thiago Motta",12,"https://histoiredupsg.fr/classement-historique-buteurs-psg/"],
+  ["paris_saintgermain","Nicolas Anelka",19,"https://histoiredupsg.fr/classement-historique-buteurs-psg/"],
+  ["paris_saintgermain","Serge Aurier",5,"https://histoiredupsg.fr/classement-historique-buteurs-psg/"],
+  ["as_roma","Bruno Conti",47,"https://www.asroma.com/en/news/64296/bruno-conti-renews-contract-with-roma"],
+  ["as_roma","Miralem Pjanić",30,"https://www.asroma.com/en/roma-s-top-30-foreign-players-ever"],
+  ["as_roma","Kevin Strootman",13,"https://www.asroma.com/en/roma-s-top-30-foreign-players-ever"],
+  ["as_roma","Cengiz Ünder",17,"https://www.asroma.com/en/news/61383/cengiz-completes-loan-move-to-marseille"],
+  ["as_roma","Nicolò Zaniolo",24,"https://www.asroma.com/en/news/65860/official-nicolo-zaniolo-sold-to-galatasaray"],
+  ["afc_ajax","Rafael van der Vaart",63,"https://www.afc-ajax.info/en/overview/club-of-50-goals"],
+  ["afc_ajax","Wesley Sneijder",58,"https://www.afc-ajax.info/en/overview/club-of-50-goals"],
+  ["afc_ajax","Christian Eriksen",32,"https://www.afc-ajax.info/en/overview/most-efficient-goalscorers"],
+  ["afc_ajax","Donny van de Beek",41,"https://english.ajax.nl/archive/ajax-and-manchester-united-reach-agreement-for-donny-van-de-beek"],
+  ["hist_celtic_fc","Henrik Larsson",242,"https://www.celticfc.com/players/legends/stevie-chalmers/"],
+  ["hist_celtic_fc","Scott Brown",46,"https://www.celticfc.com/news/2022/may/09/scott-brown-s-truly-incredible-celtic-story/"],
+  ["hist_celtic_fc","Leigh Griffiths",123,"https://www.celticfc.com/news/2021/july/Celtic-sign-Leigh-Griffiths-on-one-year-extension/"]
 ]
 
 def apply_cross_club_audit(clubs):
