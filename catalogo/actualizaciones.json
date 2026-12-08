@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 4,
+  "revision": 5,
   "updatedAt": "2026-12-08",
-  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG.",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic.",
   "clubs": [
     {
       "id": "liverpool_fc",
@@ -1208,6 +1208,245 @@
             "checkedAt": "2026-12-08",
             "timeBasis": "completed_club_spell",
             "sourceUrl": "https://www.psg.fr/en/archive/en/2024/12/blaise-matuidi-this-is-a-tough-group-fifa-club-world-cup-2025-group-stage-draw-reactions-paris-saint-germain",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "David Ginola",
+          "clubGoals": 44,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://histoiredupsg.fr/classement-historique-buteurs-psg/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Thiago Motta",
+          "clubGoals": 12,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://histoiredupsg.fr/classement-historique-buteurs-psg/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Nicolas Anelka",
+          "clubGoals": 19,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://histoiredupsg.fr/classement-historique-buteurs-psg/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Serge Aurier",
+          "clubGoals": 5,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://histoiredupsg.fr/classement-historique-buteurs-psg/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "as_roma",
+      "players": [
+        {
+          "name": "Bruno Conti",
+          "clubGoals": 47,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.asroma.com/en/news/64296/bruno-conti-renews-contract-with-roma",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Miralem Pjanić",
+          "clubGoals": 30,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.asroma.com/en/roma-s-top-30-foreign-players-ever",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Kevin Strootman",
+          "clubGoals": 13,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.asroma.com/en/roma-s-top-30-foreign-players-ever",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Cengiz Ünder",
+          "clubGoals": 17,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.asroma.com/en/news/61383/cengiz-completes-loan-move-to-marseille",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Nicolò Zaniolo",
+          "clubGoals": 24,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.asroma.com/en/news/65860/official-nicolo-zaniolo-sold-to-galatasaray",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "afc_ajax",
+      "players": [
+        {
+          "name": "Rafael van der Vaart",
+          "clubGoals": 63,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.afc-ajax.info/en/overview/club-of-50-goals",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Wesley Sneijder",
+          "clubGoals": 58,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.afc-ajax.info/en/overview/club-of-50-goals",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Christian Eriksen",
+          "clubGoals": 32,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.afc-ajax.info/en/overview/most-efficient-goalscorers",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Donny van de Beek",
+          "clubGoals": 41,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://english.ajax.nl/archive/ajax-and-manchester-united-reach-agreement-for-donny-van-de-beek",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_celtic_fc",
+      "players": [
+        {
+          "name": "Henrik Larsson",
+          "clubGoals": 242,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.celticfc.com/players/legends/stevie-chalmers/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Scott Brown",
+          "clubGoals": 46,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.celticfc.com/news/2022/may/09/scott-brown-s-truly-incredible-celtic-story/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Leigh Griffiths",
+          "clubGoals": 123,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.celticfc.com/news/2021/july/Celtic-sign-Leigh-Griffiths-on-one-year-extension/",
             "sourceTitle": "Registro de competiciones del primer equipo",
             "note": "Todas las competiciones oficiales; etapa finalizada."
           },
