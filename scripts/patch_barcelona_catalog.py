@@ -236,7 +236,25 @@ AUDIT_20261208 = [
   ["atletico_de_madrid","José Antonio Reyes",14,"https://www.infoatleti.es/jugador/reyes"],
   ["hist_villarreal_cf","Jaume Costa",6,"https://en.wikipedia.org/wiki/Jaume_Costa#Career_statistics"],
   ["hist_villarreal_cf","Víctor Ruiz",3,"https://en.wikipedia.org/wiki/V%C3%ADctor_Ruiz_(footballer,_born_1989)#Career_statistics"],
-  ["chelsea_fc","John Obi Mikel",6,"https://www.sportsmole.co.uk/football/chelsea/news/chelsea-legend-john-obi-mikel-announces-retirement_495534.html"]
+  ["chelsea_fc","John Obi Mikel",6,"https://www.sportsmole.co.uk/football/chelsea/news/chelsea-legend-john-obi-mikel-announces-retirement_495534.html"],
+  ["newcastle_united","Kevin Keegan",49,"https://yourclub11.com/clubs/newcastle-united/players/"],
+  ["newcastle_united","David Ginola",7,"https://yourclub11.com/clubs/newcastle-united/players/"],
+  ["newcastle_united","Andy Carroll",34,"https://yourclub11.com/clubs/newcastle-united/players/"],
+  ["newcastle_united","Hatem Ben Arfa",14,"https://yourclub11.com/clubs/newcastle-united/players/"],
+  ["newcastle_united","Yohan Cabaye",18,"https://yourclub11.com/clubs/newcastle-united/players/"],
+  ["newcastle_united","Demba Ba",29,"https://yourclub11.com/clubs/newcastle-united/players/"],
+  ["newcastle_united","Cheick Tioté",1,"https://yourclub11.com/clubs/newcastle-united/players/"],
+  ["ac_milan","Andrea Costacurta",3,"https://www.acmilan.com/it/club/legends/giocatori/costacurta"],
+  ["ac_milan","Massimo Oddo",2,"https://es.wikipedia.org/wiki/Massimo_Oddo"],
+  ["ac_milan","Noah Okafor",7,"https://fbref.com/en/players/ca607d59/all_comps/Noah-Okafor-Stats---All-Competitions"],
+  ["as_roma","Seydou Keita",4,"https://www.cucs.it/giocatori/seydou-ahmed-keita/"],
+  ["as_roma","Mats Hummels",1,"https://fbref.com/en/players/05d548d8/all_comps/"],
+  ["as_roma","Leandro Paredes",13,"https://www.besoccer.com/player/l-paredes-81606"],
+  ["bayer_leverkusen","Rudi Völler",28,"https://datencenter.dfb.de/en/people/rudi-voller/player"],
+  ["bayer_leverkusen","Zé Roberto",18,"https://datencenter.dfb.de/en/people/ze-roberto/player"],
+  ["bayer_leverkusen","Bernd Schneider",53,"https://datencenter.dfb.de/en/people/3128/player"],
+  ["bayer_leverkusen","Kevin Volland",50,"https://datencenter.dfb.de/en/data-center/people/kevin-volland/player"],
+  ["everton_fc","Steven Pienaar",26,"https://www.goodisonnews.com/match/everton-icon-steven-pienaar-reveals-what-he-tells-players-about-the-club"]
 ]
 
 def apply_cross_club_audit(clubs):
