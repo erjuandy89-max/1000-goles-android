@@ -501,8 +501,36 @@ AUDIT_20261208 = [
   ["hist_aston_villa","Ashley Young",39,"https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._players"],
   ["hist_aston_villa","John Carew",47,"https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._players"],
   ["hist_aston_villa","Fabian Delph",8,"https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._players"],
-  ["hist_nottingham_forest","Ian Bowyer",98,"https://thecityground.com/player.php?player_name=Ian+Bowyer"]
+  ["hist_nottingham_forest","Ian Bowyer",98,"https://thecityground.com/player.php?player_name=Ian+Bowyer"],
+  ["hist_deportivo_de_la_coruna","Albert Luque",35,"https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/"],
+  ["hist_deportivo_de_la_coruna","Filipe Luís",8,"https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/"],
+  ["hist_deportivo_de_la_coruna","Alberto Lopo",14,"https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/"],
+  ["hist_deportivo_de_la_coruna","Álex Bergantiños",10,"https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/"],
+  ["hist_deportivo_de_la_coruna","Emre Çolak",7,"https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/"],
+  ["hist_deportivo_de_la_coruna","Borja Valle",16,"https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/"],
+  ["hist_celta_de_vigo","Brais Méndez",22,"https://www--worldfootball--net.c.hs-data.com/teams/te355/celta-de-vigo/records-all-time-goals/"],
+  ["hist_celta_de_vigo","Pahiño",56,"https://www--worldfootball--net.c.hs-data.com/teams/te355/celta-de-vigo/records-all-time-goals/"],
+  ["hist_celta_de_vigo","Alexander Mostovoi",72,"https://www--worldfootball--net.c.hs-data.com/teams/te355/celta-de-vigo/records-all-time-goals/"],
+  ["hist_celta_de_vigo","Valeri Karpin",39,"https://www--worldfootball--net.c.hs-data.com/teams/te355/celta-de-vigo/records-all-time-goals/"],
+  ["hist_celta_de_vigo","Gustavo López",31,"https://www--worldfootball--net.c.hs-data.com/teams/te355/celta-de-vigo/records-all-time-goals/"],
+  ["hist_celta_de_vigo","Mazinho",10,"https://www--worldfootball--net.c.hs-data.com/teams/te355/celta-de-vigo/records-all-time-goals/"],
+  ["hist_celta_de_vigo","Hugo Mallo",12,"https://www--worldfootball--net.c.hs-data.com/teams/te355/celta-de-vigo/records-all-time-goals/"],
+  ["hist_celta_de_vigo","Mario Bermejo",15,"https://www--worldfootball--net.c.hs-data.com/teams/te355/celta-de-vigo/records-all-time-goals/"],
+  ["hist_celta_de_vigo","Roberto Trashorras",19,"https://www--worldfootball--net.c.hs-data.com/teams/te355/celta-de-vigo/records-all-time-goals/"],
+  ["hist_celta_de_vigo","Fabián Orellana",36,"https://www--worldfootball--net.c.hs-data.com/teams/te355/celta-de-vigo/records-all-time-goals/"],
+  ["hist_celta_de_vigo","Nolito",52,"https://www--worldfootball--net.c.hs-data.com/teams/te355/celta-de-vigo/records-all-time-goals/"],
+  ["hist_olympique_de_marsella","Alexis Sánchez",18,"https://www--worldfootball--net.c.hs-data.com/teams/te1421/olympique-de-marseille/records-all-time-goals/"],
+  ["hist_olympique_de_marsella","Chris Waddle",27,"https://www--worldfootball--net.c.hs-data.com/teams/te1421/olympique-de-marseille/records-all-time-goals/"],
+  ["hist_olympique_de_marsella","Basile Boli",26,"https://www--worldfootball--net.c.hs-data.com/teams/te1421/olympique-de-marseille/records-all-time-goals/"],
+  ["hist_olympique_de_marsella","Franck Ribéry",18,"https://www--worldfootball--net.c.hs-data.com/teams/te1421/olympique-de-marseille/records-all-time-goals/"],
+  ["hist_olympique_de_marsella","Samir Nasri",12,"https://www--worldfootball--net.c.hs-data.com/teams/te1421/olympique-de-marseille/records-all-time-goals/"],
+  ["hist_olympique_de_marsella","Cengiz Ünder",18,"https://www--worldfootball--net.c.hs-data.com/teams/te1421/olympique-de-marseille/records-all-time-goals/"],
+  ["hist_olympiacos_fc","Daniel Podence",30,"https://www--worldfootball--net.c.hs-data.com/teams/te1418/olympiacos-fc/records-all-time-goals/"],
+  ["hist_olympiacos_fc","Mady Camara",21,"https://www--worldfootball--net.c.hs-data.com/teams/te1418/olympiacos-fc/records-all-time-goals/"],
+  ["hist_olympiacos_fc","Giorgos Masouras",57,"https://www--worldfootball--net.c.hs-data.com/teams/te1418/olympiacos-fc/records-all-time-goals/"]
 ]
+
+PROVISIONAL_GAME_TOTALS = {tuple(row) for row in [["hist_deportivo_de_la_coruna","Albert Luque"],["hist_deportivo_de_la_coruna","Filipe Luís"],["hist_deportivo_de_la_coruna","Alberto Lopo"],["hist_deportivo_de_la_coruna","Álex Bergantiños"],["hist_deportivo_de_la_coruna","Emre Çolak"],["hist_deportivo_de_la_coruna","Borja Valle"],["hist_celta_de_vigo","Brais Méndez"],["hist_celta_de_vigo","Pahiño"],["hist_celta_de_vigo","Alexander Mostovoi"],["hist_celta_de_vigo","Valeri Karpin"],["hist_celta_de_vigo","Gustavo López"],["hist_celta_de_vigo","Mazinho"],["hist_celta_de_vigo","Hugo Mallo"],["hist_celta_de_vigo","Mario Bermejo"],["hist_celta_de_vigo","Roberto Trashorras"],["hist_celta_de_vigo","Fabián Orellana"],["hist_celta_de_vigo","Nolito"],["hist_sporting_cp","Cristiano Ronaldo"],["hist_sporting_cp","Nani"],["hist_sporting_cp","Luís Figo"],["hist_sporting_cp","William Carvalho"],["hist_sporting_cp","Adrien Silva"],["hist_sporting_cp","Sebastián Coates"],["hist_sporting_cp","Bas Dost"],["hist_sporting_cp","Bryan Ruiz"],["hist_sporting_cp","Rui Patrício"],["hist_psv_eindhoven","Memphis Depay"],["hist_psv_eindhoven","Arjen Robben"],["hist_psv_eindhoven","Ronaldo Nazário"],["hist_psv_eindhoven","Georginio Wijnaldum"],["hist_psv_eindhoven","Ibrahim Afellay"],["hist_psv_eindhoven","Dries Mertens"],["hist_psv_eindhoven","Ronald Koeman"],["hist_psv_eindhoven","Hirving Lozano"],["hist_psv_eindhoven","Marco van Ginkel"],["hist_rsc_anderlecht","Matías Suárez"],["hist_rsc_anderlecht","Anders Dreyer"],["hist_olympique_de_marsella","Didier Drogba"],["hist_olympique_de_marsella","Alexis Sánchez"],["hist_olympique_de_marsella","Jean-Pierre Papin"],["hist_olympique_de_marsella","Chris Waddle"],["hist_olympique_de_marsella","Basile Boli"],["hist_olympique_de_marsella","Franck Ribéry"],["hist_olympique_de_marsella","Samir Nasri"],["hist_olympique_de_marsella","André-Pierre Gignac"],["hist_olympique_de_marsella","Mathieu Valbuena"],["hist_olympique_de_marsella","Dimitri Payet"],["hist_olympique_de_marsella","Cengiz Ünder"],["hist_vfb_stuttgart","Thomas Hitzlsperger"],["hist_olympiacos_fc","James Rodríguez"],["hist_olympiacos_fc","Youssef El-Arabi"],["hist_olympiacos_fc","Mathieu Valbuena"],["hist_olympiacos_fc","Daniel Podence"],["hist_olympiacos_fc","Stevan Jovetić"],["hist_olympiacos_fc","Mady Camara"],["hist_olympiacos_fc","Giorgos Masouras"],["hist_rb_salzburgo","Sadio Mané"],["hist_rb_salzburgo","Hwang Hee-chan"],["hist_rb_salzburgo","Patson Daka"],["hist_rb_salzburgo","Noah Okafor"],["hist_rb_salzburgo","Brenden Aaronson"],["hist_dinamo_zagreb","Bruno Petković"],["hist_dinamo_zagreb","Mario Mandžukić"],["ampl_rangers_fc","Ally McCoist"],["ampl_rangers_fc","Paul Gascoigne"],["ampl_rangers_fc","Brian Laudrup"],["ampl_rangers_fc","Barry Ferguson"],["ampl_rangers_fc","Steven Davis"],["ampl_rangers_fc","Alfredo Morelos"],["ampl_rangers_fc","Ryan Kent"],["ampl_rangers_fc","Connor Goldson"],["ampl_rangers_fc","Scott Arfield"],["ampl_sc_braga","Abel Ruiz"],["ampl_panathinaikos_fc","Djibril Cissé"],["ampl_panathinaikos_fc","Marcus Berg"],["ampl_slavia_praga","Peter Olayinka"]]}
 
 def apply_cross_club_audit(clubs):
     for club_id, name, goals, url in AUDIT_20261208:
@@ -522,6 +550,9 @@ def apply_cross_club_audit(clubs):
         }
         p["catalogStatus"] = "Goles oficiales del club contrastados con fuente"
         p.pop("editorialGoalCandidate", None)
+        if (club_id, name) in PROVISIONAL_GAME_TOTALS:
+            p["clubGoalVerification"].update({"status": "provisional_source", "scope": "reported_club_total", "timeBasis": "source_snapshot", "note": "Cifra publicada o recuperada de la auditoría anterior; autorizada para jugar, revisión definitiva pendiente."})
+            p["catalogStatus"] = "Goles del club publicados; cifra provisional para el juego"
     print(f"OK auditoría multiclub: {len(AUDIT_20261208)} fichas actualizadas")
 
 def patch(root):
