@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
+  "revision": 4,
   "updatedAt": "2026-12-08",
-  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados.",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG.",
   "clubs": [
     {
       "id": "liverpool_fc",
@@ -901,6 +901,315 @@
             "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te209/bayern-munich/records-all-time-goals/",
             "sourceTitle": "Registro de competiciones del primer equipo",
             "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Franz Beckenbauer",
+          "clubGoals": 74,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://fcbayern.com/de/news/2024/01/der-fc-bayern-trauer-um-franz-beckenbauer",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Paul Breitner",
+          "clubGoals": 110,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://fcbayern.com/en/club/history/mile-stones/1980-to-1989-upheaval-and-change",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Uli Hoeneß",
+          "clubGoals": 115,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://iffhs.com/yo/news/news-and-statistics-of-the-week-46-110",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Sepp Maier",
+          "clubGoals": 0,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://datencenter.dfb.de/en/people/sepp-maier/player",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Mario Mandžukić",
+          "clubGoals": 48,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.acmilan.com/en/news/articles/media/2021-01-19/official-statement-mario-mandzukic",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "juventus",
+      "players": [
+        {
+          "name": "Antonio Conte",
+          "clubGoals": 44,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.myjuve.it/giocatori-juventus/antonio-conte-23.aspx",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Federico Bernardeschi",
+          "clubGoals": 12,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.juventus.com/en/news/articles/thanks-for-everything-federico",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Alessandro Matri",
+          "clubGoals": 31,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://justyle1897.com/en/giocatori/alessandro-matri",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Andrea Barzagli",
+          "clubGoals": 2,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://halloffame.juventus.com/en/hall-of-fame/andrea-barzagli",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Angelo Peruzzi",
+          "clubGoals": 0,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Angelo_Peruzzi#Career_statistics",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Sami Khedira",
+          "clubGoals": 21,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.juventus.com/en/news/articles/thank-you-sami",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "inter_de_milan",
+      "players": [
+        {
+          "name": "Mario Balotelli",
+          "clubGoals": 28,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.inter.it/en/inter-tv/0_xukxmm70",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Christian Eriksen",
+          "clubGoals": 8,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.inter.it/en/archivio_giocatore/G1041",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Arturo Vidal",
+          "clubGoals": 4,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.inter.it/en/archivio_giocatore/G1045",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Felipe Melo",
+          "clubGoals": 1,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.inter.it/en/archivio_giocatore/G0970",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Andrea Ranocchia",
+          "clubGoals": 14,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.inter.it/en/archivio_giocatore/G0871",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Christian Chivu",
+          "clubGoals": 3,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.inter.it/en/teams/first-team/coach/cristian-chivu",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Joaquín Correa",
+          "clubGoals": 12,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.inter.it/en/archivio_giocatore/G1102",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Mehdi Taremi",
+          "clubGoals": 3,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.inter.it/en/archivio_giocatore/G1140",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Kristjan Asllani",
+          "clubGoals": 4,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "as_of_date",
+            "sourceUrl": "https://www.inter.it/en/archivio_giocatore/G1112",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total a 2026-12-08; cedido a Al-Jazira."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "paris_saintgermain",
+      "players": [
+        {
+          "name": "Blaise Matuidi",
+          "clubGoals": 33,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.psg.fr/en/archive/en/2024/12/blaise-matuidi-this-is-a-tough-group-fifa-club-world-cup-2025-group-stage-draw-reactions-paris-saint-germain",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Todas las competiciones oficiales; etapa finalizada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }

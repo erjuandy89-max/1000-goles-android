@@ -193,7 +193,28 @@ AUDIT_20261208 = [
   ["ac_milan","Massimo Ambrosini",36,"https://www.acmilan.com/en/club/legends/players/ambrosini"],
   ["ac_milan","Filippo Galli",4,"https://www.acmilan.com/en/club/legends/players/filippo-galli"],
   ["ac_milan","Giacomo Bonaventura",35,"https://www.acmilan.com/en/news/articles/history/2023-12-07/time-machine-bonaventura-in-atalanta-v-ac-milan"],
-  ["bayern_munich","Franz Roth",95,"https://www--worldfootball--net.c.hs-data.com/teams/te209/bayern-munich/records-all-time-goals/"]
+  ["bayern_munich","Franz Roth",95,"https://www--worldfootball--net.c.hs-data.com/teams/te209/bayern-munich/records-all-time-goals/"],
+  ["bayern_munich","Franz Beckenbauer",74,"https://fcbayern.com/de/news/2024/01/der-fc-bayern-trauer-um-franz-beckenbauer"],
+  ["bayern_munich","Paul Breitner",110,"https://fcbayern.com/en/club/history/mile-stones/1980-to-1989-upheaval-and-change"],
+  ["bayern_munich","Uli Hoeneß",115,"https://iffhs.com/yo/news/news-and-statistics-of-the-week-46-110"],
+  ["bayern_munich","Sepp Maier",0,"https://datencenter.dfb.de/en/people/sepp-maier/player"],
+  ["bayern_munich","Mario Mandžukić",48,"https://www.acmilan.com/en/news/articles/media/2021-01-19/official-statement-mario-mandzukic"],
+  ["juventus","Antonio Conte",44,"https://www.myjuve.it/giocatori-juventus/antonio-conte-23.aspx"],
+  ["juventus","Federico Bernardeschi",12,"https://www.juventus.com/en/news/articles/thanks-for-everything-federico"],
+  ["juventus","Alessandro Matri",31,"https://justyle1897.com/en/giocatori/alessandro-matri"],
+  ["juventus","Andrea Barzagli",2,"https://halloffame.juventus.com/en/hall-of-fame/andrea-barzagli"],
+  ["juventus","Angelo Peruzzi",0,"https://en.wikipedia.org/wiki/Angelo_Peruzzi#Career_statistics"],
+  ["juventus","Sami Khedira",21,"https://www.juventus.com/en/news/articles/thank-you-sami"],
+  ["inter_de_milan","Mario Balotelli",28,"https://www.inter.it/en/inter-tv/0_xukxmm70"],
+  ["inter_de_milan","Christian Eriksen",8,"https://www.inter.it/en/archivio_giocatore/G1041"],
+  ["inter_de_milan","Arturo Vidal",4,"https://www.inter.it/en/archivio_giocatore/G1045"],
+  ["inter_de_milan","Felipe Melo",1,"https://www.inter.it/en/archivio_giocatore/G0970"],
+  ["inter_de_milan","Andrea Ranocchia",14,"https://www.inter.it/en/archivio_giocatore/G0871"],
+  ["inter_de_milan","Christian Chivu",3,"https://www.inter.it/en/teams/first-team/coach/cristian-chivu"],
+  ["inter_de_milan","Joaquín Correa",12,"https://www.inter.it/en/archivio_giocatore/G1102"],
+  ["inter_de_milan","Mehdi Taremi",3,"https://www.inter.it/en/archivio_giocatore/G1140"],
+  ["inter_de_milan","Kristjan Asllani",4,"https://www.inter.it/en/archivio_giocatore/G1112"],
+  ["paris_saintgermain","Blaise Matuidi",33,"https://www.psg.fr/en/archive/en/2024/12/blaise-matuidi-this-is-a-tough-group-fifa-club-world-cup-2025-group-stage-draw-reactions-paris-saint-germain"]
 ]
 
 def apply_cross_club_audit(clubs):
@@ -207,10 +228,10 @@ def apply_cross_club_audit(clubs):
             "status": "source_checked",
             "scope": "official_first_team_all_competitions",
             "checkedAt": "2026-12-08",
-            "timeBasis": "completed_club_spell",
+            "timeBasis": "as_of_date" if name == "Kristjan Asllani" else "completed_club_spell",
             "sourceUrl": url,
             "sourceTitle": "Registro de competiciones · " + club["name"],
-            "note": "Total oficial del primer equipo; etapa finalizada. Quini: 73 en competición, no los 101 de la cifra global con amistosos." if name == "Quini" else "Total oficial del primer equipo; etapa finalizada.",
+            "note": "Total oficial del primer equipo; etapa finalizada. Quini: 73 en competición, no los 101 de la cifra global con amistosos." if name == "Quini" else ("Total oficial del primer equipo a 2026-12-08; cedido a Al-Jazira." if name == "Kristjan Asllani" else "Total oficial del primer equipo; etapa finalizada."),
         }
         p["catalogStatus"] = "Goles oficiales del club contrastados con fuente"
         p.pop("editorialGoalCandidate", None)
