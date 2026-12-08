@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 9,
+  "revision": 10,
   "updatedAt": "2026-12-08",
-  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla. Nueva tanda: 14 fichas pendientes de Atalanta, Valencia, Sevilla, Leipzig y Real Madrid.",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla. Nueva tanda: 14 fichas pendientes de Atalanta, Valencia, Sevilla, Leipzig y Real Madrid. Nueva tanda: 30 fichas pendientes de Deportivo, Málaga, Espanyol y Celtic.",
   "clubs": [
     {
       "id": "liverpool_fc",
@@ -1549,6 +1549,90 @@
             "note": "Todas las competiciones oficiales; etapa finalizada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Kenny Dalglish",
+          "clubGoals": 167,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.celticfc.com/news/18166/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Billy McNeill",
+          "clubGoals": 34,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.celticfc.com/news/16061/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Georgios Samaras",
+          "clubGoals": 74,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.celticfc.com/news/11664",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Moussa Dembélé",
+          "clubGoals": 51,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.skysports.com/football/news/11806/11487244/moussa-dembele-leaves-celtic-for-lyon-in-gbp19-7m-deal",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Kyogo Furuhashi",
+          "clubGoals": 85,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.skysports.com/football/news/11787/13294924/kyogo-departs-celtic-in-10m-rennes-switch",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Matt O'Riley",
+          "clubGoals": 27,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.brightonandhovealbion.com/player-detail-statistics-midfielder/219249",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
       ]
     },
@@ -2298,6 +2382,357 @@
             "sourceUrl": "https://footballleyends.com/en/player/113/paco-buyo/",
             "sourceTitle": "Registro de competiciones del primer equipo",
             "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_deportivo_de_la_coruna",
+      "players": [
+        {
+          "name": "Bebeto",
+          "clubGoals": 102,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://as.com/futbol/2017/10/25/mas_futbol/1508950882_723622.html",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Djalminha",
+          "clubGoals": 50,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://as.com/futbol/2017/10/25/mas_futbol/1508950882_723622.html",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Diego Tristán",
+          "clubGoals": 110,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.rcdeportivo.es/gl/protagonistas-jugadores-legendarios",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Juan Carlos Valerón",
+          "clubGoals": 33,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Lionel Scaloni",
+          "clubGoals": 18,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Joan Capdevila",
+          "clubGoals": 18,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Juan Rodríguez",
+          "clubGoals": 12,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Florin Andone",
+          "clubGoals": 19,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Celso Borges",
+          "clubGoals": 17,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Adrián López",
+          "clubGoals": 27,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Fede Cartabia",
+          "clubGoals": 10,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te469/deportivo-a-coruna/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_malaga_cf",
+      "players": [
+        {
+          "name": "Santi Cazorla",
+          "clubGoals": 9,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1262/malaga-cf/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Joaquín Sánchez",
+          "clubGoals": 10,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1262/malaga-cf/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Julio Baptista",
+          "clubGoals": 14,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1262/malaga-cf/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Ignacio Camacho",
+          "clubGoals": 19,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.malagacf.com/noticias/camacho-dice-adios-tras-siete-temporadas",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Salomón Rondón",
+          "clubGoals": 27,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1262/malaga-cf/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Roque Santa Cruz",
+          "clubGoals": 26,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1262/malaga-cf/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Eliseu",
+          "clubGoals": 26,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1262/malaga-cf/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Sandro Ramírez",
+          "clubGoals": 16,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1262/malaga-cf/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Weligton",
+          "clubGoals": 9,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1262/malaga-cf/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Juanpi Añor",
+          "clubGoals": 9,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www--worldfootball--net.c.hs-data.com/teams/te1262/malaga-cf/records-all-time-goals/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_rcd_espanyol",
+      "players": [
+        {
+          "name": "Joselu Mato",
+          "clubGoals": 17,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://as.com/resultados/ficha/deportista/joselu/18630/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Martin Braithwaite",
+          "clubGoals": 32,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://es.wikipedia.org/wiki/Martin_Braithwaite",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Wu Lei",
+          "clubGoals": 16,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.lavanguardia.com/deportes/rcde-espanyol/20220811/8460892/wu-lei-deja-espanyol-regresa-china.html",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total publicado en la fuente; etapa finalizada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
