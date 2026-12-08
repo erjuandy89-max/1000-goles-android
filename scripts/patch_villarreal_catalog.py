@@ -248,7 +248,37 @@ OFFICIAL = {
     "Mateo Musacchio": (7, "2009–2017", "es/los-10-futbolistas-extranjeros-con-mas-partidos-en-la-historia-del-villarreal-cf/"),
     "Étienne Capoue": (12, "2021–2024", "es/los-10-futbolistas-extranjeros-con-mas-partidos-en-la-historia-del-villarreal-cf/"),
     "Robert Pirés": (18, "2006–2010", "es/los-10-futbolistas-extranjeros-con-mas-partidos-en-la-historia-del-villarreal-cf/"),
-    "Víctor Fernández": (39, "2000–2004", "es/que-fue-de-victor-fernandez/"),
+    "Víctor Fernández": (44, "2000–2004", "es/victor-fernandez-el-primer-fichaje-top/"),
+    "Dani Parejo": (17, "2020–2026", "https://villarrealcf.es/en/thanks-dani/"),
+    "Cédric Bakambu": (47, "2015–2018", "https://villarrealcf.es/es/diez-recuerdos-de-una-decada-imborrable/"),
+    "Adriano García": (106, "Años 80 y 90", "https://villarrealcf.es/gerard-moreno-maximo-goleador-historico-del-villarreal-cf-2/"),
+    "Roberto Soriano": (10, "2016–2018", "https://www.fotmob.com/players/181995/roberto-soriano"),
+    "Filip Jørgensen": (0, "2020–2024", "https://www.fotmob.com/es/players/1200984/filip-jorgensen"),
+    "Nicolas Jackson": (13, "2021–2023", "https://www.fotmob.com/es/players/1197347/nicolas-jackson"),
+    "Alexander Sørloth": (26, "2023–2024", "https://www.fotmob.com/es/players/440330/alexander-sorloth"),
+    "Pau Torres": (12, "2016–2023", "https://www.fotmob.com/es/players/792645/pau-torres"),
+    "Pablo Fornals": (9, "2017–2019", "https://www.fotmob.com/es/players/683450/pablo-fornals"),
+    "Álex Baena": (26, "2020–2025", "https://www.fotmob.com/news/14ad4s6ks23g1zhaldshciw5k-atletico-bolster-attacking-ranks-baena-signing-from-villarreal"),
+    "Quique Álvarez": (5, "2000–2007", "https://www.vila-real.es/portal/RecursosWeb/DOCUMENTOS/1/0_45832_1.pdf#page=220"),
+    "Josico": (7, "2002–2008", "https://www.vila-real.es/portal/RecursosWeb/DOCUMENTOS/1/0_45832_1.pdf#page=220"),
+    "Javi Venta": (3, "2002–2010; 2012–2013", "https://www.vila-real.es/portal/RecursosWeb/DOCUMENTOS/1/0_45832_1.pdf#page=220"),
+}
+
+OFFICIAL_NOTES = {
+    "Dani Parejo": "16 antes de su último partido; marcó el 24/05/2026: https://cadenaser.com/nacional/2026/05/24/villarreal-5-1-atletico-de-madrid-resumen-resultado-y-goles-del-partido-de-la-jornada-38-de-laliga-ea-sports-cadena-ser/",
+    "Cédric Bakambu": "El club contabiliza 47; worldfootball y la historia municipal contabilizan 48. Se prioriza el total del club.",
+    "Adriano García": "Récord histórico anterior; incluye categorías inferiores del primer equipo, no del filial.",
+    "Roberto Soriano": "Coincide con worldfootball.net (73 partidos, 10 goles).",
+    "Filip Jørgensen": "44 partidos y cero goles con el primer equipo; excluido Villarreal B.",
+    "Nicolas Jackson": "Coincide con worldfootball.net (48 partidos, 13 goles).",
+    "Alexander Sørloth": "Coincide con worldfootball.net (41 partidos, 26 goles).",
+    "Pau Torres": "Coincide con worldfootball.net para el primer equipo.",
+    "Pablo Fornals": "Coincide con worldfootball.net (96 partidos, 9 goles).",
+    "Álex Baena": "Balance final de 148 partidos en todas las competiciones; coincide con worldfootball.net.",
+    "Quique Álvarez": "Coincide con worldfootball.net.",
+    "Josico": "Coincide con worldfootball.net.",
+    "Javi Venta": "Coincide con Transfermarkt: https://www.transfermarkt.es/fc-villarreal/rekordspieler/verein/1050",
+    "Víctor Fernández": "44 en todas las competiciones según el club; 39 solo en Liga.",
 }
 
 def apply_official(players):
@@ -263,14 +293,14 @@ def apply_official(players):
             "scope": "official_first_team_all_competitions",
             "checkedAt": "2026-12-08",
             "timeBasis": "completed_club_spell",
-            "sourceUrl": "https://villarrealcf.es/" + source,
-            "sourceTitle": "Villarreal CF · " + name,
-            "note": "Total oficial del primer equipo publicado por el club; etapa finalizada.",
+            "sourceUrl": source if source.startswith("https://") else "https://villarrealcf.es/" + source,
+            "sourceTitle": "Fuente contrastada · " + name,
+            "note": OFFICIAL_NOTES.get(name, "Total oficial del primer equipo publicado por el club; etapa finalizada."),
         }
         p["catalogStatus"] = "Goles oficiales del club contrastados con fuente"
         p.pop("editorialGoalCandidate", None)
         assert p["clubGoals"] == goals and p["clubGoalVerification"]["status"] == "source_checked"
-    print(f"OK Villarreal: {len(OFFICIAL)} totales contrastados con el club; fichas existentes actualizadas")
+    print(f"OK Villarreal: {len(OFFICIAL)} totales contrastados; fichas existentes actualizadas")
 
 def patch(root):
     path = root / "app/src/main/assets/index.html"
