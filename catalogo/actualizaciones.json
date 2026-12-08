@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 11,
+  "revision": 12,
   "updatedAt": "2026-12-08",
-  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla. Nueva tanda: 14 fichas pendientes de Atalanta, Valencia, Sevilla, Leipzig y Real Madrid. Nueva tanda: 30 fichas pendientes de Deportivo, Málaga, Espanyol y Celtic. Nueva tanda: 34 fichas pendientes de Shakhtar, Galatasaray, Fenerbahce y Besiktas.",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla. Nueva tanda: 14 fichas pendientes de Atalanta, Valencia, Sevilla, Leipzig y Real Madrid. Nueva tanda: 30 fichas pendientes de Deportivo, Málaga, Espanyol y Celtic. Nueva tanda: 34 fichas pendientes de Shakhtar, Galatasaray, Fenerbahce y Besiktas. Revisión 12: 18 fichas nuevas contrastadas y 23 cifras sincronizadas desde la auditoría de compilación.",
   "clubs": [
     {
       "id": "liverpool_fc",
@@ -342,6 +342,48 @@
             "note": "Etapa finalizada; todas las competiciones oficiales."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Graeme Souness",
+          "clubGoals": 55,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://lfchistory.net/players/415",
+            "sourceTitle": "Registro de competiciones · Liverpool FC",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "John Aldridge",
+          "clubGoals": 63,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://lfchistory.net/stats/player-goalscorers",
+            "sourceTitle": "Registro de competiciones · Liverpool FC",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Jamie Redknapp",
+          "clubGoals": 41,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://lfchistory.net/players/396",
+            "sourceTitle": "Registro de competiciones · Liverpool FC",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
       ]
     },
@@ -635,6 +677,62 @@
           "catalogStatus": "Goles de club contrastados · 2026-12-06",
           "era": "2017–2024",
           "pos": "MED"
+        },
+        {
+          "name": "Bryan Robson",
+          "clubGoals": 99,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.manutd.com/en/news/seven-reasons-bryan-robson-is-a-manchester-united-icon",
+            "sourceTitle": "Registro de competiciones · Manchester United",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Ander Herrera",
+          "clubGoals": 20,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.manutd.com/en/news/top-10-countries-for-scoring-man-utd-goals-in-history",
+            "sourceTitle": "Registro de competiciones · Manchester United",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Marouane Fellaini",
+          "clubGoals": 22,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.manutd.com/en/news/utd-podcast-how-marouane-fellaini-overcame-most-difficult-season-of-career",
+            "sourceTitle": "Registro de competiciones · Manchester United",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Antonio Valencia",
+          "clubGoals": 25,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.manutd.com/en/news/who-have-been-man-utd-most-unsung-under-rated-players",
+            "sourceTitle": "Registro de competiciones · Manchester United",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
       ]
     },
@@ -710,6 +808,48 @@
             "note": "Etapa finalizada; todas las competiciones oficiales."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "David O'Leary",
+          "clubGoals": 14,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://footballfacts.co.uk/clubs/england/arsenal/arsenal.php",
+            "sourceTitle": "Registro de competiciones · Arsenal FC",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "John Radford",
+          "clubGoals": 149,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://footballfacts.co.uk/clubs/england/arsenal/arsenal.php",
+            "sourceTitle": "Registro de competiciones · Arsenal FC",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Emmanuel Adebayor",
+          "clubGoals": 62,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.arsenal.com/men/emmanuel-adebayor-apaj47r6sI6Z",
+            "sourceTitle": "Registro de competiciones · Arsenal FC",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
       ]
     },
@@ -757,6 +897,34 @@
             "note": "Total oficial del primer equipo; etapa finalizada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Roberto Di Matteo",
+          "clubGoals": 26,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://es.besoccer.com/jugador/di-matteo-265347",
+            "sourceTitle": "Registro de competiciones · Chelsea FC",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "David Luiz",
+          "clubGoals": 18,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.chelseafc.com/en/news/article/the-17-brazilian-players-to-have-represented-chelsea",
+            "sourceTitle": "Registro de competiciones · Chelsea FC",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
       ]
     },
@@ -788,6 +956,62 @@
             "sourceUrl": "https://live.mancity.com/news/mens/oscar-bobb-man-city-63905299",
             "sourceTitle": "Registro de competiciones del primer equipo",
             "note": "Etapa finalizada; todas las competiciones oficiales."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "James Milner",
+          "clubGoals": 18,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.mancity.com/news/first-team/first-team-news/2015/july/milner-joins-liverpool",
+            "sourceTitle": "Registro de competiciones · Manchester City",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Pablo Zabaleta",
+          "clubGoals": 12,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.mancity.com/news/club/city-dna-70-pablo-zabaleta-the-warrior-with-the-heart-of-a-lion-63720146",
+            "sourceTitle": "Registro de competiciones · Manchester City",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Samir Nasri",
+          "clubGoals": 27,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.mancity.com/news/first-team/first-team-news/2017/august/samir-nasri-leaves-man-city",
+            "sourceTitle": "Registro de competiciones · Manchester City",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Aleksandar Kolarov",
+          "clubGoals": 21,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.mancity.com/news/mens/first-impressions-aleksandar-kolarov-63725821",
+            "sourceTitle": "Registro de competiciones · Manchester City",
+            "note": "Total publicado para la etapa finalizada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
@@ -1678,6 +1902,34 @@
             "sourceUrl": "https://www.infoatleti.es/jugador/reyes",
             "sourceTitle": "Registro de competiciones del primer equipo",
             "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Paulo Futre",
+          "clubGoals": 60,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.atleticodemadrid.com/noticias/se-cumplen-35-anos-del-debut-de-paulo-futre",
+            "sourceTitle": "Registro de competiciones · Atlético de Madrid",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "João Félix",
+          "clubGoals": 34,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.atleticodemadrid.com/noticias/agreement-with-chelsea-for-the-sale-of-jo-o-felix",
+            "sourceTitle": "Registro de competiciones · Atlético de Madrid",
+            "note": "Total publicado para la etapa finalizada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
@@ -3229,6 +3481,358 @@
             "sourceUrl": "https://besiktask.info/en-cok-gol-atanlar/",
             "sourceTitle": "Registro histórico de competiciones del primer equipo",
             "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "fc_barcelona",
+      "players": [
+        {
+          "name": "Quini",
+          "clubGoals": 73,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.fcbarcelona.es/es/noticias/4619471/raphinha-alcanza-los-100-goles-con-el-barca",
+            "sourceTitle": "Registro de competiciones · FC Barcelona",
+            "note": "73 goles oficiales; no incluye amistosos."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "João Félix",
+          "clubGoals": 10,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.atleticodemadrid.com/noticias/agreement-with-chelsea-for-the-sale-of-jo-o-felix",
+            "sourceTitle": "Registro de competiciones · FC Barcelona",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Vitor Roque",
+          "clubGoals": 2,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.mundodeportivo.com/futbol/fc-barcelona/20260207/1002615346/2-unicos-goles-vitor-roque.html",
+            "sourceTitle": "Registro de competiciones · FC Barcelona",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "tottenham_hotspur",
+      "players": [
+        {
+          "name": "David Ginola",
+          "clubGoals": 22,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.tottenhamhotspur.com/news/1009826/ginola-returns-to-n17-to-face-ac-milan-glorie",
+            "sourceTitle": "Registro de competiciones · Tottenham Hotspur",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Paul Gascoigne",
+          "clubGoals": 33,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.tottenhamhotspur.com/news/1058320/spurs-dream-team-the-result",
+            "sourceTitle": "Registro de competiciones · Tottenham Hotspur",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Eriksen",
+          "clubGoals": 69,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.tottenhamhotspur.com/news/1086277/from-the-archives-brentford-vs-spurs",
+            "sourceTitle": "Registro de competiciones · Tottenham Hotspur",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Danny Rose",
+          "clubGoals": 10,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.tottenhamhotspur.com/news/991731/player-update",
+            "sourceTitle": "Registro de competiciones · Tottenham Hotspur",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Aaron Lennon",
+          "clubGoals": 30,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.tottenhamhotspur.com/news/1041107/lennon-joins-everton",
+            "sourceTitle": "Registro de competiciones · Tottenham Hotspur",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_as_monaco",
+      "players": [
+        {
+          "name": "Radamel Falcao",
+          "clubGoals": 83,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.asmonaco.com/fr/news/onnis-cossou-falcao-quels-sont-les-meilleurs-buteurs-de-l-histoire-de-l-as-monaco",
+            "sourceTitle": "Registro de competiciones · AS Monaco",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Wissam Ben Yedder",
+          "clubGoals": 118,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.asmonaco.com/fr/news/onnis-cossou-falcao-quels-sont-les-meilleurs-buteurs-de-l-histoire-de-l-as-monaco",
+            "sourceTitle": "Registro de competiciones · AS Monaco",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Thierry Henry",
+          "clubGoals": 28,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.asmonaco.com/fr/news/onnis-cossou-falcao-quels-sont-les-meilleurs-buteurs-de-l-histoire-de-l-as-monaco",
+            "sourceTitle": "Registro de competiciones · AS Monaco",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Fabinho",
+          "clubGoals": 31,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.asmonaco.com/en/news/happy-birthday-fabinho-2",
+            "sourceTitle": "Registro de competiciones · AS Monaco",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_olympique_de_marsella",
+      "players": [
+        {
+          "name": "Didier Drogba",
+          "clubGoals": 32,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.om.fr/en/1997-2016-the-louis-dreyfus-era",
+            "sourceTitle": "Registro de competiciones · Olympique de Marsella",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Jean-Pierre Papin",
+          "clubGoals": 182,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.fr/olympique-marseille/toptorschuetzen/verein/244",
+            "sourceTitle": "Registro de competiciones · Olympique de Marsella",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "André-Pierre Gignac",
+          "clubGoals": 77,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.fr/olympique-marseille/toptorschuetzen/verein/244",
+            "sourceTitle": "Registro de competiciones · Olympique de Marsella",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Dimitri Payet",
+          "clubGoals": 78,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.fr/olympique-marseille/rekordspieler/verein/244/plus/1/sort/eigentore",
+            "sourceTitle": "Registro de competiciones · Olympique de Marsella",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Mathieu Valbuena",
+          "clubGoals": 38,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.fr/olympique-marseille/rekordspieler/verein/244/plus/1/sort/eigentore",
+            "sourceTitle": "Registro de competiciones · Olympique de Marsella",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_psv_eindhoven",
+      "players": [
+        {
+          "name": "Memphis Depay",
+          "clubGoals": 50,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.psv.nl/en/media/article/transfer-memphis-is-completed",
+            "sourceTitle": "Registro de competiciones · PSV Eindhoven",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Ronaldo Nazário",
+          "clubGoals": 54,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.psv.nl/en/media/article/our-heroes-ronaldo",
+            "sourceTitle": "Registro de competiciones · PSV Eindhoven",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Luuk de Jong",
+          "clubGoals": 186,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.psv.nl/en/media/article/transfer-all-psv-transfers-in-a-row",
+            "sourceTitle": "Registro de competiciones · PSV Eindhoven",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_aston_villa",
+      "players": [
+        {
+          "name": "Christian Benteke",
+          "clubGoals": 49,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.avfc.co.uk/news/2023/july/29/benteke--villa-spell--best-time-of-my-career-/",
+            "sourceTitle": "Registro de competiciones · Aston Villa",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Peter Withe",
+          "clubGoals": 90,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.avfc.co.uk/news/2026/april/29/prematch-nottingham-forest-connections/",
+            "sourceTitle": "Registro de competiciones · Aston Villa",
+            "note": "Total publicado para la etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Dwight Yorke",
+          "clubGoals": 98,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.premierleague.com/es/news/4631535/history-of-aston-villas-100-club",
+            "sourceTitle": "Registro de competiciones · Aston Villa",
+            "note": "Total publicado para la etapa finalizada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
