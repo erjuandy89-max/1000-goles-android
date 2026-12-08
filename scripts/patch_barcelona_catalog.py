@@ -423,7 +423,32 @@ AUDIT_20261208 = [
   ["hist_dinamo_zagreb","Bruno Petković",88,"https://gnkdinamo.hr/en/news/gnk-dinamo-i-bruno-petkovic-sporazumno-raskinuli-ugovor"],
   ["hist_dinamo_zagreb","Mario Mandžukić",53,"https://www.acmilan.com/en/news/articles/focus/2021-01-20/mario-mandzukic-in-focus"],
   ["ampl_panathinaikos_fc","Marcus Berg",95,"https://www.pao.gr/matches/o-dikos-mas-markous-mpergk/"],
-  ["ampl_panathinaikos_fc","Djibril Cissé",55,"https://en.wikipedia.org/wiki/Djibril_Ciss%C3%A9"]
+  ["ampl_panathinaikos_fc","Djibril Cissé",55,"https://en.wikipedia.org/wiki/Djibril_Ciss%C3%A9"],
+  ["hist_losc_lille","Eden Hazard",50,"https://www.losc.fr/meilleurs-buteurs-de-lhistoire-du-losc"],
+  ["hist_losc_lille","Yohan Cabaye",37,"https://www.losc.fr/meilleurs-buteurs-de-lhistoire-du-losc"],
+  ["hist_losc_lille","Jonathan Bamba",29,"https://losc.fr/en/node/11229"],
+  ["hist_losc_lille","Burak Yılmaz",25,"https://fbref.com/en/players/165a2e40/all_comps/Burak-Yilmaz-Stats---All-Competitions"],
+  ["hist_vfb_stuttgart","Mario Gómez",110,"https://www--worldfootball--net.c.hs-data.com/teams/te2076/vfb-stuttgart/records-all-time-goals/"],
+  ["hist_vfb_stuttgart","Cacau",109,"https://www--worldfootball--net.c.hs-data.com/teams/te2076/vfb-stuttgart/records-all-time-goals/"],
+  ["hist_vfb_stuttgart","Thomas Hitzlsperger",30,"https://www--worldfootball--net.c.hs-data.com/teams/te2076/vfb-stuttgart/records-all-time-goals/"],
+  ["hist_vfb_stuttgart","Christian Gentner",50,"https://www.vfb.de/de/vfb/aktuell/neues/profis/2019/danke-christian-gentner/"],
+  ["hist_vfb_stuttgart","Sami Khedira",16,"https://en.wikipedia.org/wiki/Sami_Khedira"],
+  ["hist_vfb_stuttgart","Timo Werner",14,"https://en.wikipedia.org/wiki/Timo_Werner"],
+  ["hist_vfb_stuttgart","Saša Kalajdžić",24,"https://datencenter.dfb.de/en/people/387900/player"],
+  ["hist_vfb_stuttgart","Enzo Millot",22,"https://en.wikipedia.org/wiki/Enzo_Millot"],
+  ["ampl_sc_braga","Francisco Trincão",9,"https://en.wikipedia.org/wiki/Francisco_Trinc%C3%A3o"],
+  ["ampl_sc_braga","Paulinho Fernandes",63,"https://www.dn.pt/desporto/oficial-paulinho-deixa-sp-braga-e-reforca-o-sporting-13304669.html"],
+  ["ampl_sc_braga","Abel Ruiz",37,"https://en.wikipedia.org/wiki/Abel_Ruiz"],
+  ["ampl_sc_braga","Simon Banza",37,"https://www.fotmob.com/es/players/696932/simon-banza"],
+  ["ampl_club_brugge","Andreas Skov Olsen",49,"https://www.clubbrugge.be/en/news/andreas-skov-olsen-definitief-naar-vfl-wolfsburg"],
+  ["ampl_club_brugge","Igor Thiago",29,"https://www.brentfordfc.com/en/news/the-long-read-igor-thiago-brazil-extended-interview"],
+  ["ampl_club_brugge","Maxim De Cuyper",9,"https://en.wikipedia.org/wiki/Maxim_De_Cuyper"],
+  ["ampl_slavia_praga","Tomáš Souček",40,"https://en.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Sou%C4%8Dek"],
+  ["ampl_slavia_praga","Vladimír Coufal",7,"https://es.wikipedia.org/wiki/Vladim%C3%ADr_Coufal"],
+  ["ampl_slavia_praga","Peter Olayinka",49,"https://en.wikipedia.org/wiki/Peter_Olayinka"],
+  ["hist_rc_lens","Elye Wahi",12,"https://www.ogcnice.com/en/fiche/3649/elye-wahi.html"],
+  ["hist_rc_lens","Raphaël Varane",2,"https://en.wikipedia.org/wiki/Rapha%C3%ABl_Varane"],
+  ["hist_rc_lens","Cheick Doucouré",8,"https://lensdatabase.fr/en/player/cheick-doucoure"]
 ]
 
 def apply_cross_club_audit(clubs):
