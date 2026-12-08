@@ -448,7 +448,14 @@ AUDIT_20261208 = [
   ["ampl_slavia_praga","Peter Olayinka",49,"https://en.wikipedia.org/wiki/Peter_Olayinka"],
   ["hist_rc_lens","Elye Wahi",12,"https://www.ogcnice.com/en/fiche/3649/elye-wahi.html"],
   ["hist_rc_lens","Raphaël Varane",2,"https://en.wikipedia.org/wiki/Rapha%C3%ABl_Varane"],
-  ["hist_rc_lens","Cheick Doucouré",8,"https://lensdatabase.fr/en/player/cheick-doucoure"]
+  ["hist_rc_lens","Cheick Doucouré",8,"https://lensdatabase.fr/en/player/cheick-doucoure"],
+  ["hist_feyenoord","Tyrell Malacia",4,"https://feyenoordhistorie.nl/spelers/826-tyrell-malacia"],
+  ["hist_feyenoord","Oussama Idrissi",7,"https://feyenoordhistorie.nl/spelers/955-oussama-idrissi"],
+  ["hist_feyenoord","Mats Wieffer",9,"https://feyenoordhistorie.nl/spelers/937-mats-wieffer"],
+  ["hist_feyenoord","Yankuba Minteh",11,"https://feyenoordhistorie.nl/spelers/993-yankuba-minteh"],
+  ["hist_as_monaco","Anthony Martial",15,"https://www--worldfootball--net.c.hs-data.com/teams/te136/as-monaco/records-all-time-goals/"],
+  ["hist_as_monaco","Breel Embolo",22,"https://www.asmonaco.com/en/news/breel-embolo-joins-stade-rennais"],
+  ["hist_as_monaco","Danijel Subašić",1,"https://www.asmonaco.com/en/news/thank-you-suba"]
 ]
 
 def apply_cross_club_audit(clubs):
