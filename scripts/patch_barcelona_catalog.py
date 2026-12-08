@@ -272,7 +272,21 @@ AUDIT_20261208 = [
   ["hist_rb_leipzig","Yussuf Poulsen",95,"https://www.transfermarkt.com/rb-leipzig/toptorschuetzen/verein/23826/wettbewerb_id/alle/position/alle/detailposition/alle/plus/1"],
   ["hist_rb_leipzig","Mohamed Simakan",7,"https://datencenter.dfb.de/en/data-center/people/393171/player"],
   ["hist_rb_leipzig","Kevin Kampl",10,"https://rbleipzig.com/en/news/kevin-kampl-rb-leipzig-vs-fc-bayern-munchen-send-off"],
-  ["sevilla_fc","Grzegorz Krychowiak",5,"https://www.bdfutbol.com/es/e/egols33.html"]
+  ["sevilla_fc","Grzegorz Krychowiak",5,"https://www.bdfutbol.com/es/e/egols33.html"],
+  ["hist_atalanta_bc","Alejandro Gómez",59,"https://www.transfermarkt.com/atalanta-bergamo/toptorschuetzen/verein/800"],
+  ["hist_atalanta_bc","Josip Iličić",60,"https://www.transfermarkt.com/atalanta-bergamo/toptorschuetzen/verein/800"],
+  ["hist_atalanta_bc","Luis Muriel",68,"https://www.transfermarkt.com/atalanta-bergamo/toptorschuetzen/verein/800"],
+  ["hist_atalanta_bc","Duván Zapata",82,"https://www.transfermarkt.com/atalanta-bergamo/toptorschuetzen/verein/800"],
+  ["hist_atalanta_bc","Hans Hateboer",12,"https://globalsportsarchive.com/en/soccer/athlete/hans-hateboer/24650/career"],
+  ["hist_atalanta_bc","Robin Gosens",29,"https://es.wikipedia.org/wiki/Robin_Gosens"],
+  ["hist_atalanta_bc","Mateo Retegui",28,"https://en.atalanta.it/news/all-hail-retegui-mateo-is-the-lete-pots-2024"],
+  ["valencia_cf","Pablo Hernández",25,"https://leaguestats.online/football/players/pablo-hernandez/"],
+  ["valencia_cf","Jordi Alba",6,"https://www.transfermarkt.com/fc-valencia/topTorschuetzen/verein/1049/sort/tore_pro_minute/aggregate/"],
+  ["valencia_cf","Shkodran Mustafi",6,"https://www.transfermarkt.com/fc-valencia/topTorschuetzen/verein/1049/sort/tore_pro_minute/aggregate/"],
+  ["valencia_cf","Nicolás Otamendi",6,"https://fbref.com/en/players/0d267745/all_comps/"],
+  ["sevilla_fc","Suso Fernández",10,"https://www.diariodesevilla.es/sevillafc/gracias-suso-video-sevilla-goles-despedida-emotiva_0_2004095033.html"],
+  ["hist_rb_leipzig","Péter Gulácsi",0,"https://www.fotmob.com/players/151001/peter-gulacsi"],
+  ["real_madrid","Paco Buyo",0,"https://footballleyends.com/en/player/113/paco-buyo/"]
 ]
 
 def apply_cross_club_audit(clubs):
