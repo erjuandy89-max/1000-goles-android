@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
+  "revision": 6,
   "updatedAt": "2026-12-08",
-  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic.",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea.",
   "clubs": [
     {
       "id": "liverpool_fc",
@@ -743,6 +743,20 @@
             "note": "Etapa finalizada; todas las competiciones oficiales."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "John Obi Mikel",
+          "clubGoals": 6,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.sportsmole.co.uk/football/chelsea/news/chelsea-legend-john-obi-mikel-announces-retirement_495534.html",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
       ]
     },
@@ -1449,6 +1463,86 @@
             "sourceUrl": "https://www.celticfc.com/news/2021/july/Celtic-sign-Leigh-Griffiths-on-one-year-extension/",
             "sourceTitle": "Registro de competiciones del primer equipo",
             "note": "Todas las competiciones oficiales; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "atletico_de_madrid",
+      "players": [
+        {
+          "name": "Diego Ribas",
+          "clubGoals": 8,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.infoatleti.es/jugador/diego-ribas/estadisticas",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "José María Movilla",
+          "clubGoals": 3,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.infoatleti.es/jugador/movilla",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "José Antonio Reyes",
+          "clubGoals": 14,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.infoatleti.es/jugador/reyes",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_villarreal_cf",
+      "players": [
+        {
+          "name": "Jaume Costa",
+          "clubGoals": 6,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/Jaume_Costa#Career_statistics",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Víctor Ruiz",
+          "clubGoals": 3,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/V%C3%ADctor_Ruiz_(footballer,_born_1989)#Career_statistics",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
