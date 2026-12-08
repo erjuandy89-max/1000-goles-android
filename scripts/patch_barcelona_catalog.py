@@ -399,7 +399,31 @@ AUDIT_20261208 = [
   ["hist_acf_fiorentina","Giacomo Bonaventura",22,"https://en.wikipedia.org/wiki/List_of_ACF_Fiorentina_players"],
   ["hist_nottingham_forest","John Robertson",95,"https://footballfacts.co.uk/clubs/england/nottingham-forest/nottingham-forest.php"],
   ["hist_nottingham_forest","Stuart Pearce",88,"https://footballfacts.co.uk/clubs/england/nottingham-forest/nottingham-forest.php"],
-  ["hist_nottingham_forest","Garry Birtles",96,"https://footballfacts.co.uk/clubs/england/nottingham-forest/nottingham-forest.php"]
+  ["hist_nottingham_forest","Garry Birtles",96,"https://footballfacts.co.uk/clubs/england/nottingham-forest/nottingham-forest.php"],
+  ["hist_psv_eindhoven","Luc Nilis",133,"https://www.psvstats.nl/nl/mostgoals"],
+  ["hist_psv_eindhoven","Romário",128,"https://www.psvstats.nl/nl/mostgoals"],
+  ["hist_psv_eindhoven","Ronald Koeman",63,"https://www--worldfootball--net.c.hs-data.com/teams/te1502/psv-eindhoven/records-all-time-goals/"],
+  ["hist_psv_eindhoven","Georginio Wijnaldum",57,"https://www--worldfootball--net.c.hs-data.com/teams/te1502/psv-eindhoven/records-all-time-goals/"],
+  ["hist_psv_eindhoven","Dries Mertens",45,"https://www--worldfootball--net.c.hs-data.com/teams/te1502/psv-eindhoven/records-all-time-goals/"],
+  ["hist_psv_eindhoven","Ibrahim Afellay",38,"https://www--worldfootball--net.c.hs-data.com/teams/te1502/psv-eindhoven/records-all-time-goals/"],
+  ["hist_psv_eindhoven","Arjen Robben",21,"https://www--worldfootball--net.c.hs-data.com/teams/te1502/psv-eindhoven/records-all-time-goals/"],
+  ["hist_psv_eindhoven","Marco van Ginkel",34,"https://www--worldfootball--net.c.hs-data.com/teams/te1502/psv-eindhoven/records-all-time-goals/"],
+  ["hist_psv_eindhoven","Hirving Lozano",51,"https://www.tvazteca.com/aztecadeportes/numeros-despide-hirving-chucky-lozano-futbol-europeo/"],
+  ["hist_olympiacos_fc","Youssef El-Arabi",94,"https://www.fotmob.com/es/players/161291/youssef-el-arabi"],
+  ["hist_olympiacos_fc","Mathieu Valbuena",18,"https://www--worldfootball--net.c.hs-data.com/teams/te1418/olympiacos-fc/records-all-time-goals/"],
+  ["hist_olympiacos_fc","Stevan Jovetić",8,"https://www--worldfootball--net.c.hs-data.com/teams/te1418/olympiacos-fc/records-all-time-goals/"],
+  ["hist_olympiacos_fc","James Rodríguez",5,"https://www.transfermarkt.es/-iquest-siguiente-paso-en-la-carrera-de-james-rodriguez-de-real-madrid-a-leon-desde-2020/view/news/462247"],
+  ["hist_rb_salzburgo","Patson Daka",68,"https://www.transfermarkt.es/red-bull-salzburg/topTorschuetzen/verein/409"],
+  ["hist_rb_salzburgo","Sadio Mané",45,"https://www.transfermarkt.es/red-bull-salzburg/topTorschuetzen/verein/409"],
+  ["hist_rb_salzburgo","Hwang Hee-chan",45,"https://www.transfermarkt.es/red-bull-salzburg/topTorschuetzen/verein/409"],
+  ["hist_rb_salzburgo","Noah Okafor",34,"https://www.acmilan.com/en/news/articles/extra/2023-07-22/official-statement-noah-okafor"],
+  ["hist_rb_salzburgo","Brenden Aaronson",13,"https://www.xgstat.com/competitions/premier-league/2025-2026/players/brenden-aaronson/history/career"],
+  ["hist_rsc_anderlecht","Matías Suárez",68,"https://www.rsca.be/en/news/matias-suarez"],
+  ["hist_rsc_anderlecht","Anders Dreyer",31,"https://www.sandiegofc.com/news/san-diego-fc-signs-winger-anders-dreyer-to-a-designated-player-contract"],
+  ["hist_dinamo_zagreb","Bruno Petković",88,"https://gnkdinamo.hr/en/news/gnk-dinamo-i-bruno-petkovic-sporazumno-raskinuli-ugovor"],
+  ["hist_dinamo_zagreb","Mario Mandžukić",53,"https://www.acmilan.com/en/news/articles/focus/2021-01-20/mario-mandzukic-in-focus"],
+  ["ampl_panathinaikos_fc","Marcus Berg",95,"https://www.pao.gr/matches/o-dikos-mas-markous-mpergk/"],
+  ["ampl_panathinaikos_fc","Djibril Cissé",55,"https://en.wikipedia.org/wiki/Djibril_Ciss%C3%A9"]
 ]
 
 def apply_cross_club_audit(clubs):
