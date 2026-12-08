@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 6,
+  "revision": 7,
   "updatedAt": "2026-12-08",
-  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea.",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton.",
   "clubs": [
     {
       "id": "liverpool_fc",
@@ -898,6 +898,48 @@
             "note": "Etapa finalizada; todas las competiciones oficiales."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Andrea Costacurta",
+          "clubGoals": 3,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.acmilan.com/it/club/legends/giocatori/costacurta",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Massimo Oddo",
+          "clubGoals": 2,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://es.wikipedia.org/wiki/Massimo_Oddo",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Noah Okafor",
+          "clubGoals": 7,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://fbref.com/en/players/ca607d59/all_comps/Noah-Okafor-Stats---All-Competitions",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
       ]
     },
@@ -1357,6 +1399,48 @@
             "note": "Todas las competiciones oficiales; etapa finalizada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Seydou Keita",
+          "clubGoals": 4,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.cucs.it/giocatori/seydou-ahmed-keita/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Mats Hummels",
+          "clubGoals": 1,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://fbref.com/en/players/05d548d8/all_comps/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Leandro Paredes",
+          "clubGoals": 13,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.besoccer.com/player/l-paredes-81606",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
       ]
     },
@@ -1541,6 +1625,189 @@
             "checkedAt": "2026-12-08",
             "timeBasis": "completed_club_spell",
             "sourceUrl": "https://en.wikipedia.org/wiki/V%C3%ADctor_Ruiz_(footballer,_born_1989)#Career_statistics",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "newcastle_united",
+      "players": [
+        {
+          "name": "Kevin Keegan",
+          "clubGoals": 49,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://yourclub11.com/clubs/newcastle-united/players/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "David Ginola",
+          "clubGoals": 7,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://yourclub11.com/clubs/newcastle-united/players/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Andy Carroll",
+          "clubGoals": 34,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://yourclub11.com/clubs/newcastle-united/players/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Hatem Ben Arfa",
+          "clubGoals": 14,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://yourclub11.com/clubs/newcastle-united/players/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Yohan Cabaye",
+          "clubGoals": 18,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://yourclub11.com/clubs/newcastle-united/players/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Demba Ba",
+          "clubGoals": 29,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://yourclub11.com/clubs/newcastle-united/players/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Cheick Tioté",
+          "clubGoals": 1,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://yourclub11.com/clubs/newcastle-united/players/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "bayer_leverkusen",
+      "players": [
+        {
+          "name": "Rudi Völler",
+          "clubGoals": 28,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://datencenter.dfb.de/en/people/rudi-voller/player",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Zé Roberto",
+          "clubGoals": 18,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://datencenter.dfb.de/en/people/ze-roberto/player",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Bernd Schneider",
+          "clubGoals": 53,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://datencenter.dfb.de/en/people/3128/player",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Kevin Volland",
+          "clubGoals": 50,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://datencenter.dfb.de/en/data-center/people/kevin-volland/player",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "everton_fc",
+      "players": [
+        {
+          "name": "Steven Pienaar",
+          "clubGoals": 26,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.goodisonnews.com/match/everton-icon-steven-pienaar-reveals-what-he-tells-players-about-the-club",
             "sourceTitle": "Registro de competiciones del primer equipo",
             "note": "Total oficial del primer equipo; etapa finalizada."
           },
