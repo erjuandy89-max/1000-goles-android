@@ -254,7 +254,25 @@ AUDIT_20261208 = [
   ["bayer_leverkusen","Zé Roberto",18,"https://datencenter.dfb.de/en/people/ze-roberto/player"],
   ["bayer_leverkusen","Bernd Schneider",53,"https://datencenter.dfb.de/en/people/3128/player"],
   ["bayer_leverkusen","Kevin Volland",50,"https://datencenter.dfb.de/en/data-center/people/kevin-volland/player"],
-  ["everton_fc","Steven Pienaar",26,"https://www.goodisonnews.com/match/everton-icon-steven-pienaar-reveals-what-he-tells-players-about-the-club"]
+  ["everton_fc","Steven Pienaar",26,"https://www.goodisonnews.com/match/everton-icon-steven-pienaar-reveals-what-he-tells-players-about-the-club"],
+  ["sl_benfica","Nemanja Matić",9,"https://www.slbenfica.pt/pt-pt/agora/noticias/2017_2018/10/16/benfica-futebol-matic-manchester-united-champions"],
+  ["sl_benfica","Éverton Cebolinha",15,"https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/benfica-encaixa-mais-15-milhoes-de-euros-com-everton-cebolinha"],
+  ["sl_benfica","António Silva",10,"https://www.slbenfica.pt/pt-pt/agora/noticias/2026/08/01/futebol-benfica-antonio-silva-obrigado-transferencia-bournemouth"],
+  ["sl_benfica","Florentino Luís",4,"https://www.zerozero.pt/jogador/florentino-luis/166229/equipas"],
+  ["sl_benfica","Arthur Cabral",18,"https://www.slbenfica.pt/pt-pt/agora/noticias/2025/06/09/futebol-benfica-arthur-cabral-saida-transferencia-botafogo"],
+  ["fc_oporto","Danilo Pereira",19,"https://www.zerozero.pt/estatisticas/danilo-pereira-fc-porto/p74722-t9?ano=0&epoca_id=0&filter_escalao=all&filter_match=in_with&grp=1&id_comp=0&key=player_in_team&page=3"],
+  ["fc_oporto","Alex Sandro",3,"https://www.zerozero.pt/jogador/alex-sandro/76601/equipas"],
+  ["fc_oporto","Otávio Monteiro",31,"https://www.abola.pt/noticias/o-pormaior-do-ultimo-fc-porto-farense-gigante-espanhol-na-homenagem-ao-baixinho-2024091414295309800"],
+  ["fc_oporto","Sérgio Oliveira",39,"https://www.zerozero.pt/jogador/sergio-oliveira/74743/equipas"],
+  ["ssc_napoli","Gianfranco Zola",36,"https://calcio.napoli.it/calciatori/gianfranco-zola.html"],
+  ["ssc_napoli","Manolo Gabbiadini",25,"https://fbref.com/en/players/8f866fe8/all_comps/Manolo-Gabbiadini-Stats---All-Competitions"],
+  ["ssc_napoli","Giovanni Simeone",14,"https://sscnapoli.it/news/ufficiale-simeone-al-torino"],
+  ["hist_rb_leipzig","Timo Werner",113,"https://www.transfermarkt.com/rb-leipzig/toptorschuetzen/verein/23826/wettbewerb_id/alle/position/alle/detailposition/alle/plus/1"],
+  ["hist_rb_leipzig","Emil Forsberg",71,"https://rbleipzig.com/de/news/transfer-wechsel-emil-forsberg-rb-leipzig-new-york-red-bulls"],
+  ["hist_rb_leipzig","Yussuf Poulsen",95,"https://www.transfermarkt.com/rb-leipzig/toptorschuetzen/verein/23826/wettbewerb_id/alle/position/alle/detailposition/alle/plus/1"],
+  ["hist_rb_leipzig","Mohamed Simakan",7,"https://datencenter.dfb.de/en/data-center/people/393171/player"],
+  ["hist_rb_leipzig","Kevin Kampl",10,"https://rbleipzig.com/en/news/kevin-kampl-rb-leipzig-vs-fc-bayern-munchen-send-off"],
+  ["sevilla_fc","Grzegorz Krychowiak",5,"https://www.bdfutbol.com/es/e/egols33.html"]
 ]
 
 def apply_cross_club_audit(clubs):
