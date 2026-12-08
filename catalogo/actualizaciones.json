@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 8,
+  "revision": 9,
   "updatedAt": "2026-12-08",
-  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla.",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla. Nueva tanda: 14 fichas pendientes de Atalanta, Valencia, Sevilla, Leipzig y Real Madrid.",
   "clubs": [
     {
       "id": "liverpool_fc",
@@ -2070,6 +2070,20 @@
             "note": "Total oficial del primer equipo; etapa finalizada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Péter Gulácsi",
+          "clubGoals": 0,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.fotmob.com/players/151001/peter-gulacsi",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
       ]
     },
@@ -2085,6 +2099,203 @@
             "checkedAt": "2026-12-08",
             "timeBasis": "completed_club_spell",
             "sourceUrl": "https://www.bdfutbol.com/es/e/egols33.html",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Suso Fernández",
+          "clubGoals": 10,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.diariodesevilla.es/sevillafc/gracias-suso-video-sevilla-goles-despedida-emotiva_0_2004095033.html",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_atalanta_bc",
+      "players": [
+        {
+          "name": "Alejandro Gómez",
+          "clubGoals": 59,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.com/atalanta-bergamo/toptorschuetzen/verein/800",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Josip Iličić",
+          "clubGoals": 60,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.com/atalanta-bergamo/toptorschuetzen/verein/800",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Luis Muriel",
+          "clubGoals": 68,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.com/atalanta-bergamo/toptorschuetzen/verein/800",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Duván Zapata",
+          "clubGoals": 82,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.com/atalanta-bergamo/toptorschuetzen/verein/800",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Hans Hateboer",
+          "clubGoals": 12,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://globalsportsarchive.com/en/soccer/athlete/hans-hateboer/24650/career",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Robin Gosens",
+          "clubGoals": 29,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://es.wikipedia.org/wiki/Robin_Gosens",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Mateo Retegui",
+          "clubGoals": 28,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.atalanta.it/news/all-hail-retegui-mateo-is-the-lete-pots-2024",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "valencia_cf",
+      "players": [
+        {
+          "name": "Pablo Hernández",
+          "clubGoals": 25,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://leaguestats.online/football/players/pablo-hernandez/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Jordi Alba",
+          "clubGoals": 6,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.com/fc-valencia/topTorschuetzen/verein/1049/sort/tore_pro_minute/aggregate/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Shkodran Mustafi",
+          "clubGoals": 6,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.com/fc-valencia/topTorschuetzen/verein/1049/sort/tore_pro_minute/aggregate/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Nicolás Otamendi",
+          "clubGoals": 6,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://fbref.com/en/players/0d267745/all_comps/",
+            "sourceTitle": "Registro de competiciones del primer equipo",
+            "note": "Total oficial del primer equipo; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "real_madrid",
+      "players": [
+        {
+          "name": "Paco Buyo",
+          "clubGoals": 0,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://footballleyends.com/en/player/113/paco-buyo/",
             "sourceTitle": "Registro de competiciones del primer equipo",
             "note": "Total oficial del primer equipo; etapa finalizada."
           },
