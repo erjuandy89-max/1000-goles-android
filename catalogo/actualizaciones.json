@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": 10,
+  "revision": 11,
   "updatedAt": "2026-12-08",
-  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla. Nueva tanda: 14 fichas pendientes de Atalanta, Valencia, Sevilla, Leipzig y Real Madrid. Nueva tanda: 30 fichas pendientes de Deportivo, Málaga, Espanyol y Celtic.",
+  "description": "Ampliación histórica del Liverpool y del Manchester United. Cifras de goles oficiales de club. Auditoría adicional: 18 fichas existentes con goles oficiales contrastados. Nueva tanda: 21 fichas pendientes de Bayern, Juventus, Inter y PSG. Nueva tanda: 16 fichas pendientes de PSG, Roma, Ajax y Celtic. Nueva tanda: 6 fichas pendientes de Atlético, Villarreal y Chelsea. Nueva tanda: 18 fichas pendientes de Newcastle, Milan, Roma, Leverkusen y Everton. Nueva tanda: 18 fichas pendientes de Benfica, Oporto, Nápoles, Leipzig y Sevilla. Nueva tanda: 14 fichas pendientes de Atalanta, Valencia, Sevilla, Leipzig y Real Madrid. Nueva tanda: 30 fichas pendientes de Deportivo, Málaga, Espanyol y Celtic. Nueva tanda: 34 fichas pendientes de Shakhtar, Galatasaray, Fenerbahce y Besiktas.",
   "clubs": [
     {
       "id": "liverpool_fc",
@@ -2733,6 +2733,502 @@
             "sourceUrl": "https://www.lavanguardia.com/deportes/rcde-espanyol/20220811/8460892/wu-lei-deja-espanyol-regresa-china.html",
             "sourceTitle": "Registro de competiciones del primer equipo",
             "note": "Total publicado en la fuente; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_shakhtar_donetsk",
+      "players": [
+        {
+          "name": "Luiz Adriano",
+          "clubGoals": 128,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://shakhtar.com/en/news/2025/april/19_news/19_1000-goals/",
+            "sourceTitle": "FC Shakhtar · archivo oficial",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Alex Teixeira",
+          "clubGoals": 89,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://shakhtar.com/en/news/2025/april/19_news/19_1000-goals/",
+            "sourceTitle": "FC Shakhtar · archivo oficial",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Marlos",
+          "clubGoals": 71,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://shakhtar.com/en/news/2025/april/19_news/19_1000-goals/",
+            "sourceTitle": "FC Shakhtar · archivo oficial",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Taison",
+          "clubGoals": 55,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://shakhtar.com/en/news/2025/april/19_news/19_1000-goals/",
+            "sourceTitle": "FC Shakhtar · archivo oficial",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Fernandinho",
+          "clubGoals": 53,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://shakhtar.com/en/news/2025/april/19_news/19_1000-goals/",
+            "sourceTitle": "FC Shakhtar · archivo oficial",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Douglas Costa",
+          "clubGoals": 38,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://shakhtar.com/en/news/2025/april/19_news/19_1000-goals/",
+            "sourceTitle": "FC Shakhtar · archivo oficial",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Willian",
+          "clubGoals": 37,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://shakhtar.com/en/news/2025/april/19_news/19_1000-goals/",
+            "sourceTitle": "FC Shakhtar · archivo oficial",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Darijo Srna",
+          "clubGoals": 49,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://shakhtar.com/en/news/2020/june/24_news/24_darijo-srna/",
+            "sourceTitle": "FC Shakhtar · archivo oficial",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Ismaily",
+          "clubGoals": 16,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://shakhtar.com/en/news/2022/july/31_news/31_ismaily/",
+            "sourceTitle": "FC Shakhtar · archivo oficial",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Taras Stepanenko",
+          "clubGoals": 30,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://shakhtar.com/en/news/2025/january/30_news/30_stepanenko/",
+            "sourceTitle": "FC Shakhtar · archivo oficial",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_galatasaray_sk",
+      "players": [
+        {
+          "name": "Fernando Muslera",
+          "clubGoals": 2,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Hakan Şükür",
+          "clubGoals": 292,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Wesley Sneijder",
+          "clubGoals": 46,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Dries Mertens",
+          "clubGoals": 25,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Arda Turan",
+          "clubGoals": 48,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Okan Buruk",
+          "clubGoals": 44,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Gheorghe Hagi",
+          "clubGoals": 73,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Felipe Melo",
+          "clubGoals": 18,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Selçuk İnan",
+          "clubGoals": 59,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Burak Yılmaz",
+          "clubGoals": 82,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Didier Drogba",
+          "clubGoals": 20,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers_(25%E2%80%9399_appearances)",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Mario Jardel",
+          "clubGoals": 34,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers_(25%E2%80%9399_appearances)",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Hakim Ziyech",
+          "clubGoals": 8,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers_(25%E2%80%9399_appearances)",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Wilfried Zaha",
+          "clubGoals": 10,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Galatasaray_S.K._footballers_(25%E2%80%9399_appearances)",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_fenerbahce_sk",
+      "players": [
+        {
+          "name": "Alex de Souza",
+          "clubGoals": 171,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.co/fenerbahce-istanbul/toptorschuetzen/verein/36",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Enner Valencia",
+          "clubGoals": 59,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.co/fenerbahce-istanbul/toptorschuetzen/verein/36",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Edin Džeko",
+          "clubGoals": 46,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://www.transfermarkt.co/fenerbahce-istanbul/toptorschuetzen/verein/36",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Dušan Tadić",
+          "clubGoals": 29,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Fenerbah%C3%A7e_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Robin van Persie",
+          "clubGoals": 36,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Fenerbah%C3%A7e_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Ferdi Kadıoğlu",
+          "clubGoals": 18,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Fenerbah%C3%A7e_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Miroslav Stoch",
+          "clubGoals": 20,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Fenerbah%C3%A7e_S.K._footballers",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        }
+      ]
+    },
+    {
+      "id": "hist_besiktas_jk",
+      "players": [
+        {
+          "name": "Mario Gómez",
+          "clubGoals": 28,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://besiktask.info/en-cok-gol-atanlar/",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Ryan Babel",
+          "clubGoals": 29,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://besiktask.info/en-cok-gol-atanlar/",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
+          },
+          "catalogStatus": "Goles oficiales del club contrastados con fuente"
+        },
+        {
+          "name": "Atiba Hutchinson",
+          "clubGoals": 27,
+          "clubGoalVerification": {
+            "status": "source_checked",
+            "scope": "official_first_team_all_competitions",
+            "checkedAt": "2026-12-08",
+            "timeBasis": "completed_club_spell",
+            "sourceUrl": "https://besiktask.info/en-cok-gol-atanlar/",
+            "sourceTitle": "Registro histórico de competiciones del primer equipo",
+            "note": "Total publicado por la fuente indicada; etapa finalizada."
           },
           "catalogStatus": "Goles oficiales del club contrastados con fuente"
         }
