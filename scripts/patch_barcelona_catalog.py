@@ -573,6 +573,17 @@ def apply_cross_club_audit(clubs):
         p["clubGoalVerification"] = {"status": "provisional_source", "scope": "reported_club_total", "checkedAt": "2026-12-08", "timeBasis": "source_snapshot", "sourceUrl": url, "additionalSourceUrls": [url2], "sourceTitle": "Dos registros de goles de club", "note": notes[0] if notes else "Coincidencia de cifra en dos sitios consultados; total de club publicado para el juego."}
         p["catalogStatus"] = "Goles de club publicados en dos fuentes; cifra provisional para el juego"
         p.pop("editorialGoalCandidate", None)
+    # Cifras contrastadas el 2026-12-09; solo fichas pendientes.
+    for club_id, name, goals, url, url2 in [["hist_dinamo_zagreb","Josip Šutalo",7,"https://www.transfermarkt.com/gnk-dinamo-zagreb/toptorschuetzen/verein/419/wettbewerb_id/alle/position/Abwehr/detailposition/alle","https://en.wikipedia.org/wiki/Josip_%C5%A0utalo"],["hist_dinamo_zagreb","Dejan Lovren",4,"https://sportnet.hr/nogomet/klubovi/dinamo/?igracID=563&sID=19","https://en.wikipedia.org/wiki/Dejan_Lovren"],["hist_dinamo_zagreb","Stefan Ristovski",7,"https://gnkdinamo.hr/hr/vijesti/dragi-rile-hvala-ti-na-cetiri-i-pol-nezaboravne-godine","https://www.fotmob.com/players/268261/stefan-ristovski"]]:
+        club = next(c for c in clubs if c["id"] == club_id)
+        matches = [p for p in club["players"] if key(p["name"]) == key(name)]
+        if len(matches) != 1 or matches[0].get("clubGoals") is not None:
+            continue
+        p = matches[0]
+        p["clubGoals"] = goals
+        p["clubGoalVerification"] = {"status": "provisional_source", "scope": "official_first_team_all_competitions", "checkedAt": "2026-12-09", "timeBasis": "completed_club_spell", "sourceUrl": url, "additionalSourceUrls": [url2], "sourceTitle": "Dos registros de goles de club", "note": "Coincidencia de goles del primer equipo en dos fuentes consultadas."}
+        p["catalogStatus"] = "Goles de club publicados en dos fuentes; cifra provisional para el juego"
+        p.pop("editorialGoalCandidate", None)
     print(f"OK auditoría multiclub: {len(AUDIT_20261208)} fichas actualizadas")
 
 def patch(root):
