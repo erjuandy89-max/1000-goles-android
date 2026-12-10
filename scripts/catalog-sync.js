@@ -139,20 +139,32 @@
  function timedHtml(html,once){
  const change=(a,b)=>{html=once(html,a,()=>b)};
  const css=`
-.turn-clock{--clock-color:#4ade80;margin:12px 0 15px;padding:12px 14px;border:1px solid #53677d;border-radius:12px;background:#17283b;color:#f1f5f9}
-.clock-label{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700}
-.clock-label strong{font-size:28px;font-variant-numeric:tabular-nums;color:var(--clock-color)}
-.clock-track{height:6px;border-radius:6px;background:#34465b;overflow:hidden;margin-top:8px}
-.clock-fill{height:100%;width:100%;background:var(--clock-color);border-radius:6px;transition:width .1s linear}
-.turn-clock.clock-warning{--clock-color:#fb923c}
-.turn-clock.clock-urgent{--clock-color:#fb7185;border-color:var(--clock-color)}
-@keyframes turn-clock-pulse{50%{transform:scale(1.13)}}
-@media (prefers-reduced-motion:no-preference){.clock-urgent .clock-label strong{animation:turn-clock-pulse .8s ease-in-out infinite}}
+.turn-clock{
+ --clock-color:#5ceeff;
+ position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 12px;
+ margin:9px 0 12px;padding:8px 14px 10px;border-left:4px solid var(--clock-color);
+ background:linear-gradient(105deg,#0b1524 42%,#1a2c46);color:var(--clock-color);
+ clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%);
+}
+.turn-clock::before{
+ content:"";position:absolute;inset:0 0 0 auto;width:42%;z-index:-1;pointer-events:none;opacity:.14;
+ background:repeating-linear-gradient(133deg,transparent 0 12px,var(--clock-color) 12px 15px);
+ mask-image:linear-gradient(90deg,transparent,#000);
+}
+.clock-label{font-size:.875rem;font-weight:900;font-style:italic;letter-spacing:.085em;text-transform:uppercase}
+.clock-value{font-size:clamp(1.75rem,7vw,2.25rem);font-weight:950;font-style:italic;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap;text-shadow:0 0 12px var(--clock-color)}
+.clock-track{grid-column:1/-1;height:4px;background:#324760;overflow:hidden}
+.clock-fill{height:100%;width:100%;background:var(--clock-color);transition:width .1s linear}
+.turn-clock.clock-warning{--clock-color:#ffab52}
+.turn-clock.clock-urgent{--clock-color:#ff647f;background:linear-gradient(105deg,#241225 42%,#42162e)}
+@keyframes turn-clock-pulse{50%{transform:scale(1.1);text-shadow:0 0 19px var(--clock-color)}}
+@media (prefers-reduced-motion:no-preference){.clock-urgent .clock-value{animation:turn-clock-pulse .7s ease-in-out infinite}}
 .turn-clock.hidden{display:none!important}
 `;
  change('</style>',css+'\n</style>');
- const marker='<span class="pill" id="turn-label">Tu turno</span></div>';
- change(marker,marker+'<div class="turn-clock hidden" id="local-turn-clock"><div class="clock-label"><span>⏱️ Tiempo del turno</span><strong id="local-clock-seconds">20 s</strong></div><div class="clock-track"><div class="clock-fill" id="local-clock-bar"></div></div></div>');
+ const clockMarkup=prefix=>`<div class="turn-clock hidden" id="${prefix}-turn-clock" role="timer" aria-label="Tiempo del turno"><span class="clock-label" aria-hidden="true">A contrarreloj</span><strong class="clock-value" id="${prefix}-clock-seconds">20 s</strong><div class="clock-track" aria-hidden="true"><div class="clock-fill" id="${prefix}-clock-bar"></div></div></div>`;
+ html=once(html,/<input\b[^>]*\bid="search"[^>]*>/,input=>input+clockMarkup('local'));
+ html=once(html,/<input\b[^>]*\bid="online-search"[^>]*>/,input=>input+clockMarkup('online'));
  change('let game=null, botTimer=null, session=0, sound=true;','let game=null, botTimer=null, session=0, sound=true;\nlet localClockTimer=null;');
  const clockCode=`
 function stopLocalClock(){clearInterval(localClockTimer);localClockTimer=null;}
