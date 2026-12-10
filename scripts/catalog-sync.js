@@ -52,6 +52,8 @@
      old={id,name:p.name,pos:'—',era:'Catálogo online',clubGoals:null,careerGoals:null};
      players.push(old);ids.add(id);byName.set(key(p.name),[old]);
     }
+    if(Array.isArray(p.searchAliases))old.searchAliases=[...new Set([...(old.searchAliases||[]),...p.searchAliases.filter(x=>str(x,150))])];
+    if(str(p.currentSquadName,150))old.currentSquadName=p.currentSquadName;
     if(goal(p.clubGoals)){
      const same=old.clubGoals===p.clubGoals,remoteVerification=verification(p);
      old.clubGoals=p.clubGoals;old.catalogSynced=true;
@@ -83,7 +85,8 @@
   function activatePending(accept=()=>true){
    if(!pending||isOlder(pending.version,active?.version)||same(pending,active)){pending=null;remove(pendingKey);return false}
    const candidate=pending,previous=active;let committed=false;
-   try{applyData(candidate);if(accept()===false||!store(activeKey,candidate))return false;
+   try{applyData(candidate);if(accept()===false)return false;
+    store(activeKey,candidate); // A storage quota must not block a live catalogue update.
     active=candidate;pending=null;remove(pendingKey);committed=true;return true;
    }catch(_){return false}
    finally{if(!committed)applyData(previous)}
@@ -100,13 +103,39 @@
     const raw=await response.text();if(raw.length>8000000)return false;const data=JSON.parse(raw);
     if(!valid(data)||base.some(c=>!data.clubs.some(r=>r.id===c.id))||isOlder(data.version,active?.version)||isOlder(data.version,pending?.version))return false;
     if(same(data,active)){pending=null;remove(pendingKey);return false}
-    if(!same(data,pending)){if(!store(pendingKey,data))return false;pending=data}
+    if(!same(data,pending)){store(pendingKey,data);pending=data}
     return canApply()&&!hasUnfinishedSave()?activatePending():false;
    }catch(_){return false}
    finally{clearTimeout(timer);busy=false}
   }
   return {restore,refresh,activatePending,hasUnfinishedSave,version:()=>active?.version||null,pendingVersion:()=>pending?.version||null};
  }
+ function unifyHtml(html,once){
+ const change=(a,b)=>{html=once(html,a,()=>b)};
+ change('<div class="field"><label class="check-label"><input id="verified-only" type="checkbox"/> <b>Solo goles verificados</b></label><p class="tiny" id="verification-help"></p></div>','');
+ change(" const strict=scoring==='club'&&el('verified-only').checked;\n const pending=!strict&&"," const pending=");
+ change("canUseClub(c,scoring,playersInSetup(),pending,strict)","canUseClub(c,scoring,playersInSetup(),pending)");
+ change("if(g.version<6){g.verifiedOnly=false;}","g.verifiedOnly=false;");
+ change("function allCatalogPlayers(club,verifiedOnly=!!game?.verifiedOnly){","function allCatalogPlayers(club){");
+ change("return [...byName.values()].filter(p=>!verifiedOnly||verifiedClubGoals(p));","return [...byName.values()];");
+ change("function canUseClub(club,scoring,required,includePending,verifiedOnly=false){","function canUseClub(club,scoring,required,includePending){");
+ change("const catalog=allCatalogPlayers(club,verifiedOnly);","const catalog=allCatalogPlayers(club);");
+ change("(!verifiedOnly&&includePending&&catalog.length>=required)","(includePending&&catalog.length>=required)");
+ const a=html.indexOf("function syncVerificationSetting(){"),b=html.indexOf("\nfunction clubById",a);if(a<0||b<0)throw Error("sync setting missing");
+ html=html.slice(0,a)+"function syncVerificationSetting(){\n el('include-pending-clubs').disabled=selected('mode')==='bot';\n syncClubLevel();\n}"+html.slice(b);
+ change("verifiedOnly=scoring==='club'&&el('verified-only').checked,includePending=!verifiedOnly&&","verifiedOnly=false,includePending=");
+ change("||game.verifiedOnly&&!verifiedClubGoals(p)","");
+ change("+(game.verifiedOnly?' · Solo contrastados':' · Catálogo sin auditar por completo')","");
+ change("el('var-btn').classList.toggle('hidden',!!game.verifiedOnly);","el('var-btn').classList.remove('hidden');");
+ change("game.verifiedOnly?'<div class=\"note\">No hay coincidencias con goles contrastados para este club en esta edición. Prueba otro futbolista.</div>':","");
+ change(" if(game.verifiedOnly){setToast('El VAR manual está desactivado en partidas con datos contrastados.');return}\n","");
+ change("||game.verifiedOnly||game.mode","||game.mode");
+ change("el('verified-only').checked=!!old.verifiedOnly;","");
+ change(" el('verified-only').addEventListener('change',syncVerificationSetting);\n","");
+ change(/^function matchScore\(query,p\).*$/m,"function matchScore(query,p){const q=plain(query),name=plain(p.name),alias=plain([ALIASES[p.name],p.currentSquadName,...(p.searchAliases||[])].filter(Boolean).join(' '));if(!q||q.length<3)return 0;const words=name.split(' '),aliases=alias.split(' ').filter(Boolean),cq=compact(q);if(q===name||words.includes(q))return 100;if(aliases.includes(q)||cq===compact(name))return 99;if(name.startsWith(q))return 95;if(words.some(w=>w.startsWith(q)))return 93;if(aliases.some(w=>w.startsWith(q)))return 91;if(name.includes(q)||alias.includes(q)||compact(name).includes(cq)||(alias&&compact(alias).includes(cq)))return 86;if(q.length>=4){let distances=[...words,...aliases,compact(name)].map(w=>lev(cq,compact(w)));let d=Math.min(...distances);if(d<=1)return 78;if(q.length>=6&&d<=2)return 73}return 0}");
+ change("b.score-a.score||a.p.name.localeCompare(b.p.name,'es')","b.score-a.score||Number(Number.isFinite(b.p[field]))-Number(Number.isFinite(a.p[field]))||a.p.name.localeCompare(b.p.name,'es')");
+ return html;
+}
  function decorateHtml(html,scriptUrl,apiUrl){
   if(html.includes('const catalogSync='))throw Error('Catalogue synchronization already installed');
   const once=(source,pattern,replacement)=>{
@@ -128,7 +157,7 @@
   html=html.slice(0,first)+hook+html.slice(first);
   // Some releases hide the counter; place status in the home screen rather than depending on its exact markup.
   html=once(html,'<div id="home">','<div id="home"><p class="tiny" id="catalog-sync-status" role="status">Catálogo local disponible sin conexión</p>');
-  return html;
+  return unifyHtml(html,once);
  }
  return {key,goal,valid,merge,isOlder,createRuntime,decorateHtml};
 });
