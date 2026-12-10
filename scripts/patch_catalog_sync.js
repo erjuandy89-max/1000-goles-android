@@ -23,8 +23,8 @@ const gameStart=html.indexOf(marker),scriptStart=html.lastIndexOf('<script',game
 new vm.Script(html.slice(html.indexOf('>',scriptStart)+1,scriptEnd),{filename:'index.html-local.js'});
 assert.equal((build.match(/versionCode 43\b/g)||[]).length,1);
 assert.equal((build.match(/versionName '1\.0\.23'/g)||[]).length,1);
-build=build.replace(/versionCode 43\b/,'versionCode 46').replace("versionName '1.0.23'","versionName '1.0.26'");
+build=build.replace(/versionCode 43\b/,'versionCode 47').replace("versionName '1.0.23'","versionName '1.0.27'");
 assert.ok(build.includes("applicationId 'com.erjuandy.goles1000.global'"));
 fs.copyFileSync(path.join(__dirname,'catalog-sync.js'),path.join(root,'app/src/main/assets/catalog-sync.js'));
 fs.writeFileSync(htmlPath,html,'utf8');fs.writeFileSync(gradlePath,build,'utf8');
-console.log('OK catálogo dinámico: '+size+' fichas locales, copia central '+snapshot.version+', versión 1.0.26 (46)');
+console.log('OK catálogo dinámico: '+size+' fichas locales, copia central '+snapshot.version+', versión 1.0.27 (47)');

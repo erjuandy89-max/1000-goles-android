@@ -138,13 +138,31 @@
 }
  function timedHtml(html,once){
  const change=(a,b)=>{html=once(html,a,()=>b)};
- const css='.turn-clock{margin:12px 0 15px;padding:12px 14px;border:1px solid #53677d;border-radius:12px;background:#17283b;color:#f1f5f9}.clock-label{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700}.clock-label strong{font-size:28px;font-variant-numeric:tabular-nums;color:#4ade80}.clock-track{height:6px;border-radius:6px;background:#34465b;overflow:hidden;margin-top:8px}.clock-fill{height:100%;width:100%;background:#4ade80;border-radius:6px;transition:width .1s linear}.clock-urgent .clock-label strong{color:#fb7185}.clock-urgent .clock-fill{background:#fb7185}.turn-clock.hidden{display:none!important}';
+ const css=`
+.turn-clock{--clock-color:#4ade80;margin:12px 0 15px;padding:12px 14px;border:1px solid #53677d;border-radius:12px;background:#17283b;color:#f1f5f9}
+.clock-label{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700}
+.clock-label strong{font-size:28px;font-variant-numeric:tabular-nums;color:var(--clock-color)}
+.clock-track{height:6px;border-radius:6px;background:#34465b;overflow:hidden;margin-top:8px}
+.clock-fill{height:100%;width:100%;background:var(--clock-color);border-radius:6px;transition:width .1s linear}
+.turn-clock.clock-warning{--clock-color:#fb923c}
+.turn-clock.clock-urgent{--clock-color:#fb7185;border-color:var(--clock-color)}
+@keyframes turn-clock-pulse{50%{transform:scale(1.13)}}
+@media (prefers-reduced-motion:no-preference){.clock-urgent .clock-label strong{animation:turn-clock-pulse .8s ease-in-out infinite}}
+.turn-clock.hidden{display:none!important}
+`;
  change('</style>',css+'\n</style>');
  const marker='<span class="pill" id="turn-label">Tu turno</span></div>';
  change(marker,marker+'<div class="turn-clock hidden" id="local-turn-clock"><div class="clock-label"><span>⏱️ Tiempo del turno</span><strong id="local-clock-seconds">20 s</strong></div><div class="clock-track"><div class="clock-fill" id="local-clock-bar"></div></div></div>');
  change('let game=null, botTimer=null, session=0, sound=true;','let game=null, botTimer=null, session=0, sound=true;\nlet localClockTimer=null;');
  const clockCode=`
 function stopLocalClock(){clearInterval(localClockTimer);localClockTimer=null;}
+function paintTurnClock(box,secondsId,barId,left){
+ const seconds=Math.ceil(left/1000);
+ display(secondsId,seconds+' s');
+ el(barId).style.width=Math.min(100,left/200)+'%';
+ box.classList.toggle('clock-warning',seconds<=10&&seconds>5);
+ box.classList.toggle('clock-urgent',seconds<=5);
+}
 function localClockActive(){return !!game&&!game.finished&&!game.pending&&!!currentTurn()&&!el('game').classList.contains('hidden')&&el('online-screen').classList.contains('hidden');}
 function expireLocalTurn(at=Date.now()){
  if(!localClockActive()||game.clockCursor!==game.cursor||!Number.isFinite(game.turnDeadline)||at<game.turnDeadline)return false;
@@ -156,9 +174,17 @@ function expireLocalTurn(at=Date.now()){
 function syncLocalClock(){
  stopLocalClock();const box=el('local-turn-clock');const active=localClockActive();box.classList.toggle('hidden',!active);if(!active)return;
  if(game.clockCursor!==game.cursor||!Number.isFinite(game.turnDeadline)){game.clockCursor=game.cursor;game.turnDeadline=Date.now()+20000;save();}
- const tick=()=>{if(!localClockActive()){stopLocalClock();return;}const left=Math.max(0,game.turnDeadline-Date.now()),seconds=Math.ceil(left/1000);display('local-clock-seconds',seconds+' s');el('local-clock-bar').style.width=Math.min(100,left/200)+'%';box.classList.toggle('clock-urgent',seconds<=5);if(!left)expireLocalTurn();};
- if(game.turnDeadline<=Date.now()){expireLocalTurn();return;}tick();localClockTimer=setInterval(tick,100);
+ const tick=()=>{
+  if(!localClockActive()){stopLocalClock();return;}
+  const at=Date.now();
+  if(expireLocalTurn(at))return;
+  paintTurnClock(box,'local-clock-seconds','local-clock-bar',Math.max(0,game.turnDeadline-at));
+ };
+ localClockTimer=setInterval(tick,100);tick();
 }
+document.addEventListener('visibilitychange',()=>{
+ if(document.visibilityState==='visible')expireLocalTurn();
+});
 `;
  change('function currentTurn(){return game?.order?.[game.cursor]}', 'function currentTurn(){return game?.order?.[game.cursor]}\n'+clockCode);
  change("x.type!=='stand'&&(!isExact()", "x.type!=='stand'&&x.type!=='timeout'&&(!isExact()");

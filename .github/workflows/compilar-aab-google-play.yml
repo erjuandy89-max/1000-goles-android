@@ -1,4 +1,4 @@
-name: Publicar AAB firmado - 1000 Goles 1.0.26
+name: Compilar APK de prueba y AAB firmado - 1000 Goles 1.0.27
 
 on:
   workflow_dispatch:
@@ -62,7 +62,8 @@ jobs:
           grep -F 'minSdk 24' temporal/android/app/build.gradle
           test -s temporal/android/app/build.gradle
           grep -F 'targetSdk 36' temporal/android/app/build.gradle
-          grep -F 'versionCode 46' temporal/android/app/build.gradle
+          grep -F 'versionCode 47' temporal/android/app/build.gradle
+          grep -F "versionName '1.0.27'" temporal/android/app/build.gradle
           grep -F "applicationId 'com.erjuandy.goles1000.global'" temporal/android/app/build.gradle
           python3 -c 'import json,re,pathlib; s=pathlib.Path("temporal/android/app/src/main/assets/index.html").read_text(); clubs=json.JSONDecoder().raw_decode(s.split("const CLUBS_DB=",1)[1])[0]; assert int(re.search(r"let CATALOG_LENGTH=(\d+);",s).group(1))==sum(len(c["players"]) for c in clubs)'
           python3 temporal/android/docs/verificar_proyecto.py
@@ -86,22 +87,29 @@ jobs:
           test -s "$KEYSTORE_PATH"
           chmod 600 "$KEYSTORE_PATH"
           echo "ANDROID_KEYSTORE_FILE=$KEYSTORE_PATH" >> "$GITHUB_ENV"
-      - name: Crear Android App Bundle release firmado
+      - name: Crear APK de prueba y Android App Bundle release firmado
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           set -euo pipefail
-          gradle -p temporal/android --no-daemon --stacktrace :app:bundleRelease
+          gradle -p temporal/android --no-daemon --stacktrace :app:assembleDebug :app:bundleRelease
           AAB='temporal/android/app/build/outputs/bundle/release/app-release.aab'
           test -s "$AAB"
           jarsigner -verify "$AAB"
           echo 'AAB firmado y comprobado'
+      - name: Entregar APK de prueba
+        uses: actions/upload-artifact@v4
+        with:
+          name: '1000-Goles-1.0.27-APK-Prueba'
+          path: temporal/android/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 30
       - name: Entregar AAB para Google Play
         uses: actions/upload-artifact@v4
         with:
-          name: '1000-Goles-1.0.26-GOOGLE-PLAY-AAB'
+          name: '1000-Goles-1.0.27-GOOGLE-PLAY-AAB'
           path: temporal/android/app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
           retention-days: 30
