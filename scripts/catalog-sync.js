@@ -136,6 +136,42 @@
  change("b.score-a.score||a.p.name.localeCompare(b.p.name,'es')","b.score-a.score||Number(Number.isFinite(b.p[field]))-Number(Number.isFinite(a.p[field]))||a.p.name.localeCompare(b.p.name,'es')");
  return html;
 }
+ function timedHtml(html,once){
+ const change=(a,b)=>{html=once(html,a,()=>b)};
+ const css='.turn-clock{margin:12px 0 15px;padding:12px 14px;border:1px solid #53677d;border-radius:12px;background:#17283b;color:#f1f5f9}.clock-label{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700}.clock-label strong{font-size:28px;font-variant-numeric:tabular-nums;color:#4ade80}.clock-track{height:6px;border-radius:6px;background:#34465b;overflow:hidden;margin-top:8px}.clock-fill{height:100%;width:100%;background:#4ade80;border-radius:6px;transition:width .1s linear}.clock-urgent .clock-label strong{color:#fb7185}.clock-urgent .clock-fill{background:#fb7185}.turn-clock.hidden{display:none!important}';
+ change('</style>',css+'\n</style>');
+ const marker='<span class="pill" id="turn-label">Tu turno</span></div>';
+ change(marker,marker+'<div class="turn-clock hidden" id="local-turn-clock"><div class="clock-label"><span>⏱️ Tiempo del turno</span><strong id="local-clock-seconds">20 s</strong></div><div class="clock-track"><div class="clock-fill" id="local-clock-bar"></div></div></div>');
+ change('let game=null, botTimer=null, session=0, sound=true;','let game=null, botTimer=null, session=0, sound=true;\nlet localClockTimer=null;');
+ const clockCode=`
+function stopLocalClock(){clearInterval(localClockTimer);localClockTimer=null;}
+function localClockActive(){return !!game&&!game.finished&&!game.pending&&!!currentTurn()&&!el('game').classList.contains('hidden')&&el('online-screen').classList.contains('hidden');}
+function expireLocalTurn(at=Date.now()){
+ if(!localClockActive()||game.clockCursor!==game.cursor||!Number.isFinite(game.turnDeadline)||at<game.turnDeadline)return false;
+ const t=currentTurn(),club=activeClub(),total=score(t.player),name=game.players[t.player].name;
+ const rec={player:t.player,round:t.round,clubId:t.clubId,club:club.name,name:'Tiempo agotado (+0)',goals:0,type:'timeout',pos:'—',verification:null};
+ if(isExact())rec.after=total;
+ game.picks.push(rec);game.turnDeadline=null;game.clockCursor=null;game.cursor++;hide('var-modal');stopLocalClock();advancePastBusted();save();render();setToast('⏱️ '+name+': tiempo agotado, +0 goles');return true;
+}
+function syncLocalClock(){
+ stopLocalClock();const box=el('local-turn-clock');const active=localClockActive();box.classList.toggle('hidden',!active);if(!active)return;
+ if(game.clockCursor!==game.cursor||!Number.isFinite(game.turnDeadline)){game.clockCursor=game.cursor;game.turnDeadline=Date.now()+20000;save();}
+ const tick=()=>{if(!localClockActive()){stopLocalClock();return;}const left=Math.max(0,game.turnDeadline-Date.now()),seconds=Math.ceil(left/1000);display('local-clock-seconds',seconds+' s');el('local-clock-bar').style.width=Math.min(100,left/200)+'%';box.classList.toggle('clock-urgent',seconds<=5);if(!left)expireLocalTurn();};
+ if(game.turnDeadline<=Date.now()){expireLocalTurn();return;}tick();localClockTimer=setInterval(tick,100);
+}
+`;
+ change('function currentTurn(){return game?.order?.[game.cursor]}', 'function currentTurn(){return game?.order?.[game.cursor]}\n'+clockCode);
+ change("x.type!=='stand'&&(!isExact()", "x.type!=='stand'&&x.type!=='timeout'&&(!isExact()");
+ change("if(pick.type==='stand')return 'Decisión táctica: este turno suma 0 goles.';","if(pick.type==='stand')return 'Decisión táctica: este turno suma 0 goles.';\n if(pick.type==='timeout')return 'Tiempo agotado: este turno suma 0 goles.';");
+ change('function commitPick(p,opts={}){\n if(!game||game.finished||game.pending)return;','function commitPick(p,opts={}){\n if(!game||game.finished||game.pending||expireLocalTurn())return;');
+ change('  game.pending={...rec,before,rawTotal,bounced,total,secondary:', '  game.turnDeadline=null;game.clockCursor=null;\n  game.pending={...rec,before,rawTotal,bounced,total,secondary:');
+ change('function reroll(){\n if(!canReroll())return;','function reroll(){\n if(expireLocalTurn()||!canReroll())return;');
+ change("function render(){stopBot();","function render(){stopLocalClock();stopBot();");
+ change("hide('bot-wait')}}\n}\nfunction lev", "hide('bot-wait')}}\n syncLocalClock();\n}\nfunction lev");
+ change('function submitVar(){\n if(!game||game.pending||game.finished||game.mode', 'function submitVar(){\n if(expireLocalTurn()||!game||game.pending||game.finished||game.mode');
+ change("Reduce las rondas, elige un nivel con más clubes o desactiva «Solo goles de club contrastados».","Reduce las rondas o elige un nivel con más clubes.");
+ return html;
+}
  function decorateHtml(html,scriptUrl,apiUrl){
   if(html.includes('const catalogSync='))throw Error('Catalogue synchronization already installed');
   const once=(source,pattern,replacement)=>{
@@ -157,7 +193,7 @@
   html=html.slice(0,first)+hook+html.slice(first);
   // Some releases hide the counter; place status in the home screen rather than depending on its exact markup.
   html=once(html,'<div id="home">','<div id="home"><p class="tiny" id="catalog-sync-status" role="status">Catálogo local disponible sin conexión</p>');
-  return unifyHtml(html,once);
+  return timedHtml(unifyHtml(html,once),once);
  }
  return {key,goal,valid,merge,isOlder,createRuntime,decorateHtml};
 });
