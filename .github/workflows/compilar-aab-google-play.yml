@@ -1,11 +1,7 @@
-name: Publicar AAB firmado - 1000 Goles 1.0.26
+name: Generar AAB firmado - 1000 Goles
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/compilar-aab-google-play.yml'
 
 permissions:
   contents: read
@@ -32,6 +28,8 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.13'
+      - name: Probar gestión de versión Android
+        run: node --test scripts/android-version.test.js
       - name: Extraer paquete de publicacion (nombre exacto)
         shell: bash
         run: |
@@ -62,10 +60,12 @@ jobs:
           grep -F 'minSdk 24' temporal/android/app/build.gradle
           test -s temporal/android/app/build.gradle
           grep -F 'targetSdk 36' temporal/android/app/build.gradle
-          grep -F 'versionCode 46' temporal/android/app/build.gradle
           grep -F "applicationId 'com.erjuandy.goles1000.global'" temporal/android/app/build.gradle
           python3 -c 'import json,re,pathlib; s=pathlib.Path("temporal/android/app/src/main/assets/index.html").read_text(); clubs=json.JSONDecoder().raw_decode(s.split("const CLUBS_DB=",1)[1])[0]; assert int(re.search(r"let CATALOG_LENGTH=(\d+);",s).group(1))==sum(len(c["players"]) for c in clubs)'
           python3 temporal/android/docs/verificar_proyecto.py
+      - name: Verificar versión Android
+        id: version
+        run: node scripts/android-version.js temporal/android/app/build.gradle >> "$GITHUB_OUTPUT"
       - name: Recuperar clave privada con GitHub Secrets
         shell: bash
         env:
@@ -101,7 +101,7 @@ jobs:
       - name: Entregar AAB para Google Play
         uses: actions/upload-artifact@v4
         with:
-          name: '1000-Goles-1.0.26-GOOGLE-PLAY-AAB'
+          name: '1000-Goles-${{ steps.version.outputs.version_name }}-GOOGLE-PLAY-AAB'
           path: temporal/android/app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
           retention-days: 30

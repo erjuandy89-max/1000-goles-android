@@ -5,9 +5,7 @@ import sys
 
 root = Path(sys.argv[1])
 java = root / "app/src/main/java/com/erjuandy/goles1000/MainActivity.java"
-gradle = root / "app/build.gradle"
 source = java.read_text(encoding="utf-8")
-build = gradle.read_text(encoding="utf-8")
 
 def replace_once(text, old, new):
     if text.count(old) != 1:
@@ -79,8 +77,5 @@ source = replace_once(source,
             } catch (ActivityNotFoundException ignored) {
                 Toast.makeText(this, "No hay aplicación para compartir", Toast.LENGTH_SHORT).show();
             }''')
-build = replace_once(build, 'versionCode 22', 'versionCode 43')
-build = replace_once(build, "versionName '1.0.2'", "versionName '1.0.23'")
 java.write_text(source, encoding="utf-8")
-gradle.write_text(build, encoding="utf-8")
-print("OK: WhatsApp directo, selector alternativo, versión 1.0.23 (43)")
+print("OK: WhatsApp directo, selector alternativo")

@@ -52,3 +52,12 @@ build.gradle, settings.gradle            Gradle
 - El juego empaquetado funciona offline; las consultas online requieren conexión.
 - `androidx.webkit:webkit:1.14.0`, Android Gradle Plugin 8.10.1, Gradle 8.11.1, Java 17, SDK 35.
 - **El proyecto está preparado, pero no se garantiza una compilación validada** hasta ejecutar el workflow en GitHub. No se ha generado todavía ningún APK en esta entrega.
+
+## Versión actual y compilaciones del proyecto Google Play
+
+- `android-version.json` es la única fuente de la versión final del proyecto Revision 19 / Google Play. Aumenta `versionCode` antes de publicar una nueva versión en Play Console; no lo cambies por una actualización de goles.
+- Los dos APK de Revision 19 y el AAB firmado aplican y validan esa configuración; el nombre de cada artefacto usa la versión validada. El ZIP original permanece intacto y su versión inicial solo se utiliza como comprobación de migración.
+- Las modificaciones de `catalogo/catalogo-central.json` y de los parches históricos de goles no disparan compilaciones. El catálogo dinámico continúa consultando la publicación online y un build manual incorpora una nueva copia offline. Los cambios en código de sincronización, WhatsApp, configuración de versión, ZIP base o el propio YAML sí pueden disparar los APK actuales.
+- El AAB firmado se genera exclusivamente desde Actions > Generar AAB firmado - 1000 Goles > Run workflow; se descarga como artefacto, sin subida automática a Google Play.
+- El APK antiguo de la raíz y Neon Matchday son proyectos de prueba con identificadores distintos; mantienen sus versiones independientes y sus propios disparadores, sin activarse al cambiar únicamente el catálogo.
+- Para validar la configuración sin compilar: `node --test scripts/android-version.test.js`.

@@ -2,6 +2,7 @@
 /* Patch the real Play Store project after the existing player and WhatsApp patches. */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const sync=require('./catalog-sync.js');
+const androidVersion=require('./android-version.js');
 const root=process.argv[2];if(!root)throw Error('Usage: node scripts/patch_catalog_sync.js temporal/android');
 const htmlPath=path.join(root,'app/src/main/assets/index.html'),gradlePath=path.join(root,'app/build.gradle');
 const snapshot=JSON.parse(fs.readFileSync(path.join(__dirname,'../catalogo/catalogo-central.json'),'utf8'));
@@ -21,10 +22,8 @@ assert.ok(!html.includes('id="verified-only"'),'El filtro local de verificación
 assert.ok(html.includes('id="local-turn-clock"'),'Falta el cronómetro local');
 const gameStart=html.indexOf(marker),scriptStart=html.lastIndexOf('<script',gameStart),scriptEnd=html.indexOf('</script>',gameStart);
 new vm.Script(html.slice(html.indexOf('>',scriptStart)+1,scriptEnd),{filename:'index.html-local.js'});
-assert.equal((build.match(/versionCode 43\b/g)||[]).length,1);
-assert.equal((build.match(/versionName '1\.0\.23'/g)||[]).length,1);
-build=build.replace(/versionCode 43\b/,'versionCode 46').replace("versionName '1.0.23'","versionName '1.0.26'");
+build=androidVersion.apply(build);
 assert.ok(build.includes("applicationId 'com.erjuandy.goles1000.global'"));
 fs.copyFileSync(path.join(__dirname,'catalog-sync.js'),path.join(root,'app/src/main/assets/catalog-sync.js'));
 fs.writeFileSync(htmlPath,html,'utf8');fs.writeFileSync(gradlePath,build,'utf8');
-console.log('OK catálogo dinámico: '+size+' fichas locales, copia central '+snapshot.version+', versión 1.0.26 (46)');
+console.log('OK catálogo dinámico: '+size+' fichas locales, copia central '+snapshot.version+', versión '+androidVersion.version.versionName+' ('+androidVersion.version.versionCode+')');
